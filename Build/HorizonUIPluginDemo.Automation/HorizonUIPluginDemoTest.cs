@@ -18,7 +18,7 @@ namespace UnrealGame
 		/// Additional command line arguments
 		/// </summary>
 		[AutoParam]
-		public string AdditionalCommandLine = "";
+		public string AdditionalCommandLine = " -LogCmds=\"LogAudioMixer Fatal\"";
 		[AutoParam]
 		public string AdditionalCommandLine2 = "-d3d12";
 		/// <summary>
