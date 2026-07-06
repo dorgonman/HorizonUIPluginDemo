@@ -15,7 +15,7 @@ pipeline {
     }
 
     triggers {
-        cron('H H * * *')
+        pollSCM('H H * * *')
     }
 
     parameters {
