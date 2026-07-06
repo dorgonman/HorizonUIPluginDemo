@@ -10,6 +10,10 @@ pipeline {
         skipDefaultCheckout(true)
     }
 
+    triggers {
+        pollSCM('H H * * *')
+    }
+
     parameters {
         // === Standalone / Server Matrix ===
         booleanParam name: 'bBuildStandaloneWin64', defaultValue: true, description: 'Build Win64 standalone target'
