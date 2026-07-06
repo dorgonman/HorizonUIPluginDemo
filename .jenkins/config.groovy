@@ -85,6 +85,9 @@ def projectConfig() {
         bBuildUGSStageWin64:    true,
         bBuildUGSStageMac:      true,
         bBuildUGSStageLinux:    false,
+        bEnableUgsScmPolling:   true,
+        ugsPollScmSpec:         'H H * * *',
+        bSkipScheduledUgsWhenNoCodeChange: true,
         bRunAggregatePhase:     false,  // Set to true to enable Job D aggregate stage
         bRunPrepareDeployPhase: false,
         bRunDeployPhase:        false,
