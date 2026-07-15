@@ -33,7 +33,7 @@ def projectConfig() {
         // Use these to route specific producer types to separate agent pools.
         // If unset, fall back to the base labels above.
         // Standalone producers:
-        win64StandaloneAgentLabel: '',   // override for Win64 standalone builds; '' = use windowsAgentLabel
+        win64StandaloneAgentLabel: 'windows && unreal && kano-workspace-primary',
         macStandaloneAgentLabel:   '',   // override for Mac standalone builds; '' = use macAgentLabel
         linuxStandaloneAgentLabel: '',   // override for Linux standalone builds; '' = use linuxAgentLabel
         // UGS producers:
