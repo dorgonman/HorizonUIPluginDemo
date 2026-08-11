@@ -50,7 +50,7 @@ def projectConfig() {
         macLoginKeychainCredentialId: 'MAC_LOGIN_USER',
         workspaceSlot:      'Package',
         win64SharedWorkspaceRoot: 'C:/Mount/s/jenkins_ws/HorizonPlugin',
-        macSharedWorkspaceRoot: '/Users/Shared/agent/jenkins_ws/HorizonPlugin',
+        macSharedWorkspaceRoot: '/Volumes/KanoJenkins/jenkins-agent/jenkins_ws/HorizonPlugin',
         linuxSharedWorkspaceRoot: '/var/jenkins/home/_ws/HorizonPlugin',
 
         // === Build Intermediate Paths ===
