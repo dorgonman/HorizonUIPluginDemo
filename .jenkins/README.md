@@ -55,7 +55,7 @@ UGSBuild uses separate Win64, Mac, and Linux producer workspaces, then stashes o
 
 ```text
 Win64: C:/Mount/s/jenkins_ws/HorizonPlugin/HorizonUIPluginDemo/Deploy
-Mac: /Volumes/KanoJenkins/jenkins-agent/jenkins_ws/HorizonPlugin/HorizonUIPluginDemo/Deploy
+Mac: /Users/Shared/KanoHorizonia/Jenkins/workspaces/HorizonPlugin/HorizonUIPluginDemo/Deploy
 Linux: /var/jenkins/home/_ws/HorizonPlugin/HorizonUIPluginDemo/Deploy
 ```
 
