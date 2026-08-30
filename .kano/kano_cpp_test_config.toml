@@ -1,0 +1,20 @@
+coverage.provider = "microsoft"
+coverage.modules = ["HorizonUI.dll"]
+coverage.exclude.paths = ["Binaries","DerivedDataCache",".vs","Plugins/HorizonUIPlugin/Source/HorizonUI/Private/Test"]
+coverage.required.sources = ["Plugins/HorizonUIPlugin/Source/HorizonUI"]
+coverage.required.modules = ["*HorizonUIPluginDemo*"]
+
+[test.suites]
+smoke = "Plugin.SmokeTest.HorizonUI"
+unit = "Plugin.UnitTests.HorizonUI"
+full = "StartsWith:Plugin+StartsWith:_Game+StartsWith:Project.Functional Tests"
+
+[test.required]
+smoke = "UI smoke validates module registration and core defaults"
+unit = "UI unit tests protect HorizonUI runtime behavior"
+full = "UI full coverage lane includes native and functional regressions"
+
+[test.timeout_seconds]
+smoke = 300
+unit = 300
+full = 300

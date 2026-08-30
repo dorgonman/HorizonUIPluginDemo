@@ -21,12 +21,6 @@ namespace UnrealGame
 		public string AdditionalCommandLine = " -LogCmds=\"LogAudioMixer Fatal\"";
 		[AutoParam]
 		public string AdditionalCommandLine2 = "-d3d12";
-		/// <summary>
-		/// Automation test filter.
-		/// Keep this repo-level so Gauntlet uses the project's own known-good test selection.
-		/// </summary>
-		[AutoParam]
-		public string ExecCmds = "automation RunTests StartsWith:Plugin+StartsWith:_Game+StartsWith:Project.Functional Tests;Quit";
 
 		/// <summary>
 		/// Applies these options to the provided app config
@@ -35,9 +29,9 @@ namespace UnrealGame
 		{
 			base.ApplyToConfig(AppConfig, ConfigRole, OtherRoles);
 
-			AppConfig.CommandLine += " -ExecCmds=\"" + ExecCmds + "\" -FORCELOGFLUSH";
+			AppConfig.CommandLine += " -FORCELOGFLUSH";
 			AppConfig.CommandLine += AdditionalCommandLine;
-			AppConfig.CommandLine += AdditionalCommandLine2;
+			AppConfig.CommandLine += " " + AdditionalCommandLine2;
 		}
 	}
 
@@ -50,7 +44,7 @@ namespace UnrealGame
 		public override HorizonUIPluginDemoTestConfig GetConfiguration()
 		{
 			HorizonUIPluginDemoTestConfig Config = base.GetConfiguration();
-			Config.MaxDuration = 5 * 600;		// 5min should be plenty
+			Config.MaxDuration = 300;
 			int ClientCount = Context.TestParams.ParseValue("numclients", 1);
 			bool WithServer = Context.TestParams.ParseParam("server");
 			int RequiredClientRoles = (ClientCount <= 0 && !WithServer) ? 1 : ClientCount;

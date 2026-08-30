@@ -12,6 +12,13 @@ public class HorizonUIPluginDemoTarget : TargetRules
         DefaultBuildSettings = BuildSettingsVersion.Latest;
         // ShadowVariableWarningLevel = WarningLevel.Error;
         IncludeOrderVersion = EngineIncludeOrderVersion.Latest;
+
+        // Native coverage needs /PROFILE; installed engines also require an explicit target environment override.
+        if (bCodeCoverage && Platform == UnrealTargetPlatform.Win64)
+        {
+            bOverrideBuildEnvironment = true;
+            AdditionalLinkerArguments = (AdditionalLinkerArguments ?? string.Empty) + " /PROFILE";
+        }
     }
 
 }
