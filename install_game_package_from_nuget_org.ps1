@@ -1,10 +1,38 @@
+[CmdletBinding()]
+param(
+    [string]$PackageVersion = $env:PACKAGE_VERSION,
+    [switch]$Apply
+)
 
-if (([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole] "Administrator"))
-{Write-Output 'Running as Administrator!'}
-else
-{Write-Output 'Running Limited!'}
+$ErrorActionPreference = 'Stop'
 
-Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
-choco upgrade nuget.commandline -y
-choco upgrade git -y
+if ([string]::IsNullOrWhiteSpace($PackageVersion)) {
+    $PackageVersion = Read-Host 'Enter exact HorizonUIPluginDemo package version'
+}
+if ($PackageVersion -cnotmatch '^[0-9]+([.][0-9]+){2,3}([.-][0-9A-Za-z]+)*$') {
+    Write-Error 'PackageVersion must be an exact numeric NuGet version.'
+    exit 2
+}
 
+$requiredCommands = @('nuget', 'sh')
+$missingCommands = @(
+    $requiredCommands | Where-Object {
+        -not (Get-Command $_ -ErrorAction SilentlyContinue)
+    }
+)
+if ($missingCommands.Count -gt 0) {
+    $missingList = $missingCommands -join ', '
+    Write-Error "Missing required command(s): $missingList. Install them through the approved workstation-management process, then retry."
+    exit 1
+}
+
+$env:PACKAGE_VERSION = $PackageVersion
+$shellScript = Join-Path $PSScriptRoot 'install_game_package_from_nuget_org.sh'
+$shellArguments = @($shellScript)
+if ($Apply) {
+    $shellArguments += '--apply'
+}
+
+Write-Output 'HorizonUI package prerequisites are available.'
+& (Get-Command 'sh' -ErrorAction Stop).Source @shellArguments
+exit $LASTEXITCODE
