@@ -232,3 +232,40 @@ unrealPipelineFromProjectConfig(
 ```
 
 Keeping the bootstrap label as `lightweight` intentionally allows bootstrap/config-loading to run on any lightweight-capable agent. This helps expose node environment issues early instead of hiding them behind controller-only routing. Once wrapper-based build entrypoints are stable, the Built-In Node executor can be set to `0`.
+
+## Local release receipt verification
+
+The local verifier entrypoints are in `Build/Script/reports/verify/`:
+
+- `horizon_buildqa_receipts.py` validates real Win64 Development Build/QA processes, the full automation index and JUnit, and product coverage. It runs the pinned production metadata finalizer and tar manifest generator in a fresh archive root.
+- `horizon_release_replay.py` validates the Build, QA and UGS receipts, source gitlinks, committed notes and replay preset, and all selected TAR/CSV/summary hashes. It invokes the pinned release and ContentPrep helpers through a bounded local file binding.
+
+Run both with `pixi run python <entrypoint> --help` from `Build/Base` for their required inputs.
+The helpers require an existing local Java/Groovy runtime with the Groovy core, JSON and dateutil JARs.
+Metadata finalization also requires an existing GNU tar executable passed with `--tar`.
+They add no runtime dependency.
+
+Keep the producer source checkout at all four receipt revisions. The verifier code revision can be newer than the producer source;
+use a separate matching source checkout when replaying an older receipt.
+A local replay uses the explicit receipt selector in the ledger. Jenkins upstream selection remains owned by the shared library.
+
+The full suite must contain all 16 native HorizonUI tests and its functional tests with matching discovered, executed,
+selected-filter and JUnit counts. A boot-only or single aggregate test is insufficient.
+When OpenCppCoverage requires a shorter output path, pass the current XML with `--coverage-product`;
+the finalizer retains its byte hash and copies it into the isolated report staging.
+
+The standalone TAR must match every regular file in the tested payload by path, size and SHA256.
+If QA added the engine report template after initial packaging, re-archive through the native producer into a fresh root
+and pass the verified original/prepared archive lineage with `--package-preparation-receipt`. Keep the original archive.
+
+Use a fresh `--archive-root` and `--output` for each attempt. Keep failed attempts and raw process status.
+Do not point metadata finalization at the primary archive directory: the production helper prunes stale TARs.
+A successful offline replay records Marketplace `confirmed=false`, empty paid public binary assets,
+skipped publication destinations, and prompt-only ContentPrep. It does not confirm a live Jenkins release.
+
+Focused verifier checks, from `Build/Base`:
+
+```powershell
+pixi run python ../Script/reports/verify/horizon_buildqa_receipts_test.py -v
+pixi run python ../Script/reports/verify/horizon_release_replay_test.py -v
+```
