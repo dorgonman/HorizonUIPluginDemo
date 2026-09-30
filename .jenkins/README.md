@@ -11,6 +11,7 @@ The following Jenkinsfiles serve as entrypoints for different CI/CD needs:
 - `.jenkins/QA/Jenkinsfile` — QA rerun pipeline; consumes `Build/Development` Standalone tar artifacts, optionally unpacks them, then runs Gauntlet Test → Publish HTML without rebuilding.
 - `.jenkins/Build/UGSBuild.Jenkinsfile` — UGS artifact and NuGet package producer.
 - `.jenkins/Release/Publish.Jenkinsfile` — Release publish pipeline; consumes Development + UGSBuild artifacts, syncs GitHub, pushes NuGet, and publishes curated public GitHub Pages content.
+- `.jenkins/Release/ContentPrep.Jenkinsfile` — Manual curated release content preparation through the shared project config adapter.
 
 Normal build entrypoints should use the shared project config wrapper instead of owning a root build workspace:
 
@@ -75,9 +76,9 @@ The pipeline generates and archives reports in the following locations:
 - **Test XML**: `Intermediate/BuildArtifacts/BuildPackage/<Platform>/<Branch>/<Revision>/<Configuration>/StandaloneTestReport/Result/junit-report.xml`
 - **Coverage XML**: `Intermediate/BuildArtifacts/BuildPackage/<Platform>/<Branch>/<Revision>/<Configuration>/StandaloneTestReport/Coverage/<slug>Test/cobertura.xml`
 - **Coverage HTML**: `Intermediate/BuildArtifacts/BuildPackage/<Platform>/<Branch>/<Revision>/<Configuration>/StandaloneTestReport/Coverage/<slug>Test/report-html/index.html`
-- **Archived report tar**: `Build/StandaloneTestReport.tar`
-- **Archived report metadata**: `Build/build_metadata.json`
-- **Archived public docs**: `Build/doc/`
+- **Archived report tar**: root-flat `<Project>-<Platform>-<Branch>-<Revision>-<Configuration>-StandaloneTestReport.tar`, with adjacent `.manifest.csv` and `.manifest.summary.json`.
+- **Archived build metadata**: root-flat `<Project>-<Branch>-<Revision>-<Configuration>-BuildMetadata.tar`, with adjacent sidecars and `metadata/build-artifact-manifest.json` inside the tar.
+- **Archived public docs**: included in the metadata/documentation payload selected by the producer manifest.
 - **UGS aggregate staging root**: `Intermediate/BuildUGS/ArchiveForUGS/Staging`
 - **UGS NuGet packages**: `Intermediate/BuildUGS/NuGet/*.nupkg`
 
@@ -128,6 +129,25 @@ The following steps are required before the first run:
 ## Release Deploy
 
 `.jenkins/Release/Publish.Jenkinsfile` is intentionally thin and delegates orchestration to `unrealReleaseDeployPipeline()` in the shared Jenkins library.
+
+The Publish and ContentPrep adapters select the published Unreal library commit
+`c8d76ef66589910c489f5f0a821bf9b24f322fe9`. Publish explicitly selects the named
+`horizon-ui` profile, the 5.8 metadata gate, and committed
+`Docs/releases/5.8.0.md`. Build/Base is a separate Git dependency; its revision
+does not select the Jenkins shared library.
+
+`.jenkins/Release/replay.json` is the offline acceptance parameter preset. The
+named profile normally enables NuGet, Pages, and GitHub synchronization, so replay
+must apply every explicit destination control in this preset. ContentPrep also
+requires an empty AI command: `DRY_RUN` alone does not prevent a configured command
+from executing. The exact producer and QA receipt identities are supplied by the
+local acceptance ledger rather than a latest-successful selector.
+
+HorizonUI is a paid Marketplace plugin. Its GitHub asset policy is notes-only;
+Marketplace zip, NuGet, report, coverage, checksum, and manifest payloads remain
+internal. An offline Marketplace upload receipt has `status=dry-run` and
+`confirmed=false`. The compatibility profile still describes site engine 5.7;
+Pages acceptance remains skipped until that owner field is corrected for 5.8.
 
 The deploy job consumes:
 

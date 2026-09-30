@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "product": "HorizonUIPluginDemo",
+  "profile": "horizon-ui",
+  "library_pins": {
+    "unreal": "c8d76ef66589910c489f5f0a821bf9b24f322fe9",
+    "common": "eb876a9f2ac5237dd2d649b7e9b814dd07f233c8"
+  },
+  "publish_parameters": {
+    "UPSTREAM_JOB_TYPE": "Development",
+    "bUseSpecificUpstreamBuild": true,
+    "RELEASE_VERSION": "5.8.0",
+    "EXPECTED_UNREAL_ENGINE_VERSION": "5.8.0",
+    "RELEASE_NOTES_FILE": "Docs/releases/5.8.0.md",
+    "MARKETPLACE_PLUGIN_NAME": "HorizonUIPlugin",
+    "MARKETPLACE_UPLOAD_ACTION": "DRY_RUN",
+    "GITHUB_RELEASE_ACTION": "SKIP",
+    "bStageMarketplacePluginPackage": true,
+    "bDeployNuGetPackage": false,
+    "bPublishGitHubPages": false,
+    "bSyncToGitHub": false,
+    "bCreateGitHubRelease": false,
+    "bGitHubReleaseNotesOnly": true,
+    "bForceUpdateReleaseTag": false,
+    "bReplaceExistingGitHubRelease": false
+  },
+  "content_prep_parameters": {
+    "SOURCE_BRANCH": "main",
+    "RELEASE_VERSION": "5.8.0",
+    "RELEASE_TAG": "v5.8.0",
+    "DRY_RUN": true,
+    "AI_CONTENT_COMMAND": "",
+    "DISCOVER_AGENT_MODELS": false,
+    "COMMIT_CONTENT_CHANGES": false,
+    "PUSH_CONTENT_CHANGES": false
+  }
+}
