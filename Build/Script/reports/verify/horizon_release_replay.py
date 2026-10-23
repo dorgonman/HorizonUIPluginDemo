@@ -23,8 +23,11 @@ import re
 import subprocess
 import sys
 import tarfile
+import xml.etree.ElementTree as ET
 import zipfile
 from datetime import datetime, timezone
+
+import horizon_buildqa_receipts as buildqa
 
 
 PRODUCT = "HorizonUIPluginDemo"
@@ -82,23 +85,103 @@ def validate_identity(ledger: dict, receipt: dict, name: str) -> None:
             raise ValueError(f"Ledger has invalid {key}")
         if receipt.get(key) != expected:
             raise ValueError(f"{name}: {key} mismatch")
+    if ledger.get("branch") != "main" or not re.fullmatch(r"[1-9][0-9]*", str(ledger.get("revision_token", ""))):
+        raise ValueError("Ledger requires main and a positive producer revision token")
+    if not isinstance(ledger.get("receipt_selector"), str) or not re.fullmatch(r"[A-Za-z0-9._-]+", ledger["receipt_selector"]):
+        raise ValueError("Ledger requires an explicit receipt_selector")
+    pins = ledger.get("library_pins")
+    if (not isinstance(pins, dict) or set(pins) != {"unreal", "common"}
+            or any(not isinstance(pin, str) or not re.fullmatch(r"[0-9a-f]{40}", pin) for pin in pins.values())):
+        raise ValueError("Ledger requires exact shared-library revisions")
+    for key in ("branch", "revision_token", "receipt_selector", "library_pins"):
+        if receipt.get(key) != ledger[key]:
+            raise ValueError(f"{name}: {key} mismatch")
+    if receipt.get("kind") != name.lower():
+        raise ValueError(f"{name}: receipt kind mismatch")
     if receipt.get("status") != "passed":
         raise ValueError(f"{name}: receipt is not passed")
 
 
-def validate_tests(qa: dict) -> None:
-    tests = qa.get("tests", {})
-    for key in ("total", "passed", "failed", "skipped", "errors", "discovered", "executed", "matched"):
-        if type(tests.get(key)) is not int or tests[key] < 0:
-            raise ValueError(f"QA: invalid tests.{key}")
-    if tests["passed"] <= 0 or tests["failed"] or tests["errors"]:
-        raise ValueError("QA: no passing tests or recorded failures/errors")
-    if tests["total"] != tests["passed"] + tests["failed"] + tests["skipped"]:
-        raise ValueError("QA: inconsistent total test count")
-    if not (tests["discovered"] == tests["executed"] == tests["matched"] == tests["total"]):
-        raise ValueError("QA: discovered/executed/matched counts differ")
-    if qa.get("uat_exit_code") != 0:
-        raise ValueError("QA: UAT exit code is not zero")
+def validate_buildqa_identity(ledger: dict, build: dict, qa: dict) -> str:
+    validate_identity(ledger, build, "Build")
+    validate_identity(ledger, qa, "QA")
+    records = build.get("artifacts")
+    if not isinstance(records, list):
+        raise ValueError("Build: producer metadata artifact is required")
+    selected = [record for record in records if record.get("kind") == "standalone-producer-metadata"]
+    if len(selected) != 1:
+        raise ValueError("Build: requires exactly one standalone-producer-metadata artifact")
+    snapshot = read_object(Path(validate_artifact(selected[0])["path"]))
+    if build.get("producer") != snapshot:
+        raise ValueError("Build: inline producer differs from the hash-verified metadata snapshot")
+    version = buildqa.validate_producer(snapshot, ledger)
+    if build.get("game_version") != version or qa.get("game_version") != version:
+        raise ValueError("Build/QA game_version differs from the matching producer")
+    return version
+
+
+def validate_execution(receipt: dict, name: str, command: str) -> dict:
+    process = receipt.get("process")
+    if not isinstance(process, dict) or process.get("command") != command:
+        raise ValueError(f"{name}: missing or unexpected process command")
+    started, completed = buildqa.utc(process["started_at"]), buildqa.utc(process["completed_at"])
+    if completed < started:
+        raise ValueError(f"{name}: invalid process interval")
+    for result in (receipt, process):
+        if type(result.get("wrapper_exit_code")) is not int or result["wrapper_exit_code"] != 0:
+            raise ValueError(f"{name}: wrapper exit code is not zero")
+    log = validate_artifact(process["log"])
+    if log.get("kind") != "execution-log":
+        raise ValueError(f"{name}: missing raw execution log")
+    exits = buildqa.validate_raw_uat_log(Path(log["path"]), name)
+    for result in (receipt, process):
+        if type(result.get("uat_exit_code")) is not int or result["uat_exit_code"] != exits[-1]:
+            raise ValueError(f"{name}: UAT exit code differs from the raw log")
+        if result.get("policy_result") != "passed":
+            raise ValueError(f"{name}: policy result is not passed")
+    history = process.get("raw_uat_exit_codes")
+    if not isinstance(history, list) or any(type(value) is not int for value in history) or history != exits:
+        raise ValueError(f"{name}: raw UAT exit history differs from the log")
+    return {"wrapper_exit_code": process["wrapper_exit_code"], "uat_exit_code": exits[-1],
+            "raw_uat_exit_codes": exits, "policy_result": process["policy_result"], "log": log}
+
+
+def validate_tests(qa: dict) -> dict:
+    execution = validate_execution(qa, "QA", "pixi run run-win64-standalone-gauntlet-test-with-opencppcoverage")
+    records = qa.get("artifacts")
+    if not isinstance(records, list):
+        raise ValueError("QA: native evidence artifacts are required")
+    evidence = {}
+    for kind in ("native-automation-index", "native-junit", "required-test-evidence", "native-test-report"):
+        selected = [record for record in records if record.get("kind") == kind]
+        if len(selected) != 1:
+            raise ValueError(f"QA: requires exactly one {kind} artifact")
+        evidence[kind] = validate_artifact(selected[0])
+    process = {**qa["process"], "log": execution["log"]["path"]}
+    tests = buildqa.validate_native_results(
+        read_object(Path(evidence["native-automation-index"]["path"])),
+        Path(evidence["native-junit"]["path"]), process,
+        read_object(Path(evidence["required-test-evidence"]["path"])))
+    summary = qa.get("tests")
+    if (not isinstance(summary, dict) or summary != tests
+            or any(type(summary.get(key)) is not int for key in tests if type(tests[key]) is int)):
+        raise ValueError("QA: receipt test summary differs from the required native evidence")
+    with tarfile.open(evidence["native-test-report"]["path"], "r:*") as archive:
+        members = buildqa.safe_members(archive)
+        for relative, kind in (("Result/index.json", "native-automation-index"),
+                               ("Result/junit-report.xml", "native-junit"),
+                               ("Result/required-test-evidence.json", "required-test-evidence")):
+            record, member = evidence[kind], members.get(relative)
+            if member is None or not member.isfile() or member.size != record["bytes"]:
+                raise ValueError(f"QA: report archive is missing matching native evidence: {relative}")
+            stream = archive.extractfile(member)
+            if stream is None:
+                raise ValueError(f"QA: report archive native evidence is unreadable: {relative}")
+            with stream:
+                observed = hashlib.sha256(stream.read()).hexdigest()
+            if observed != record["sha256"]:
+                raise ValueError(f"QA: report archive native evidence digest mismatch: {relative}")
+    return {"tests": tests, **execution}
 
 
 def validate_preset(ledger: dict, preset: dict) -> None:
@@ -177,13 +260,14 @@ def validate_sidecars(sidecars: list[dict], artifacts: list[dict]) -> list[dict]
     return evidence
 
 
-def validate_build_metadata(record: dict, ledger: dict, repo: Path) -> dict:
+def validate_build_metadata(record: dict, ledger: dict, repo: Path, producer: dict) -> dict:
     expected_manifest = "metadata/build-artifact-manifest.json"
     expected_project = f"metadata/project/{PRODUCT}.uproject"
+    expected_producer = "metadata/targets/Win64-Standalone/Build/Metadata/Win64_Standalone.json"
     with tarfile.open(record["path"], "r:*") as archive:
-        members = {item.name.removeprefix("./"): item for item in archive.getmembers()}
+        members = buildqa.safe_members(archive)
         payloads = {}
-        for name in (expected_manifest, expected_project):
+        for name in (expected_manifest, expected_project, expected_producer):
             member = members.get(name)
             if member is None or not member.isfile() or member.size > 2 * 1024 * 1024:
                 raise ValueError(f"BuildMetadata tar missing bounded regular member: {name}")
@@ -191,6 +275,8 @@ def validate_build_metadata(record: dict, ledger: dict, repo: Path) -> dict:
             if stream is None:
                 raise ValueError(f"Unreadable BuildMetadata member: {name}")
             payloads[name] = stream.read()
+    if json.loads(payloads[expected_producer].decode("utf-8-sig")) != producer:
+        raise ValueError("BuildMetadata archived producer differs from the verified metadata snapshot")
     manifest = json.loads(payloads[expected_manifest].decode("utf-8-sig"))
     if (manifest.get("artifactLayout") != "development-build-metadata-v1"
             or manifest.get("projectName") != PRODUCT
@@ -399,9 +485,9 @@ def main() -> int:
     validate_preset(ledger, preset)
     build = read_object(args.build_receipt)
     qa = read_object(args.qa_receipt)
-    validate_identity(ledger, build, "Build")
-    validate_identity(ledger, qa, "QA")
-    validate_tests(qa)
+    game_version = validate_buildqa_identity(ledger, build, qa)
+    build_execution = validate_execution(build, "Build", "pixi run build-win64-standalone-development")
+    qa_execution = validate_tests(qa)
     artifacts = []
     for label, receipt in (("build", build), ("qa", qa)):
         if not receipt.get("artifacts"):
@@ -413,6 +499,8 @@ def main() -> int:
             raise ValueError("A real NuGet input requires its local UGS receipt")
         ugs = read_object(args.ugs_receipt)
         validate_identity(ledger, ugs, "UGS")
+        if ugs.get("game_version") != game_version:
+            raise ValueError("UGS game_version differs from the matching Build/QA producer")
         if ugs.get("producer") != "local-producer":
             raise ValueError("UGS receipt must identify its actual local producer")
         if not ugs.get("artifacts"):
@@ -441,7 +529,7 @@ def main() -> int:
     sidecar_evidence = validate_sidecars(sidecars, artifacts)
     if any(item["path"] not in {entry["archive"] for entry in sidecar_evidence} for item in selected[:3]):
         raise ValueError("Selected release tar is missing its canonical summary/CSV sidecars")
-    metadata_evidence = validate_build_metadata(selected[2], ledger, repo)
+    metadata_evidence = validate_build_metadata(selected[2], ledger, repo, build["producer"])
     preset_path = args.replay_config.resolve(strict=True)
     try:
         preset_git_path = preset_path.relative_to(repo).as_posix()
@@ -517,6 +605,7 @@ def main() -> int:
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "transport": "bounded-local-file-binding", "pipeline_executed": False,
         "source": source, "libraries": libraries, "qa_tests": qa["tests"],
+        "execution_verification": {"build": build_execution, "qa": qa_execution},
         "receipts": {"build": validate_artifact({"path": str(args.build_receipt), "sha256": sha256(args.build_receipt)}),
                      "qa": validate_artifact({"path": str(args.qa_receipt), "sha256": sha256(args.qa_receipt)}),
                      "ledger": validate_artifact({"path": str(args.ledger), "sha256": sha256(args.ledger)})},
@@ -542,6 +631,6 @@ def main() -> int:
 if __name__ == "__main__":
     try:
         raise SystemExit(main())
-    except (ValueError, KeyError, OSError, json.JSONDecodeError) as exc:
+    except (ValueError, KeyError, OSError, json.JSONDecodeError, ET.ParseError, tarfile.TarError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         raise SystemExit(1)

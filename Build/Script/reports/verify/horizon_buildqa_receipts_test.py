@@ -94,6 +94,25 @@ class BuildQaReceiptTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "discovered/executed/matched"):
             helper.validate_native_results(self.index, self.junit, self.process, altered)
 
+    def test_required_suite_not_executed_or_not_full_is_rejected(self):
+        for key, value in (("executedTestCount", 0), ("executedTestCount", 44),
+                           ("suiteKey", "smoke"), ("status", "not-executed")):
+            altered = {**self.required, key: value}
+            with self.subTest(key=key, value=value), self.assertRaisesRegex(ValueError, "discovered/executed/matched"):
+                helper.validate_native_results(self.index, self.junit, self.process, altered)
+
+    def test_missing_raw_required_execution_marker_is_rejected(self):
+        Path(self.process["log"]).write_text("AutomationTool exiting with ExitCode=0 (Success)\n", encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "raw log has no matching"):
+            helper.validate_native_results(self.index, self.junit, self.process, self.required)
+
+    def test_skipped_native_identity_is_rejected(self):
+        altered = copy.deepcopy(self.index)
+        altered["tests"][0]["state"] = "NotRun"
+        altered["succeeded"], altered["notRun"] = 44, 1
+        with self.assertRaisesRegex(ValueError, "native test did not pass"):
+            helper.validate_native_results(altered, self.junit, self.process, self.required)
+
     def test_stale_index_is_rejected(self):
         altered = {**self.index, "reportCreatedOn": "2026.06.17-21.06.18"}
         with self.assertRaisesRegex(ValueError, "timestamp"):
@@ -106,13 +125,47 @@ class BuildQaReceiptTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "failures"):
             helper.validate_native_results(self.index, self.junit, self.process, self.required)
 
+    def test_missing_native_junit_is_rejected(self):
+        with self.assertRaises(FileNotFoundError):
+            helper.validate_native_results(self.index, self.root / "missing-junit.xml", self.process, self.required)
+
+    def test_aggregate_only_junit_pass_is_rejected(self):
+        suite = ET.Element("testsuite", tests="1", failures="0", errors="0", skipped="0")
+        ET.SubElement(suite, "testcase", name="AutomationTestResult", time="0.0")
+        ET.ElementTree(suite).write(self.junit, encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "JUnit does not match the exact native suite"):
+            helper.validate_native_results(self.index, self.junit, self.process, self.required)
+
+    def test_skipped_junit_identity_is_rejected(self):
+        root = ET.parse(self.junit).getroot()
+        ET.SubElement(root.find("testcase"), "skipped")
+        root.set("skipped", "1")
+        ET.ElementTree(root).write(self.junit, encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "skipped tests"):
+            helper.validate_native_results(self.index, self.junit, self.process, self.required)
+
     def test_old_process_revision_is_rejected(self):
         ledger = {"demo_revision": "b" * 40, "revision_token": "776"}
         with self.assertRaisesRegex(ValueError, "stale process"):
             helper.validate_process(self.process, ledger, "run-win64-standalone-gauntlet-test-with-opencppcoverage")
 
     def test_wrapper_success_does_not_override_raw_uat_failure(self):
-        Path(self.process["log"]).write_text("AutomationTool exiting with ExitCode=1\n", encoding="utf-8")
+        ledger = {"demo_revision": "a" * 40, "revision_token": "776"}
+        for raw_exit in (1, 152):
+            Path(self.process["log"]).write_text(f"AutomationTool exiting with ExitCode={raw_exit}\n", encoding="utf-8")
+            with self.subTest(raw_exit=raw_exit), self.assertRaisesRegex(ValueError, "raw UAT"):
+                helper.validate_process(self.process, ledger, "run-win64-standalone-gauntlet-test-with-opencppcoverage")
+
+    def test_process_preserves_raw_wrapper_and_policy_results(self):
+        ledger = {"demo_revision": "a" * 40, "revision_token": "776"}
+        result = helper.validate_process(self.process, ledger, "run-win64-standalone-gauntlet-test-with-opencppcoverage")
+        self.assertEqual(result["wrapper_exit_code"], 0)
+        self.assertEqual(result["uat_exit_code"], 0)
+        self.assertEqual(result["raw_uat_exit_codes"], [0])
+        self.assertEqual(result["policy_result"], "passed")
+
+    def test_missing_raw_uat_exit_is_rejected(self):
+        Path(self.process["log"]).write_text("Wrapper exited with code 0\n", encoding="utf-8")
         ledger = {"demo_revision": "a" * 40, "revision_token": "776"}
         with self.assertRaisesRegex(ValueError, "raw UAT"):
             helper.validate_process(self.process, ledger, "run-win64-standalone-gauntlet-test-with-opencppcoverage")

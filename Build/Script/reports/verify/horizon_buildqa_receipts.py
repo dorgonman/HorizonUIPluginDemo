@@ -116,6 +116,14 @@ def validate_identity(ledger: dict, repository: Path) -> None:
             raise ValueError(f"Ledger Gitlink mismatch: {relative}")
 
 
+def validate_raw_uat_log(log: Path, label: str) -> list[int]:
+    text = log.read_text(encoding="utf-8-sig", errors="replace")
+    exits = [int(value) for value in re.findall(r"AutomationTool exiting with ExitCode=(-?\d+)", text)]
+    if not exits or any(exits):
+        raise ValueError(f"{label}: missing or nonzero raw UAT exit code")
+    return exits
+
+
 def validate_process(process: dict, ledger: dict, task: str) -> dict:
     if process.get("demo_revision") != ledger["demo_revision"] or str(process.get("revision_token")) != ledger["revision_token"]:
         raise ValueError(f"{task}: stale process identity")
@@ -127,14 +135,11 @@ def validate_process(process: dict, ledger: dict, task: str) -> dict:
     if completed < started:
         raise ValueError(f"{task}: invalid process interval")
     log = Path(process["log"]).resolve(strict=True)
-    text = log.read_text(encoding="utf-8-sig", errors="replace")
-    exits = [int(value) for value in re.findall(r"AutomationTool exiting with ExitCode=(-?\d+)", text)]
-    if not exits or any(exits):
-        raise ValueError(f"{task}: missing or nonzero raw UAT exit code")
+    exits = validate_raw_uat_log(log, task)
     return {"command": process["command"], "started_at": process["started_at"],
             "completed_at": process["completed_at"], "wrapper_exit_code": 0,
             "uat_exit_code": exits[-1], "raw_uat_exit_codes": exits,
-            "log": artifact(log, "execution-log")}
+            "policy_result": "passed", "log": artifact(log, "execution-log")}
 
 
 def validate_producer(producer: dict, ledger: dict) -> str:
@@ -542,13 +547,15 @@ def finalize(args: argparse.Namespace) -> dict:
                                   "tar_binding": "Isolated PATH shim forwards unchanged production arguments"},
               "created_at": datetime.now(timezone.utc).isoformat()}
     build_receipt = {**common, "kind": "build", "process": build, "uat_exit_code": build["uat_exit_code"],
-                     "wrapper_exit_code": 0, "producer": producer, "payload_proof": payload_proof,
+                     "wrapper_exit_code": build["wrapper_exit_code"], "policy_result": build["policy_result"],
+                     "producer": producer, "payload_proof": payload_proof,
                      "artifacts": [archive_records[0], archive_records[2], *sidecars, artifact(producer_snapshot, "standalone-producer-metadata")]}
     if preparation_snapshot:
         build_receipt["package_preparation"] = preparation
         build_receipt["artifacts"].append(artifact(preparation_snapshot, "standalone-qa-preparation-receipt"))
     qa_receipt = {**common, "kind": "qa", "process": qa, "uat_exit_code": qa["uat_exit_code"],
-                  "wrapper_exit_code": 0, "tests": tests, "coverage": coverage,
+                  "wrapper_exit_code": qa["wrapper_exit_code"], "policy_result": qa["policy_result"],
+                  "tests": tests, "coverage": coverage,
                   "artifacts": [archive_records[1], *sidecars, artifact(index_path, "native-automation-index"),
                                 artifact(junit_path, "native-junit"), artifact(required_path, "required-test-evidence"), coverage]}
     write_object(destination / "build-receipt.json", build_receipt)

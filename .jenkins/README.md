@@ -251,6 +251,11 @@ A local replay uses the explicit receipt selector in the ledger. Jenkins upstrea
 
 The full suite must contain all 16 native HorizonUI tests and its functional tests with matching discovered, executed,
 selected-filter and JUnit counts. A boot-only or single aggregate test is insufficient.
+The consumer explicitly selects `gauntletTestSuite: 'full'`. Replay revalidates the hash-bound native index,
+JUnit, required-suite evidence and raw process log, including their matching members in the report TAR.
+Raw UAT status, wrapper status and policy result are separate receipt fields; wrapper zero cannot override raw UAT 152.
+Receipt branch, producer revision token, selector, library pins and producer game version must match their ledger chain.
+Game version and producer revision token are distinct values. Historical receipts without the required evidence remain historical.
 When OpenCppCoverage requires a shorter output path, pass the current XML with `--coverage-product`;
 the finalizer retains its byte hash and copies it into the isolated report staging.
 
@@ -266,6 +271,8 @@ skipped publication destinations, and prompt-only ContentPrep. It does not confi
 Focused verifier checks, from `Build/Base`:
 
 ```powershell
-pixi run python ../Script/reports/verify/horizon_buildqa_receipts_test.py -v
-pixi run python ../Script/reports/verify/horizon_release_replay_test.py -v
+pixi run python -B ../Script/reports/verify/horizon_buildqa_receipts_test.py -v
+pixi run python -B ../Script/reports/verify/horizon_release_replay_test.py -v
 ```
+
+See [HUI-BUG-0003 adoption audit](hui-bug-0003-adoption.md) for the shared-source comparison and the rejected live canary.
