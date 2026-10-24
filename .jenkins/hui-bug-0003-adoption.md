@@ -1,6 +1,6 @@
 # HUI-BUG-0003 shared-fix adoption audit
 
-Observed: 2026-10-24. Scope: HUI consumer validation, Base adoption and one rejected live canary.
+Observed: 2026-10-24. Scope: HUI consumer validation, Base adoption and two live canaries.
 The original cross-product Build/QA/Release acceptance remains open.
 
 ## Source ledger
@@ -9,8 +9,10 @@ The original cross-product Build/QA/Release acceptance remains open.
 |---|---|
 | HUI before the initial consumer fix | `fc06dd731f600178c46b3bf1c1a264b4ce3f5757`; `.jenkins/config.groovy` Git blob `aeab241cd0a9daf973702c5427579324555b525e` |
 | HUI Build 680 source | `f06a86fe9b6f4a06cb2e89110431512f131e61dc`; Base gitlink `3792de7422b285f36ffe890636e468dfd3613125` |
-| Adopted Base owner fix | `819a7a59fd58b81dff82796278e49fd8924b86ae`, published on Base main for HUP-BUG-0033; parent `0bb3792b019a39819845d662aaf6473c6414ad06` |
-| Published Unreal library main | `af9facfc87dd6ee79a4448b5adfc06cf002182e5`; `vars/unrealTest.groovy` SHA-256 `5999c788179f9a5bb35c3b53c09cf301ddd0adb23942efa8c06eacf9de3eab85` |
+| Base semantic-loader fix used by Build 681 | `819a7a59fd58b81dff82796278e49fd8924b86ae`, published on Base main for HUP-BUG-0033; parent `0bb3792b019a39819845d662aaf6473c6414ad06` |
+| Adopted Base producer-writer fix | `a086e788954bc7d0881e755bd4da817973060228`, published and read back on Base main for HUP-BUG-0034; parent `819a7a59fd58b81dff82796278e49fd8924b86ae` |
+| Unreal library used by Build 681 | `af9facfc87dd6ee79a4448b5adfc06cf002182e5`; `vars/unrealTest.groovy` SHA-256 `5999c788179f9a5bb35c3b53c09cf301ddd0adb23942efa8c06eacf9de3eab85` |
+| Published Unreal producer repair | `97eb8d69ac6ac8edfe51c6fc03fbfe70b0cd7e89`, main readback for HUP-BUG-0034; `vars/unrealBuild.groovy` SHA-256 `0503c812bf9fb9eebb16e0dc0740c84088f80dbf91d750da97683c9780ff1913`; readback resource SHA-256 `2083574dba56246da8d2f25c8d95aae1e159d98cc9e74caa2ea595b283fc9cc1` |
 | HUP-BUG-0027 fix ancestry | `afdd040733da552a6d14b95715a1188f78c2fd0d` is reachable from the verified Unreal library main |
 | Loaded common library in HUI Build 679 | `eb876a9f2ac5237dd2d649b7e9b814dd07f233c8` |
 | Previous release verifier | `Build/Script/reports/verify/horizon_release_replay.py` Git blob `4dfa291f3e35061a353d51c34453afe15c4e4b6a` |
@@ -33,7 +35,7 @@ The regression fixtures include a complete passing native suite and explicit
 negative controls. They are verifier tests, not evidence of a new engine or Jenkins run.
 Historical 2026-09-30 receipts and their producer revision remain unchanged.
 
-## Current live gate readback
+## Build 680 gate readback
 
 The single governed canary **680**, queue 8618, is terminal `FAILURE`. Actual SCM
 selects Demo `f06a86fe`, Base `3792de74`, Unreal `af9facfc` and common `eb876a9f`.
@@ -93,6 +95,59 @@ and C++ report-fallback contracts passed. These are local fixture results. They
 do not qualify a fresh Unreal Build/QA chain or relabel Build 680 as passing.
 Both existing full offline finalizers still pin the historical c8d76ef6 library
 export and must not be relabelled as validation of this af9facfc Jenkins run.
+
+## Build 681 and producer repair
+
+The separately authorized canary **681**, queue **8622**, is terminal `SUCCESS`.
+It used HUI `cae90f93`, Base `819a7a59`, Unreal `af9facfc` and common `eb876a9f`.
+Actual test evidence contains 16 native and 29 exact functional successes, with
+no failure, error or skip. Raw test UAT exited zero; wrapper and report-policy
+results were checked separately. The required full selector, filter, reason and
+300-second budget remained intact. Strict product coverage was 1422/2217 lines
+across 29 classes. These are Build681 results, not results of the later repair.
+
+All three archives passed complete byte, safe-member and CSV/summary hash gates:
+
+| Build681 archive | Bytes | SHA-256 |
+|---|---|---|
+| BuildMetadata | 307,200 | `3eb8444f20b9a8a9ed4748757350af900fc8c3f8ab7c1c42fd26d240dce24326` |
+| StandaloneTestReport | 57,436,160 | `4cea80b25ef5a4beaa20bdb0acae8fb4b2a79517ff0458625a5cd8cc3558c14b` |
+| Standalone | 1,196,503,040 | `7a0179c0e2811bf4cccee7f52b14fcf25a776144b3f219c3ef75b8315214912c` |
+
+QA admission still fails: BuildMetadata omits the native producer JSON and uses
+numeric `sourceRevision="763"` instead of the full project Git SHA. Native test
+success and complete archive hashes cannot establish the missing producer
+binding. No acceptance receipt, QA, Publish or ContentPrep run was created.
+Build681 bytes and its spent attempt guard remain unchanged.
+
+HUP-BUG-0034's adopted Base repair writes a fresh same-directory temporary file,
+validates its exact seven native fields and types, and replaces the canonical
+file only on success. Directory, writer, missing-output and invalid-output
+failures preserve prior bytes, emit no false success and stop all four callers,
+including conditional-shell invocation. Native RevisionHash remains a prefix;
+GameVersion remains separate from the numeric producer revision.
+
+The Unreal repair captures the mandatory native record from the actual project
+root's `Intermediate/BuildArchive/Build/Metadata`, binds the full project HEAD,
+and freezes validated raw bytes. Aggregation validates the frozen fragment and
+descriptor, then requires exactly one regular archived producer member with the
+same SHA-256 and byte count. Later native-file or HEAD changes cannot regenerate
+the snapshot. Raw source branch and normalized archive filename remain distinct.
+
+Its independently reviewed five-file candidate passed 22 producer cases, six
+package cases and the full owner validation from a clean 272-file export, with no
+file drift. The installed Jenkins CPS transformer and in-memory class generation
+passed on the exact reviewed sources. This compile check does not execute the
+target or prove checkpoint/runtime behavior. Existing optional artifact/fragment
+token checks and method-resolution diagnostics still fail identically on immutable
+af9; their results are retained separately from the passing full validation.
+
+Both owner repairs are published on main and read back. HUI adopts Base through
+the gitlink; Jenkins consumes the Unreal global library from its published main.
+No dirty parent skill-repository pointer was changed. These local source gates
+do not establish a new producer run or repair historical681 evidence. This source
+delivery authorizes no additional Build or QA. HUI-BUG-0007 remains Review; the
+original cross-product/live acceptance and release chain remain open.
 
 ## ContentPrep provisioning handoff
 
