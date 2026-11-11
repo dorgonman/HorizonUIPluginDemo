@@ -35,7 +35,7 @@ How to Run Demo Project before purchase:(Only for Win64 editor build, no source 
   
 ----------------------------------------------
               HorizonUIPlugin
-                 5.8.0
+                 5.9.0
          http://dorgon.horizon-studio.net
           	dorgonman@hotmail.com
 ----------------------------------------------
@@ -44,7 +44,9 @@ How to Run Demo Project before purchase:(Only for Win64 editor build, no source 
 System Requirements
 -----------------------
 
-Supported UnrealEngine version: 4.11-5.8
+Supported UnrealEngine version: 4.11-5.9
+
+UE 5.9 Win64 validation passed: Visual Studio project generation, Editor/Game compilation, all 49 Editor automation tests, and Development cook/package. Packaged-app launch and other platforms remain unverified.
  
 
 -----------------------

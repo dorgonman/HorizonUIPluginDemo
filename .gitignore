@@ -5,6 +5,8 @@ Saved
 *.opensdf
 *.sdf
 *.sln
+*.slnx
+/Build/Windows/FileOpenOrder/
 *.suo
 *.xcodeproj
 *.xcworkspace

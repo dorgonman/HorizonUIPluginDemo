@@ -44,7 +44,7 @@ namespace UnrealGame
 		public override HorizonUIPluginDemoTestConfig GetConfiguration()
 		{
 			HorizonUIPluginDemoTestConfig Config = base.GetConfiguration();
-			Config.MaxDuration = 300;
+			Config.MaxDuration = Context.TestParams.ParseValue("MaxDuration", 300);
 			int ClientCount = Context.TestParams.ParseValue("numclients", 1);
 			bool WithServer = Context.TestParams.ParseParam("server");
 			int RequiredClientRoles = (ClientCount <= 0 && !WithServer) ? 1 : ClientCount;

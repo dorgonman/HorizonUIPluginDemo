@@ -1,6 +1,9 @@
 <Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="$(MSBuildProjectFullPath).props" Condition="Exists('$(MSBuildProjectFullPath).props')" />
   <PropertyGroup>
-    <UnrealEngineRoot>$(UNREAL_ENGINE_ROOT)</UnrealEngineRoot>
+    <UnrealEngineRoot Condition="'$(EngineDir)' != ''">$([System.IO.Path]::GetFullPath('$(EngineDir)\..'))</UnrealEngineRoot>
+    <UnrealEngineRoot Condition="'$(UnrealEngineRoot)' == ''">$(UNREAL_ENGINE_ROOT)</UnrealEngineRoot>
+    <UNREAL_INSTALLED_BUILD Condition="'$(UNREAL_INSTALLED_BUILD)' == '' and Exists('$(UnrealEngineRoot)\Engine\Build\InstalledBuild.txt')">1</UNREAL_INSTALLED_BUILD>
     <TargetFramework>net10.0</TargetFramework>
     <Configuration Condition=" '$(Configuration)' == '' ">Development</Configuration>
     <OutputType>Library</OutputType>

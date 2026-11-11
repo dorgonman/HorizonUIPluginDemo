@@ -24,7 +24,7 @@ def projectConfig() {
         windowsAgentLabel:   'windows && unreal',
         macAgentLabel:       'mac && unreal',
         linuxAgentLabel:     'linux && unreal',
-        unrealEngineRoot:    'H:/EpicGames/Installed/UE_5.8',
+        unrealEngineRoot:    'H:/EpicGames/Installed/UE_5.9',
         // Leave compiler selection to UE/AutoSDK by default. Build/Base preflight
         // fails non-preferred explicit -CompilerVersion values before UBT.
         kanobuildUbtArgs:    '',
