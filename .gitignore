@@ -46,3 +46,5 @@ Releases
 /Build/**/obj/
 Script/platform/win64/standalone/.kano/
 /nul
+Build/HorizonUIPluginDemo.Automation/HorizonUIPluginDemo.Automation.csproj.props
+Build/Windows/ChunkLayerInfo/
