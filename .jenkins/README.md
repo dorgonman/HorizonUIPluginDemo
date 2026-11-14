@@ -132,8 +132,8 @@ The following steps are required before the first run:
 
 The Publish and ContentPrep adapters select the published Unreal library commit
 `c8d76ef66589910c489f5f0a821bf9b24f322fe9`. Publish explicitly selects the named
-`horizon-ui` profile, the 5.8 metadata gate, and committed
-`Docs/releases/5.8.0.md`. Build/Base is a separate Git dependency; its revision
+`horizon-ui` profile, the 5.9 metadata gate, and committed
+`Docs/releases/5.9.0.md`. Build/Base is a separate Git dependency; its revision
 does not select the Jenkins shared library.
 
 `.jenkins/Release/replay.json` is the offline acceptance parameter preset. The
@@ -147,7 +147,7 @@ HorizonUI is a paid Marketplace plugin. Its GitHub asset policy is notes-only;
 Marketplace zip, NuGet, report, coverage, checksum, and manifest payloads remain
 internal. An offline Marketplace upload receipt has `status=dry-run` and
 `confirmed=false`. The compatibility profile still describes site engine 5.7;
-Pages acceptance remains skipped until that owner field is corrected for 5.8.
+Pages acceptance remains skipped until that owner field is corrected for 5.9.
 
 The deploy job consumes:
 

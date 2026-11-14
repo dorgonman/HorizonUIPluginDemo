@@ -6,8 +6,8 @@
 unrealReleaseDeployPipeline(
   releaseProfile: [name: 'horizon-ui'],
   projectName: 'HorizonUIPluginDemo',
-  expectedUnrealEngineVersion: '5.8.0',
-  releaseNotesFile: 'Docs/releases/5.8.0.md',
+  expectedUnrealEngineVersion: '5.9.0',
+  releaseNotesFile: 'Docs/releases/5.9.0.md',
   marketplacePluginName: 'HorizonUIPlugin',
   githubPagesCname: 'ue-horizonuiplugin.kanohorizonia.com'
 )

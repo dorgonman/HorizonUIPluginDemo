@@ -9,9 +9,9 @@
   "publish_parameters": {
     "UPSTREAM_JOB_TYPE": "Development",
     "bUseSpecificUpstreamBuild": true,
-    "RELEASE_VERSION": "5.8.0",
-    "EXPECTED_UNREAL_ENGINE_VERSION": "5.8.0",
-    "RELEASE_NOTES_FILE": "Docs/releases/5.8.0.md",
+    "RELEASE_VERSION": "5.9.0",
+    "EXPECTED_UNREAL_ENGINE_VERSION": "5.9.0",
+    "RELEASE_NOTES_FILE": "Docs/releases/5.9.0.md",
     "MARKETPLACE_PLUGIN_NAME": "HorizonUIPlugin",
     "MARKETPLACE_UPLOAD_ACTION": "DRY_RUN",
     "GITHUB_RELEASE_ACTION": "SKIP",
@@ -26,8 +26,8 @@
   },
   "content_prep_parameters": {
     "SOURCE_BRANCH": "main",
-    "RELEASE_VERSION": "5.8.0",
-    "RELEASE_TAG": "v5.8.0",
+    "RELEASE_VERSION": "5.9.0",
+    "RELEASE_TAG": "v5.9.0",
     "DRY_RUN": true,
     "AI_CONTENT_COMMAND": "",
     "DISCOVER_AGENT_MODELS": false,
