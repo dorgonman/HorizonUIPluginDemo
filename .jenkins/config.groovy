@@ -46,6 +46,19 @@ def projectConfig() {
         reportRoot:         'Intermediate/BuildArtifacts/BuildPackage',
         kanoReportRendererMode: 'auto',
         slug:               'HorizonUIPluginDemo',
+        // The QA lane consumes the packaged client from the upstream Build lane and
+        // re-runs the Gauntlet suite against it; the coverage evidence for this
+        // product is published by the Build lane (Build/Test #36, coverage enabled).
+        //
+        // The QA lane's own coverage collection is disabled on purpose: its coverage
+        // policy is optional by default, but the current-run coverage payload is not
+        // staged into the canonical report root in the consume-upstream QA mode
+        // (the published qa-coverage payload carries the right source identities while
+        // the canonical copy is absent, and the diagnostics then inspect a stale
+        // shared-workspace report root from an older UE 5.7 build). The optional
+        // coverage gate therefore failed the whole QA run with exit 67 even though
+        // every automation case passed (Jenkins QA/Development #230).
+        qaCoveragePolicy:   'disabled',
         scmCredentialId:    'dorgonman_azuredevops',
         macLoginKeychainCredentialId: 'MAC_LOGIN_USER',
         workspaceSlot:      'Package',
