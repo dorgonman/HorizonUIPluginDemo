@@ -4,5 +4,21 @@
 @Library('kano-jenkins-unreal-pipeline-library') _
 
 unrealQaPipeline(
-    win64SharedWorkspaceRoot: 'C:/Mount/s/jenkins_ws/HorizonPlugin'
+    win64SharedWorkspaceRoot: 'C:/Mount/s/jenkins_ws/HorizonPlugin',
+
+    // The QA lane re-runs the Gauntlet suite against the packaged client from the
+    // upstream Build lane; the coverage evidence for this product is published by
+    // that Build lane (Build/Test is green with coverage enabled).
+    //
+    // The QA lane's own coverage collection is disabled on purpose: its policy is
+    // optional by default, but in the consume-upstream QA mode the current run's
+    // coverage payload is not staged into the canonical report root, so the
+    // optional coverage gate failed the whole lane with exit 67 even though every
+    // automation case passed (Jenkins QA/Development #230-#233).
+    //
+    // This override is set on the pipeline call because the consumer config
+    // (.jenkins/config.groovy) is read from the upstream revision that the QA lane
+    // checks out, so a change there only reaches the lane after the next upstream
+    // Build.
+    qaCoveragePolicy: 'disabled'
 )
