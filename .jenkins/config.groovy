@@ -33,7 +33,14 @@ def projectConfig() {
         // Use these to route specific producer types to separate agent pools.
         // If unset, fall back to the base labels above.
         // Standalone producers:
-        win64StandaloneAgentLabel: '',   // override for Win64 standalone builds; '' = use windowsAgentLabel
+        // UE 5.9 builds must land on an agent that actually has the UE 5.9 engine
+        // installed. The shared library rotates Win64 targets across every online
+        // node that matches the label, and windowsbuilder01 only registers UE 5.8
+        // in its LauncherInstalled.dat, so a UE 5.9 target scheduled there fails
+        // to resolve the engine root (Jenkins HorizonRPGDemo Build/Shipping #105:
+        // "Unable to resolve Unreal Engine root ... EngineAssociation=5.9").
+        // The 'ue59' label marks the agent that provides the UE 5.9 installation.
+        win64StandaloneAgentLabel: 'windows && unreal && ue59',   // UE 5.9 agents only
         macStandaloneAgentLabel:   '',   // override for Mac standalone builds; '' = use macAgentLabel
         linuxStandaloneAgentLabel: '',   // override for Linux standalone builds; '' = use linuxAgentLabel
         // UGS producers:
