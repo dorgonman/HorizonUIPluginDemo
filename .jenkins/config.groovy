@@ -40,7 +40,15 @@ def projectConfig() {
         // to resolve the engine root (Jenkins HorizonRPGDemo Build/Shipping #105:
         // "Unable to resolve Unreal Engine root ... EngineAssociation=5.9").
         // The 'ue59' label marks the agent that provides the UE 5.9 installation.
-        win64StandaloneAgentLabel: 'windows && unreal && ue59',   // UE 5.9 agents only
+        // Win64 builds run on any UE 5.9 capable agent. Both Windows agents
+        // (PC-TiffanyHo and windowsbuilder01) provide UE 5.9 now, so the label
+        // stays on the generic expression and the shared library can rotate
+        // the Win64 targets across both of them.
+        //
+        // The engine resolver fails closed when an agent cannot provide the
+        // requested EngineAssociation, so an agent that loses its UE 5.9 install
+        // shows up as a loud build failure instead of a silent downgrade.
+        win64StandaloneAgentLabel: 'windows && unreal',   // Win64 standalone/server/plugin agents
         macStandaloneAgentLabel:   '',   // override for Mac standalone builds; '' = use macAgentLabel
         linuxStandaloneAgentLabel: '',   // override for Linux standalone builds; '' = use linuxAgentLabel
         // UGS producers:
