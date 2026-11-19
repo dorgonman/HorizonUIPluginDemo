@@ -24,7 +24,7 @@ Saved
 CookerOpenOrder.log
 EditorOpenOrder.log
 LastCoverageResults.log
-Releases
+/Releases/
 .scannerwork
 /Build/Script/**/bin/
 /Build/Script/**/obj/
