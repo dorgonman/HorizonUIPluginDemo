@@ -344,6 +344,21 @@ email: dorgonman@hotmail.com
 -----------------------
 
 
+*5.9.0
+
+* Upgrade to Unreal Engine 5.9.
+
+* [BugFix][DialogueMsgTextBlock] Fix text measurement after explicit line breaks in normal and BreakAll wrapping.
+
+* [BugFix] Use the registered HorizonUI module name in IHorizonUIModule::Get() and IsAvailable().
+
+* [BugFix] Remove an unreachable break in dialogue layout code for Mac compiler compatibility.
+
+* [Test] Expand regression coverage for wrap-mode settings and character classification,
+  dialogue decorators and tag queries, and multi-toggle state transitions.
+
+Full release notes: [Horizon UI Plugin 5.9.0](Docs/releases/5.9.0.md).
+
 *5.8.0
 
 	Upgrade to 5.8.0
