@@ -56,7 +56,16 @@ def projectConfig() {
         // coverage policy" (Jenkins HorizonQuestDemo Build/Development #117).
         // The "ue59-build" label marks that agent. The Android, Mac and iOS plugin
         // targets keep their own agent labels and are unaffected by this pin.
-        win64StandaloneAgentLabel: 'windows && unreal && ue59-build',   // UE 5.9 Win64 toolchain host
+        // Win64 builds run on any UE 5.9 capable agent. Both Windows agents
+        // (PC-TiffanyHo and windowsbuilder01) provide UE 5.9 and the coverage
+        // producer now, so the shared library can rotate the Win64 targets
+        // across both of them.
+        //
+        // The engine resolver and the coverage preflight both fail closed when an
+        // agent cannot provide what the build needs, so a missing engine or a
+        // missing coverage producer shows up as a loud build failure instead of a
+        // silent downgrade.
+        win64StandaloneAgentLabel: 'windows && unreal',   // Win64 standalone/server/plugin agents
         macStandaloneAgentLabel:   '',   // override for Mac standalone builds; '' = use macAgentLabel
         linuxStandaloneAgentLabel: '',   // override for Linux standalone builds; '' = use linuxAgentLabel
         // UGS producers:
