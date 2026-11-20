@@ -48,7 +48,15 @@ def projectConfig() {
         // The engine resolver fails closed when an agent cannot provide the
         // requested EngineAssociation, so an agent that loses its UE 5.9 install
         // shows up as a loud build failure instead of a silent downgrade.
-        win64StandaloneAgentLabel: 'windows && unreal',   // Win64 standalone/server/plugin agents
+        // The UE 5.9 Win64 lanes (standalone, server and plugin) run on the agent
+        // that provides the full toolchain: UE 5.9 plus the OpenCppCoverage
+        // producer. The other Windows agent has UE 5.9 but no coverage producer,
+        // so its coverage preflight fails closed with
+        // "Coverage producer preflight failed: OpenCppCoverage not found for required
+        // coverage policy" (Jenkins HorizonQuestDemo Build/Development #117).
+        // The "ue59-build" label marks that agent. The Android, Mac and iOS plugin
+        // targets keep their own agent labels and are unaffected by this pin.
+        win64StandaloneAgentLabel: 'windows && unreal && ue59-build',   // UE 5.9 Win64 toolchain host
         macStandaloneAgentLabel:   '',   // override for Mac standalone builds; '' = use macAgentLabel
         linuxStandaloneAgentLabel: '',   // override for Linux standalone builds; '' = use linuxAgentLabel
         // UGS producers:
