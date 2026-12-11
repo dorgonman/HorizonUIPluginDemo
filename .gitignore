@@ -49,3 +49,8 @@ Script/platform/win64/standalone/.kano/
 Build/HorizonUIPluginDemo.Automation/HorizonUIPluginDemo.Automation.csproj.props
 Build/Windows/ChunkLayerInfo/
 /Build/HorizonUIPluginDemo.Automation/uatobj/
+# UAT build byproducts (BuildCookRun writes Build/Windows/{ChunkLayerInfo,FileOpenOrder})
+/Build/Windows/
+# Python bytecode from Build/Script utilities
+__pycache__/
+*.pyc
