@@ -1,3 +1,9 @@
+## Get it on Fab
+
+[Horizon UI Plugin on Fab](https://www.fab.com/listings/8a023ac1-4071-4d7e-b515-eaef5fb9690e) — USD 19.99 (price checked 2026-12-13; see the Fab page for current pricing and licensing).
+
+Try before you buy: this demo project plus the free NuGet editor build ([nuget.org/packages/HorizonUIPluginDemo](https://www.nuget.org/packages/HorizonUIPluginDemo/)) let you run the packaged demo before purchase. See "How to Run Demo Project before purchase" below.
+
 [Marketplace](https://www.unrealengine.com/marketplace/en-US/horizon-ui-plugin)
 
 ## Official product page
