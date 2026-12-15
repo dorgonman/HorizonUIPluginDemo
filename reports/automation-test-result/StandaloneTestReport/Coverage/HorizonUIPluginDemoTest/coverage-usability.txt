@@ -1,0 +1,13 @@
+classes=40
+expected_modules=*HorizonUIPluginDemo*
+expected_sources=Plugins/HorizonUIPlugin/Source/HorizonUI
+line_elements=4702
+lines_covered=1506
+lines_valid=2321
+methods=285
+missing_modules=
+missing_sources=
+packages=3
+path=E:\EpicGames\Installed\UE_5.9\HorizonUIPluginDemo\Intermediate\BuildArtifacts\BuildPackage\Win64\main\5.9.0.779\Development\StandaloneTestReport\Coverage\HorizonUIPluginDemoTest\cobertura.xml
+reason=expected-coverage-present
+status=usable

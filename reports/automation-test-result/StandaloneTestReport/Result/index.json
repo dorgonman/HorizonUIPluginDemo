@@ -15,13 +15,13 @@
 			"appInstanceLog": ""
 		}
 	],
-	"reportCreatedOn": "2026.06.18-21.41.01",
-	"succeeded": 39,
+	"reportCreatedOn": "2026.11.23-19.10.46",
+	"succeeded": 49,
 	"succeededWithWarnings": 0,
 	"failed": 0,
 	"notRun": 0,
 	"inProcess": 0,
-	"totalDuration": 18.100522994995117,
+	"totalDuration": 18.30740737915039,
 	"comparisonExported": true,
 	"comparisonExportDirectory": "[redacted-path]",
 	"tests": [
@@ -31,10 +31,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.0049994029104709625,
-			"dateTime": "2026.06.18-21.40.18",
+			"duration": 0.001708000898361206,
+			"dateTime": "2026.11.23-19.10.27",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -46,10 +46,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.004921700805425644,
-			"dateTime": "2026.06.18-21.40.21",
+			"duration": 0.0015631988644599915,
+			"dateTime": "2026.11.23-19.10.27",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -61,10 +61,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.011825498193502426,
-			"dateTime": "2026.06.18-21.40.21",
+			"duration": 0.00144219771027565,
+			"dateTime": "2026.11.23-19.10.27",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -76,10 +76,100 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.00346369668841362,
-			"dateTime": "2026.06.18-21.40.21",
+			"duration": 0.0014995001256465912,
+			"dateTime": "2026.11.23-19.10.27",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "BlueprintClassPath",
+			"fullTestPath": "Plugin.UnitTests.HorizonUI.Runtime.BlueprintClassPath",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"0A6A89204988F1A3EE0D488C012A7579"
+			],
+			"duration": 0.0015868991613388062,
+			"dateTime": "2026.11.23-19.10.27",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "DialogueSpaceDecorator",
+			"fullTestPath": "Plugin.UnitTests.HorizonUI.Runtime.DialogueSpaceDecorator",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"0A6A89204988F1A3EE0D488C012A7579"
+			],
+			"duration": 0.001486998051404953,
+			"dateTime": "2026.11.23-19.10.27",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "DialogueTagQuery",
+			"fullTestPath": "Plugin.UnitTests.HorizonUI.Runtime.DialogueTagQuery",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"0A6A89204988F1A3EE0D488C012A7579"
+			],
+			"duration": 0.0014348030090332031,
+			"dateTime": "2026.11.23-19.10.27",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "MultiToggleState",
+			"fullTestPath": "Plugin.UnitTests.HorizonUI.Runtime.MultiToggleState",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"0A6A89204988F1A3EE0D488C012A7579"
+			],
+			"duration": 0.0017831027507781982,
+			"dateTime": "2026.11.23-19.10.27",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "StringSearch",
+			"fullTestPath": "Plugin.UnitTests.HorizonUI.Runtime.StringSearch",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"0A6A89204988F1A3EE0D488C012A7579"
+			],
+			"duration": 0.0021265000104904175,
+			"dateTime": "2026.11.23-19.10.27",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "WrapClassification",
+			"fullTestPath": "Plugin.UnitTests.HorizonUI.Runtime.WrapClassification",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"0A6A89204988F1A3EE0D488C012A7579"
+			],
+			"duration": 0.0016754977405071259,
+			"dateTime": "2026.11.23-19.10.27",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -91,10 +181,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.00884849950671196,
-			"dateTime": "2026.06.18-21.40.21",
+			"duration": 0.0019371993839740753,
+			"dateTime": "2026.11.23-19.10.27",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -106,10 +196,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.011906798928976059,
-			"dateTime": "2026.06.18-21.40.22",
+			"duration": 0.0013483017683029175,
+			"dateTime": "2026.11.23-19.10.27",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -121,10 +211,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.005513198673725128,
-			"dateTime": "2026.06.18-21.40.22",
+			"duration": 0.0014366991817951202,
+			"dateTime": "2026.11.23-19.10.27",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -136,10 +226,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.00836380198597908,
-			"dateTime": "2026.06.18-21.40.22",
+			"duration": 0.001413099467754364,
+			"dateTime": "2026.11.23-19.10.27",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -151,10 +241,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.008490197360515594,
-			"dateTime": "2026.06.18-21.40.22",
+			"duration": 0.0014616027474403381,
+			"dateTime": "2026.11.23-19.10.27",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -166,10 +256,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.004781901836395264,
-			"dateTime": "2026.06.18-21.40.23",
+			"duration": 0.0017281994223594666,
+			"dateTime": "2026.11.23-19.10.27",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -181,34 +271,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.9758548140525818,
-			"dateTime": "2026.06.18-21.40.23",
+			"duration": 0.6450490951538086,
+			"dateTime": "2026.11.23-19.10.27",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "FDEF069444B73A28893AFA92B301D8C4"
+						"artifact": "CF135AC647739B041C0A1AABA9DDB542"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.24"
+					"timestamp": "2026.11.23-19.10.27"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "FDEF069444B73A28893AFA92B301D8C4",
+					"iD": "CF135AC647739B041C0A1AABA9DDB542",
 					"name": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -219,34 +309,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.5261170268058777,
-			"dateTime": "2026.06.18-21.40.25",
+			"duration": 0.4626739025115967,
+			"dateTime": "2026.11.23-19.10.28",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DynamicSizeBox' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "78ACFDA04FDB3C4A0CCD6182A2DA124F"
+						"artifact": "96FFA6CF44A34420B253B896A614A985"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.26"
+					"timestamp": "2026.11.23-19.10.28"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "78ACFDA04FDB3C4A0CCD6182A2DA124F",
+					"iD": "96FFA6CF44A34420B253B896A614A985",
 					"name": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DynamicSizeBox",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DynamicSizeBox/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DynamicSizeBox/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DynamicSizeBox/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DynamicSizeBox/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DynamicSizeBox/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DynamicSizeBox/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -257,34 +347,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.9722706079483032,
-			"dateTime": "2026.06.18-21.40.26",
+			"duration": 0.979734480381012,
+			"dateTime": "2026.11.23-19.10.28",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "852FE2104344755E407C68AE789904C2"
+						"artifact": "EF0CFE1C45D533BE32CC41B4B23B435D"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.27"
+					"timestamp": "2026.11.23-19.10.29"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "852FE2104344755E407C68AE789904C2",
+					"iD": "EF0CFE1C45D533BE32CC41B4B23B435D",
 					"name": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent/Windows/D3D12_SM6/Approved.png"
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent/Windows/D3D12_SM6/Delta.png",
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent/Windows/D3D12_SM6/Incoming.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -295,34 +385,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.41940799355506897,
-			"dateTime": "2026.06.18-21.40.27",
+			"duration": 0.39386188983917236,
+			"dateTime": "2026.11.23-19.10.29",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "F83FB40B461CE319BEB0BC9489051E5E"
+						"artifact": "2E49223145BCA816AE7A7A870F2CA3D6"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.28"
+					"timestamp": "2026.11.23-19.10.29"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "F83FB40B461CE319BEB0BC9489051E5E",
+					"iD": "2E49223145BCA816AE7A7A870F2CA3D6",
 					"name": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -333,34 +423,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.42754700779914856,
-			"dateTime": "2026.06.18-21.40.29",
+			"duration": 0.38609910011291504,
+			"dateTime": "2026.11.23-19.10.29",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "7208DD574360464DB11F8FA2C2B7B98A"
+						"artifact": "86160A34423467803EC88DA9A6E8478A"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.29"
+					"timestamp": "2026.11.23-19.10.30"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "7208DD574360464DB11F8FA2C2B7B98A",
+					"iD": "86160A34423467803EC88DA9A6E8478A",
 					"name": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -371,34 +461,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.45310890674591064,
-			"dateTime": "2026.06.18-21.40.30",
+			"duration": 0.39147889614105225,
+			"dateTime": "2026.11.23-19.10.30",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_WBP_RadioButtonMain' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "E5626BF04D9D7D22F2A202B05627E67D"
+						"artifact": "B8E28A4845BF2D8C6BD9B8835DBE5B24"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.30"
+					"timestamp": "2026.11.23-19.10.30"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "E5626BF04D9D7D22F2A202B05627E67D",
+					"iD": "B8E28A4845BF2D8C6BD9B8835DBE5B24",
 					"name": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_WBP_RadioButtonMain",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_WBP_RadioButtonMain/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_WBP_RadioButtonMain/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_WBP_RadioButtonMain/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_WBP_RadioButtonMain/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_WBP_RadioButtonMain/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_WBP_RadioButtonMain/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -409,34 +499,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.608837902545929,
-			"dateTime": "2026.06.18-21.40.31",
+			"duration": 0.6785842180252075,
+			"dateTime": "2026.11.23-19.10.30",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_AutoPageLine' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "9AC53AD84B322FE69D94929A5803ADC5"
+						"artifact": "B8858C594B3C7A704FDC62A001576890"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.32"
+					"timestamp": "2026.11.23-19.10.31"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "9AC53AD84B322FE69D94929A5803ADC5",
+					"iD": "B8858C594B3C7A704FDC62A001576890",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_AutoPageLine",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_AutoPageLine/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_AutoPageLine/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_AutoPageLine/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_AutoPageLine/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_AutoPageLine/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_AutoPageLine/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -447,34 +537,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.5352120995521545,
-			"dateTime": "2026.06.18-21.40.32",
+			"duration": 0.5818126797676086,
+			"dateTime": "2026.11.23-19.10.31",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_AutopagePadding' was similar!  Global Difference = 0.001184, Max Local Difference = 0.056086",
 						"context": "",
-						"artifact": "70F78D064F8986C45685E59E8D706336"
+						"artifact": "300D08594A1159124A3AED8CAC330785"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.33"
+					"timestamp": "2026.11.23-19.10.31"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "70F78D064F8986C45685E59E8D706336",
+					"iD": "300D08594A1159124A3AED8CAC330785",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_AutopagePadding",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_AutopagePadding/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_AutopagePadding/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_AutopagePadding/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_AutopagePadding/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_AutopagePadding/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_AutopagePadding/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -485,34 +575,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.4974345862865448,
-			"dateTime": "2026.06.18-21.40.33",
+			"duration": 0.5135546922683716,
+			"dateTime": "2026.11.23-19.10.31",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_EdgeCaseTest' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "58BECF67453613F7F37D92BE69072A4D"
+						"artifact": "6CCF039841CBCE099BFEC3821AE0BE2C"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.34"
+					"timestamp": "2026.11.23-19.10.32"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "58BECF67453613F7F37D92BE69072A4D",
+					"iD": "6CCF039841CBCE099BFEC3821AE0BE2C",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_EdgeCaseTest",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_EdgeCaseTest/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_EdgeCaseTest/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_EdgeCaseTest/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_EdgeCaseTest/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_EdgeCaseTest/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_EdgeCaseTest/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -523,34 +613,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.31230708956718445,
-			"dateTime": "2026.06.18-21.40.34",
+			"duration": 0.27654820680618286,
+			"dateTime": "2026.11.23-19.10.32",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "1A1D49FF409D82F0D18878A2C3605EB1"
+						"artifact": "F55314D343C795C8607E229E822B1E6D"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.35"
+					"timestamp": "2026.11.23-19.10.32"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "1A1D49FF409D82F0D18878A2C3605EB1",
+					"iD": "F55314D343C795C8607E229E822B1E6D",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -561,34 +651,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.44119590520858765,
-			"dateTime": "2026.06.18-21.40.35",
+			"duration": 0.37545549869537354,
+			"dateTime": "2026.11.23-19.10.32",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto01_Simple' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "94A6DC144FE15F4B74CA72BB01043983"
+						"artifact": "23903DEA47125007160F688132695A9E"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.36"
+					"timestamp": "2026.11.23-19.10.33"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "94A6DC144FE15F4B74CA72BB01043983",
+					"iD": "23903DEA47125007160F688132695A9E",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto01_Simple",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto01_Simple/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto01_Simple/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto01_Simple/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto01_Simple/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto01_Simple/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto01_Simple/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -599,34 +689,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.6493917107582092,
-			"dateTime": "2026.06.18-21.40.37",
+			"duration": 0.5294961929321289,
+			"dateTime": "2026.11.23-19.10.33",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple' was similar!  Global Difference = 0.003929, Max Local Difference = 0.095968",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple' was similar!  Global Difference = 0.003992, Max Local Difference = 0.100309",
 						"context": "",
-						"artifact": "014685BC44C34135916F41B3265F23E9"
+						"artifact": "A8E47E9C4C5BA1A440B0CCACDE3A15D7"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.37"
+					"timestamp": "2026.11.23-19.10.33"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "014685BC44C34135916F41B3265F23E9",
+					"iD": "A8E47E9C4C5BA1A440B0CCACDE3A15D7",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -637,34 +727,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.5071582198143005,
-			"dateTime": "2026.06.18-21.40.38",
+			"duration": 0.5300989747047424,
+			"dateTime": "2026.11.23-19.10.33",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto03_RichTextFont' was similar!  Global Difference = 0.000081, Max Local Difference = 0.008054",
 						"context": "",
-						"artifact": "DA3BF98548F0C09F0B53EA89BA4B5517"
+						"artifact": "EB289DDF4B9189C3A6D1F19158586DB2"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.39"
+					"timestamp": "2026.11.23-19.10.34"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "DA3BF98548F0C09F0B53EA89BA4B5517",
+					"iD": "EB289DDF4B9189C3A6D1F19158586DB2",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto03_RichTextFont",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto03_RichTextFont/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto03_RichTextFont/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto03_RichTextFont/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto03_RichTextFont/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto03_RichTextFont/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto03_RichTextFont/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -675,34 +765,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.3140895962715149,
-			"dateTime": "2026.06.18-21.40.40",
+			"duration": 0.2764014005661011,
+			"dateTime": "2026.11.23-19.10.34",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding' was similar!  Global Difference = 0.000594, Max Local Difference = 0.059414",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding' was similar!  Global Difference = 0.000623, Max Local Difference = 0.062307",
 						"context": "",
-						"artifact": "C4A472494968F15C9B581EB3F938A310"
+						"artifact": "B9019D1F4E971E805D0F3A89AE7A7450"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.40"
+					"timestamp": "2026.11.23-19.10.34"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "C4A472494968F15C9B581EB3F938A310",
+					"iD": "B9019D1F4E971E805D0F3A89AE7A7450",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -713,34 +803,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.3272894024848938,
-			"dateTime": "2026.06.18-21.40.41",
+			"duration": 0.3057461082935333,
+			"dateTime": "2026.11.23-19.10.34",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "CF9515644717429472FE2E8B6480CC4C"
+						"artifact": "6DEB1F7C4D467A70B526AAAB1FBCA41A"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.41"
+					"timestamp": "2026.11.23-19.10.34"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "CF9515644717429472FE2E8B6480CC4C",
+					"iD": "6DEB1F7C4D467A70B526AAAB1FBCA41A",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -751,34 +841,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 1.1380716562271118,
-			"dateTime": "2026.06.18-21.40.42",
+			"duration": 1.2111691236495972,
+			"dateTime": "2026.11.23-19.10.34",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto06_EventTrigger' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "E425DD824F3AC29649E6599568B21665"
+						"artifact": "D78038DE4D0FBF39B9DBB5A642AADAE7"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.43"
+					"timestamp": "2026.11.23-19.10.36"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "E425DD824F3AC29649E6599568B21665",
+					"iD": "D78038DE4D0FBF39B9DBB5A642AADAE7",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto06_EventTrigger",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto06_EventTrigger/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto06_EventTrigger/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto06_EventTrigger/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto06_EventTrigger/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto06_EventTrigger/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto06_EventTrigger/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -789,34 +879,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.30605170130729675,
-			"dateTime": "2026.06.18-21.40.44",
+			"duration": 0.28307628631591797,
+			"dateTime": "2026.11.23-19.10.36",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp' was similar!  Global Difference = 0.005623, Max Local Difference = 0.111834",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp' was similar!  Global Difference = 0.007340, Max Local Difference = 0.135079",
 						"context": "",
-						"artifact": "52F0309E436FCD5C23E9448A382CE71B"
+						"artifact": "990A451743EB4DA575F51AA0F1E664DD"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.44"
+					"timestamp": "2026.11.23-19.10.36"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "52F0309E436FCD5C23E9448A382CE71B",
+					"iD": "990A451743EB4DA575F51AA0F1E664DD",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -827,34 +917,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.5530449151992798,
-			"dateTime": "2026.06.18-21.40.45",
+			"duration": 0.530947208404541,
+			"dateTime": "2026.11.23-19.10.36",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText' was similar!  Global Difference = 0.001256, Max Local Difference = 0.100019",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText' was similar!  Global Difference = 0.002269, Max Local Difference = 0.200135",
 						"context": "",
-						"artifact": "BC3134A944BDA31EEEB6C6AD46D385E3"
+						"artifact": "BD22FCFD42BD212D401E9BAEA14A123D"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.45"
+					"timestamp": "2026.11.23-19.10.36"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "BC3134A944BDA31EEEB6C6AD46D385E3",
+					"iD": "BD22FCFD42BD212D401E9BAEA14A123D",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -865,34 +955,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 1.3924829959869385,
-			"dateTime": "2026.06.18-21.40.46",
+			"duration": 1.6418472528457642,
+			"dateTime": "2026.11.23-19.10.36",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound' was similar!  Global Difference = 0.000480, Max Local Difference = 0.035831",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "A79DB0FA4B0FF4EC579DF99B2B90DADC"
+						"artifact": "E856CE644841C282454C37995F001425"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.47"
+					"timestamp": "2026.11.23-19.10.38"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "A79DB0FA4B0FF4EC579DF99B2B90DADC",
+					"iD": "E856CE644841C282454C37995F001425",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound",
 					"type": "Comparison",
 					"files": {
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound/Windows/D3D12_SM6/Delta.png",
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound/Windows/D3D12_SM6/Incoming.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -903,34 +993,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.6419299244880676,
-			"dateTime": "2026.06.18-21.40.48",
+			"duration": 0.6745902895927429,
+			"dateTime": "2026.11.23-19.10.38",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto10_StyleInfo' was similar!  Global Difference = 0.006051, Max Local Difference = 0.218220",
 						"context": "",
-						"artifact": "26D859314816ED3FE7FE13A148800B67"
+						"artifact": "FB9D005F4CD4D8EF5FAAA6AF78DE48B7"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.49"
+					"timestamp": "2026.11.23-19.10.39"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "26D859314816ED3FE7FE13A148800B67",
+					"iD": "FB9D005F4CD4D8EF5FAAA6AF78DE48B7",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto10_StyleInfo",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto10_StyleInfo/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto10_StyleInfo/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto10_StyleInfo/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto10_StyleInfo/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto10_StyleInfo/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto10_StyleInfo/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -941,34 +1031,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 1.2252583503723145,
-			"dateTime": "2026.06.18-21.40.49",
+			"duration": 1.3667360544204712,
+			"dateTime": "2026.11.23-19.10.39",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto11_AutoPage' was similar!  Global Difference = 0.001731, Max Local Difference = 0.112799",
 						"context": "",
-						"artifact": "3084671143C2882F3A7414874A8159DC"
+						"artifact": "4085FFE540A12368551A7FB247507EDD"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.50"
+					"timestamp": "2026.11.23-19.10.40"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "3084671143C2882F3A7414874A8159DC",
+					"iD": "4085FFE540A12368551A7FB247507EDD",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto11_AutoPage",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto11_AutoPage/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto11_AutoPage/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto11_AutoPage/Windows/D3D12_SM6/Approved.png"
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto11_AutoPage/Windows/D3D12_SM6/Delta.png",
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto11_AutoPage/Windows/D3D12_SM6/Incoming.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto11_AutoPage/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -979,34 +1069,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.897944986820221,
-			"dateTime": "2026.06.18-21.40.51",
+			"duration": 1.012863039970398,
+			"dateTime": "2026.11.23-19.10.40",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto12_AutoPage_Long' was similar!  Global Difference = 0.001707, Max Local Difference = 0.170621",
 						"context": "",
-						"artifact": "E40113BD4A9E3820A9A0DAB9CCA813E5"
+						"artifact": "C957DF724A561D2BBF2325BDF45BDD99"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.52"
+					"timestamp": "2026.11.23-19.10.41"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "E40113BD4A9E3820A9A0DAB9CCA813E5",
+					"iD": "C957DF724A561D2BBF2325BDF45BDD99",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto12_AutoPage_Long",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto12_AutoPage_Long/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto12_AutoPage_Long/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto12_AutoPage_Long/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto12_AutoPage_Long/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto12_AutoPage_Long/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto12_AutoPage_Long/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -1017,34 +1107,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.5230038166046143,
-			"dateTime": "2026.06.18-21.40.53",
+			"duration": 0.5264976024627686,
+			"dateTime": "2026.11.23-19.10.41",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto13_Justification' was similar!  Global Difference = 0.001032, Max Local Difference = 0.034385",
 						"context": "",
-						"artifact": "0AC8908748F2360B1DDC4FA83A29FFF5"
+						"artifact": "31993FC74A99A1AB4A734CBD14A059BE"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.53"
+					"timestamp": "2026.11.23-19.10.42"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "0AC8908748F2360B1DDC4FA83A29FFF5",
+					"iD": "31993FC74A99A1AB4A734CBD14A059BE",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto13_Justification",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto13_Justification/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto13_Justification/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto13_Justification/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto13_Justification/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto13_Justification/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto13_Justification/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -1055,34 +1145,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.49891501665115356,
-			"dateTime": "2026.06.18-21.40.54",
+			"duration": 0.5554473996162415,
+			"dateTime": "2026.11.23-19.10.42",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto14_SpriteSheet' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "64D7E9DB4D78685127F80285712BC5B8"
+						"artifact": "FF054D2A4F05A3F9B5CFD5ABB2E44F55"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.54"
+					"timestamp": "2026.11.23-19.10.42"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "64D7E9DB4D78685127F80285712BC5B8",
+					"iD": "FF054D2A4F05A3F9B5CFD5ABB2E44F55",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto14_SpriteSheet",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto14_SpriteSheet/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto14_SpriteSheet/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto14_SpriteSheet/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto14_SpriteSheet/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto14_SpriteSheet/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto14_SpriteSheet/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -1093,34 +1183,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.41955849528312683,
-			"dateTime": "2026.06.18-21.40.55",
+			"duration": 0.38072699308395386,
+			"dateTime": "2026.11.23-19.10.42",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox' was similar!  Global Difference = 0.000095, Max Local Difference = 0.009549",
 						"context": "",
-						"artifact": "63823FCA46EDBB15BF86D18EEE286195"
+						"artifact": "AF664672448E5F8793C093AFE29DBFFE"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.55"
+					"timestamp": "2026.11.23-19.10.43"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "63823FCA46EDBB15BF86D18EEE286195",
+					"iD": "AF664672448E5F8793C093AFE29DBFFE",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -1131,34 +1221,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.579423725605011,
-			"dateTime": "2026.06.18-21.40.56",
+			"duration": 0.5250709056854248,
+			"dateTime": "2026.11.23-19.10.43",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto16_RubyText' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "7E51436640635A0E84D6ED96EDD73710"
+						"artifact": "AC470EC54C6E8E6C3918429D5328E165"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.57"
+					"timestamp": "2026.11.23-19.10.43"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "7E51436640635A0E84D6ED96EDD73710",
+					"iD": "AC470EC54C6E8E6C3918429D5328E165",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto16_RubyText",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto16_RubyText/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto16_RubyText/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto16_RubyText/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto16_RubyText/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto16_RubyText/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto16_RubyText/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -1169,34 +1259,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.8624154925346375,
-			"dateTime": "2026.06.18-21.40.57",
+			"duration": 0.9495192170143127,
+			"dateTime": "2026.11.23-19.10.43",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "6F99300B46BB92179EC410991483B6E3"
+						"artifact": "551BAC664D54958A49501E9F0619E763"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.58"
+					"timestamp": "2026.11.23-19.10.44"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "6F99300B46BB92179EC410991483B6E3",
+					"iD": "551BAC664D54958A49501E9F0619E763",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator",
 					"type": "Comparison",
 					"files": {
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator/Windows/D3D12_SM6/Delta.png",
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator/Windows/D3D12_SM6/Incoming.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -1207,34 +1297,34 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.4887508153915405,
-			"dateTime": "2026.06.18-21.40.59",
+			"duration": 0.5289431810379028,
+			"dateTime": "2026.11.23-19.10.44",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto18_NewPageTag' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "20926C5542192BDEE19AB69FAAB89EFA"
+						"artifact": "738ADE3B4813D2E56117208355A2885F"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.40.59"
+					"timestamp": "2026.11.23-19.10.45"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "20926C5542192BDEE19AB69FAAB89EFA",
+					"iD": "738ADE3B4813D2E56117208355A2885F",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto18_NewPageTag",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto18_NewPageTag/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto18_NewPageTag/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto18_NewPageTag/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto18_NewPageTag/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto18_NewPageTag/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto18_NewPageTag/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
@@ -1245,37 +1335,97 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"BB3F5130426BBD1C802CD286B219FF10"
+				"0A6A89204988F1A3EE0D488C012A7579"
 			],
-			"duration": 0.5333349108695984,
-			"dateTime": "2026.06.18-21.41.00",
+			"duration": 0.5501840114593506,
+			"dateTime": "2026.11.23-19.10.45",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto20_Binlker' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "D102CEF8492D77F46E32A1AA3B55260C"
+						"artifact": "23996E7D46F0CEB259C46C8C777E9AA7"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.06.18-21.41.00"
+					"timestamp": "2026.11.23-19.10.45"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "D102CEF8492D77F46E32A1AA3B55260C",
+					"iD": "23996E7D46F0CEB259C46C8C777E9AA7",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto20_Binlker",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto20_Binlker/Windows/D3D12_SM6/Incoming.png",
-						"difference": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto20_Binlker/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/55116800/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto20_Binlker/Windows/D3D12_SM6/Approved.png"
+						"unapproved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto20_Binlker/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto20_Binlker/Windows/D3D12_SM6/Delta.png",
+						"approved": "imageCompare/60351404/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto20_Binlker/Windows/D3D12_SM6/Approved.png"
 					}
 				}
 			]
+		},
+		{
+			"testDisplayName": "Empty",
+			"fullTestPath": "Project.Functional Tests.Tests.Rendering.GPUSort.Empty",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"0A6A89204988F1A3EE0D488C012A7579"
+			],
+			"duration": 0.001075897365808487,
+			"dateTime": "2026.11.23-19.10.45",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "IndirectDispatch",
+			"fullTestPath": "Project.Functional Tests.Tests.Rendering.GPUSort.IndirectDispatch",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"0A6A89204988F1A3EE0D488C012A7579"
+			],
+			"duration": 0.0975009948015213,
+			"dateTime": "2026.11.23-19.10.45",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "Large",
+			"fullTestPath": "Project.Functional Tests.Tests.Rendering.GPUSort.Large",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"0A6A89204988F1A3EE0D488C012A7579"
+			],
+			"duration": 0.11297489702701569,
+			"dateTime": "2026.11.23-19.10.45",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "Small",
+			"fullTestPath": "Project.Functional Tests.Tests.Rendering.GPUSort.Small",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"0A6A89204988F1A3EE0D488C012A7579"
+			],
+			"duration": 0.00600539892911911,
+			"dateTime": "2026.11.23-19.10.46",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
 		}
 	]
 }

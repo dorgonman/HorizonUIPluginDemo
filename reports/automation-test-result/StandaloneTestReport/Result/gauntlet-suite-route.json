@@ -1,0 +1,8 @@
+{
+  "automationFilter": "StartsWith:Plugin+StartsWith:_Game+StartsWith:Project.Functional Tests",
+  "contractId": "kano-gauntlet-suite-route-v1",
+  "reason": "UI full coverage lane includes native and functional regressions",
+  "state": "required",
+  "suiteKey": "full",
+  "timeoutSeconds": 300
+}

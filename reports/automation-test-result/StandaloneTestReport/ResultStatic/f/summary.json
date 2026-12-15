@@ -4,11 +4,11 @@
   "stats": [
     [
       "Total tests",
-      "39"
+      "49"
     ],
     [
       "Passed",
-      "39"
+      "49"
     ],
     [
       "Warnings",
@@ -24,7 +24,7 @@
     ],
     [
       "Duration (s)",
-      "18.101"
+      "18.307"
     ],
     [
       "Build matrix",
@@ -32,31 +32,31 @@
     ],
     [
       "Selected build root",
-      "H:\\EpicGames\\Installed\\UE_5.8/HorizonUIPluginDemo/Intermediate/BuildArtifacts/BuildPackage/Win64/main/5.8.0.738/Development/Standalone"
+      "E:\\EpicGames\\Installed\\UE_5.9/HorizonUIPluginDemo/Intermediate/BuildArtifacts/BuildPackage/Win64/main/5.9.0.779/Development/Standalone"
     ],
     [
       "Adapter target",
-      "H:\\EpicGames\\Installed\\UE_5.8\\HorizonUIPluginDemo\\Intermediate\\BuildArtifacts\\BuildPackage\\Win64\\main\\5.8.0.738\\Development\\Standalone"
+      "E:\\EpicGames\\Installed\\UE_5.9\\HorizonUIPluginDemo\\Intermediate\\BuildArtifacts\\BuildPackage\\Win64\\main\\5.9.0.779\\Development\\Standalone"
     ],
     [
       "Host machine",
-      "DESKTOP-576FRHA"
+      "PC-TiffanyHo"
     ],
     [
       "Host OS",
-      "Microsoft Windows 11 Pro"
+      "Microsoft Windows 10 �M�~��"
     ],
     [
       "Host CPU",
-      "AMD Ryzen 9 5950X 16-Core Processor"
+      "Intel(R) Core(TM) i7-7700K CPU @ 4.20GHz"
     ],
     [
       "Host memory (GiB)",
-      "127.92"
+      "31.96"
     ],
     [
       "Host GPU(s)",
-      "NVIDIA GeForce RTX 3090"
+      "NVIDIA GeForce RTX 3070"
     ]
   ]
 }

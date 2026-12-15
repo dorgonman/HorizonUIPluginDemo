@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "contractId": "kano-report-site-v1",
   "title": "HorizonUIPluginDemoTest Reports",
-  "generatedAt": "2026-06-18T21:41:23Z",
+  "generatedAt": "2026-11-23T19:11:17Z",
   "reportRoot": ".",
   "cards": [
     {
@@ -53,22 +53,6 @@
         "publishWhenMissing": false
       },
       "href": "Coverage/HorizonUIPluginDemoTest/report-html/index.html"
-    },
-    {
-      "id": "cpp-native-coverage-html",
-      "title": "Native provider HTML",
-      "kind": "native-html",
-      "status": "present",
-      "required": false,
-      "sourcePath": "Coverage/HorizonUIPluginDemoTest/native-html/index.html",
-      "sourceFormat": "html",
-      "evidenceRole": "supporting-report",
-      "linkPolicy": {
-        "relative": true,
-        "targetExists": true,
-        "publishWhenMissing": false
-      },
-      "href": "Coverage/HorizonUIPluginDemoTest/native-html/index.html"
     },
     {
       "id": "cpp-coverage-summary",
@@ -124,10 +108,10 @@
     "reason": "Coverage report contains valid line data",
     "slug": "HorizonUIPluginDemoTest",
     "xmlPath": "Coverage/HorizonUIPluginDemoTest/cobertura.xml",
-    "linesValid": 2575,
-    "linesCovered": 1617,
-    "packageCount": 1,
-    "classCount": 37,
-    "sourceFileCount": 37
+    "linesValid": 2321,
+    "linesCovered": 1506,
+    "packageCount": 3,
+    "classCount": 40,
+    "sourceFileCount": 36
   }
 }

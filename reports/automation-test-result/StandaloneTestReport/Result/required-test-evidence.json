@@ -1,0 +1,12 @@
+{
+  "authoritativeSource": "index.json",
+  "automationFilter": "StartsWith:Plugin+StartsWith:_Game+StartsWith:Project.Functional Tests",
+  "contractId": "kano-required-test-evidence-v1",
+  "discoveredTestCount": 49,
+  "executedTestCount": 49,
+  "matchedExecutedTestCount": 49,
+  "message": "Required suite reported 49 executed test case(s) (49 discovered), including 49 selected-filter match(es).",
+  "requiredReason": "UI full coverage lane includes native and functional regressions",
+  "status": "passed",
+  "suiteKey": "full"
+}
