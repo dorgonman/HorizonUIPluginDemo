@@ -1,7 +1,7 @@
 // .jenkins/Release/Publish.Jenkinsfile — release publish entrypoint.
 // Consumes upstream artifacts, syncs public GitHub mirror, publishes NuGet,
 // and builds/publishes the public GitHub Pages site.
-@Library('kano-jenkins-unreal-pipeline-library@c8d76ef66589910c489f5f0a821bf9b24f322fe9') _
+@Library('kano-jenkins-unreal-pipeline-library') _
 
 unrealReleaseDeployPipeline(
   releaseProfile: [name: 'horizon-ui'],
