@@ -793,3 +793,16 @@ Update to 4.25
 	NEW: First Version including core features.
 			1. HorizonFlipbookWidget
 			2. HorizonDialogueMsgTextBlock
+
+## Ark Observatory showcase scene
+
+The product-page screenshots come from a playable showcase scene in this demo:
+open `Content/Showcase/ArkTerminal.umap` (`/Game/Showcase/ArkTerminal`) in the
+editor and press Play, or launch the project with that map. Three scenarios are
+selected with the `-ArkView=` command-line argument:
+
+- `-ArkView=dialogue` — route dialogue (rich text, ruby, hyperlink, responses)
+- `-ArkView=terminal` — star chart terminal (data rows, status chips)
+- `-ArkView=decision` — decision prompt (three course options)
+
+Example: `UnrealEditor.exe HorizonUIPluginDemo.uproject /Game/Showcase/ArkTerminal -game -ArkView=dialogue`
