@@ -45,10 +45,12 @@ void AArkGameMode::BeginPlay()
     APlayerController* PC = GetWorld()->GetFirstPlayerController();
     if (!PC || !PC->IsLocalController()) return;
 
-    for (TActorIterator<ACameraActor> Camera(GetWorld()); Camera; ++Camera)
+    // A single iterator step; the old for+break form trips
+    // -Wunreachable-code-loop-increment on Apple clang.
+    TActorIterator<ACameraActor> Camera(GetWorld());
+    if (Camera)
     {
         PC->SetViewTarget(*Camera);
-        break;
     }
     UArkPanel* Panel = CreateWidget<UArkPanel>(PC, UArkPanel::StaticClass());
     Panel->AddToViewport();

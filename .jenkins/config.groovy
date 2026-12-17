@@ -24,7 +24,10 @@ def projectConfig() {
         windowsAgentLabel:   'windows && unreal',
         macAgentLabel:       'mac && unreal',
         linuxAgentLabel:     'linux && unreal',
-        unrealEngineRoot:    'H:/EpicGames/Installed/UE_5.9',
+        // Engine resolution stays with the uproject EngineAssociation (5.9): the shared
+        // Build/Base resolver resolves it from the registry / LauncherInstalled.dat.
+        // Do not pin unrealEngineRoot here; a pinned root is injected as
+        // UNREAL_ENGINE_ROOT into every producer, including the macOS ones.
         // Leave compiler selection to UE/AutoSDK by default. Build/Base preflight
         // fails non-preferred explicit -CompilerVersion values before UBT.
         kanobuildUbtArgs:    '',
