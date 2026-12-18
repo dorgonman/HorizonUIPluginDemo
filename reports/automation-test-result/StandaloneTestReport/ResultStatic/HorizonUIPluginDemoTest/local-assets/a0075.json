@@ -1,11 +1,11 @@
 {
-	"creationTime": "2026.11.24-03.10.34",
+	"creationTime": "2026.12.18-04.55.28",
 	"sourcePlatform": "Windows",
 	"sourceRHI": "D3D12",
 	"idealApprovedFolderPath": "Test/Screenshots/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter/Windows/D3D12_SM6",
 	"approvedFilePath": "Test/Screenshots/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter/Windows/D3D12_SM6/ufdh6eyf-lipfhy_90fvxg.png",
-	"incomingFilePath": "../../../../BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/DeviceCache/Win64/LocalDevice0/UserDir/Saved/Automation/Tmp/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter/Windows/D3D12_SM6/dsdkq07hpid0agww_cegfa.png",
-	"comparisonFilePath": "../../../../BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/DeviceCache/Win64/LocalDevice0/UserDir/Saved/Automation/Tmp/Delta/ImageCompare-D0EA4EAD4E443A77D5C34A937E6F9C01.png",
+	"incomingFilePath": "../../../../BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/DeviceCache/Win64/LocalDevice0/UserDir/Saved/Automation/Tmp/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter/Windows/D3D12_SM6/y0jire73hgn_et-_j35uwa.png",
+	"comparisonFilePath": "../../../../BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/DeviceCache/Win64/LocalDevice0/UserDir/Saved/Automation/Tmp/Delta/ImageCompare-13F4846F4FD8B86476748B822398378D.png",
 	"reportApprovedFilePath": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter/Windows/D3D12_SM6/Approved.png",
 	"reportIncomingFilePath": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter/Windows/D3D12_SM6/Incoming.png",
 	"reportComparisonFilePath": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter/Windows/D3D12_SM6/Delta.png",
@@ -26,7 +26,7 @@
 	},
 	"errorMessage": "",
 	"screenshotPath": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter",
-	"comparisonId": "6DEB1F7C4D467A70B526AAAB1FBCA41A",
+	"comparisonId": "1AF1E359475BDAF33D0AE282A087A369",
 	"bSkipAttachingImages": false,
 	"version": 3
 }

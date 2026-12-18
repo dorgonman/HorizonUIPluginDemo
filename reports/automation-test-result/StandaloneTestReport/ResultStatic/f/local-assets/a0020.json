@@ -1,11 +1,11 @@
 {
-	"creationTime": "2026.11.24-03.10.29",
+	"creationTime": "2026.12.18-04.55.21",
 	"sourcePlatform": "Windows",
 	"sourceRHI": "D3D12",
 	"idealApprovedFolderPath": "Test/Screenshots/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD/Windows/D3D12_SM6",
 	"approvedFilePath": "Test/Screenshots/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD/Windows/D3D12_SM6/ufdh6eyf-lipfhy_90fvxg.png",
-	"incomingFilePath": "../../../../BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/DeviceCache/Win64/LocalDevice0/UserDir/Saved/Automation/Tmp/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD/Windows/D3D12_SM6/dsdkq07hpid0agww_cegfa.png",
-	"comparisonFilePath": "../../../../BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/DeviceCache/Win64/LocalDevice0/UserDir/Saved/Automation/Tmp/Delta/ImageCompare-DE259E944273FA205CAC04A7464E48FC.png",
+	"incomingFilePath": "../../../../BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/DeviceCache/Win64/LocalDevice0/UserDir/Saved/Automation/Tmp/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD/Windows/D3D12_SM6/y0jire73hgn_et-_j35uwa.png",
+	"comparisonFilePath": "../../../../BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/DeviceCache/Win64/LocalDevice0/UserDir/Saved/Automation/Tmp/Delta/ImageCompare-5693341349268BA5912A7BBF66870AF2.png",
 	"reportApprovedFilePath": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD/Windows/D3D12_SM6/Approved.png",
 	"reportIncomingFilePath": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD/Windows/D3D12_SM6/Incoming.png",
 	"reportComparisonFilePath": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD/Windows/D3D12_SM6/Delta.png",
@@ -26,7 +26,7 @@
 	},
 	"errorMessage": "",
 	"screenshotPath": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD",
-	"comparisonId": "2E49223145BCA816AE7A7A870F2CA3D6",
+	"comparisonId": "BD2A05BE4AFB496242A1AA96942649CB",
 	"bSkipAttachingImages": false,
 	"version": 3
 }

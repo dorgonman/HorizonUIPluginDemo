@@ -1,0 +1,2514 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UArkChart Coverage</title>
+  <style>
+:root {
+  color-scheme: light dark;
+  --bg: #0b1020;
+  --panel: color-mix(in srgb, canvas 92%, #5b7fff 8%);
+  --panel-strong: color-mix(in srgb, canvas 84%, #5b7fff 16%);
+  --text: canvastext;
+  --muted: color-mix(in srgb, canvastext 68%, transparent);
+  --border: color-mix(in srgb, canvastext 12%, transparent);
+  --accent: #6a8cff;
+  --accent-soft: color-mix(in srgb, #6a8cff 20%, transparent);
+  --good: #1f8f4e;
+  --warn: #b98500;
+  --bad: #c13232;
+  --shadow: 0 18px 44px rgba(8, 12, 24, 0.14);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: Inter, Segoe UI, Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top, rgba(106, 140, 255, 0.12), transparent 32%),
+    linear-gradient(180deg, color-mix(in srgb, canvas 97%, #0b1020 3%), canvas 20%);
+}
+
+a { color: var(--accent); }
+code, pre { font-family: Consolas, SFMono-Regular, monospace; }
+code {
+  font-size: 0.95em;
+  word-break: break-all;
+  white-space: pre-wrap;
+}
+
+.page {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 32px 24px 48px;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.08;
+}
+
+.hero p {
+  margin: 12px 0 0;
+  max-width: 74ch;
+  color: var(--muted);
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, canvas 90%, #6a8cff 10%);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.section {
+  margin-top: 24px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  overflow-x: auto;
+}
+
+.section h2 {
+  margin: 0 0 14px;
+  font-size: 20px;
+}
+
+.muted { color: var(--muted); }
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: color-mix(in srgb, canvas 92%, #6a8cff 8%);
+}
+
+.card .label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.card .value {
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.card .value.compact {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.card .detail {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.link-list {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.link-card {
+  display: block;
+  padding: 16px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, canvas 88%, #6a8cff 12%);
+  transition: transform 120ms ease, border-color 120ms ease, background 120ms ease;
+}
+
+.link-card:hover {
+  transform: translateY(-1px);
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+  background: color-mix(in srgb, canvas 84%, #6a8cff 16%);
+}
+
+.link-card strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 16px;
+}
+
+.link-card span {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.coverage-report-table {
+  table-layout: fixed;
+}
+
+.coverage-report-table col.file-col { width: 62%; }
+.coverage-report-table col.name-col { width: 26%; }
+.coverage-report-table col.line-col { width: 6%; }
+.coverage-report-table col.branch-col { width: 6%; }
+
+.coverage-report-table td code {
+  display: block;
+  max-width: 100%;
+}
+
+th, td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+thead th {
+  background: color-mix(in srgb, canvas 82%, #6a8cff 18%);
+  font-size: 13px;
+}
+
+tbody tr:hover td {
+  background: color-mix(in srgb, canvas 92%, #6a8cff 8%);
+}
+
+.metric-good { color: var(--good); }
+.metric-warn { color: var(--warn); }
+.metric-bad { color: var(--bad); }
+.metric-na { color: var(--muted); }
+
+.report-card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.report-card {
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: color-mix(in srgb, canvas 92%, #6a8cff 8%);
+}
+
+.report-card h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.report-card ul {
+  margin: 12px 0 0;
+  padding-left: 18px;
+}
+
+.footer {
+  margin-top: 24px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.breadcrumbs a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumbs .sep {
+  opacity: 0.65;
+}
+
+@media (max-width: 720px) {
+  .page { padding: 24px 16px 36px; }
+  .section { padding: 16px; }
+  th, td { padding: 9px 10px; }
+}
+.source-table td pre { margin: 0; white-space: pre-wrap; word-break: break-word; }
+               .source-covered td { background: rgba(31, 143, 78, 0.20); }
+               .source-uncovered td { background: rgba(193, 50, 50, 0.18); }
+               .source-covered td:nth-child(2) { color: #1f8f4e; font-weight: 700; }
+               .source-uncovered td:nth-child(2) { color: #c13232; font-weight: 700; }
+               .last-mod { font-size: 12px; color: var(--muted); margin: 0 0 12px; }
+               .last-mod-summary { color: var(--accent); }
+               
+    .blame-toggle { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+    .blame-toggle label { font-size: 13px; cursor: pointer; user-select: none; }
+    .source-table .blame { display: none; }
+    .source-table.blame-on .blame { display: table-cell; }
+    .source-table.blame-on .no-blame { display: none; }
+    .blame-cell { font-size: 11px; color: var(--muted); min-width: 140px; max-width: 200px; }
+    .blame-cell span { display: block; }
+    .blame-summary { color: var(--accent); font-size: 11px; }
+    </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Kano C++ Test Reports</p>
+        <h1>UArkChart</h1>
+        <p>Source/HorizonUIPluginDemo/Private/Showcase/Common/ArkGameMode.cpp · Per-file coverage drilldown with source embedded at report generation time when resolvable.</p>
+      </div>
+      <div class="chip-row"><span class="chip">Line: 0.00%</span></div>
+    </header>
+    
+<nav class="breadcrumbs"><a href="../index.html">Coverage</a><span class="sep">/</span><a href="../modules/source-horizonuiplugindemo-private-2344703870aa.html">Source/HorizonUIPluginDemo/Private</a><span class="sep">/</span><span>UArkChart</span></nav>
+<div class="last-mod"><span>Last modified by <strong>Kano CI Bot</strong> on 2026-12-17 · <a href="http[redacted-path]" target="_blank" rel="noopener">ec186bc</a></span><span class="last-mod-summary"> — [CI][Fix] Build the Ark showcase on Apple clang and stop pinning the engine root</span></div>
+<section class="section">
+  <h2>File overview</h2>
+  <div class="card-grid">
+    <div class="card"><span class="label">Module</span><div class="value compact">Source/HorizonUIPluginDemo/Private</div></div>
+    <div class="card"><span class="label">Line coverage</span><div class="value metric-bad">0.00%</div></div>
+    
+  </div>
+</section>
+<section class="section">
+  <h2>Line hits</h2>
+  <div class="blame-toggle"><input type="checkbox" id="blame-toggle"><label for="blame-toggle">Show git blame</label></div>
+  <table class="source-table" id="source-table">
+    <thead><tr><th>Line</th><th class="no-blame">Hits</th><th class="blame">Blame</th><th>Code</th></tr></thead>
+    <tbody><tr class="source-neutral">
+  <td>1</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;ArkGameMode.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>2</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>3</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;Misc/CommandLine.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>4</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;Widget/Components/HorizonButton.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>5</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;Blueprint/WidgetTree.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>6</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;Brushes/SlateRoundedBoxBrush.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>7</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;Camera/CameraActor.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>8</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;Components/Button.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>9</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;Components/CanvasPanel.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>10</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;Components/CanvasPanelSlot.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>11</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;Components/Image.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>12</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;Components/ScaleBox.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>13</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;Components/SizeBox.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>14</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;Components/TextBlock.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>15</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;Engine/Texture2D.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>16</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;EngineUtils.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>17</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;GameFramework/PlayerController.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>18</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;Rendering/DrawElements.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>19</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;Styling/CoreStyle.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>20</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>#include &quot;Widget/Components/HorizonDialogueMsgTextBlock.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>21</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>22</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>namespace Ark</pre></td>
+</tr><tr class="source-neutral">
+  <td>23</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>24</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    FLinearColor Ink(const TCHAR* Hex, float Alpha = 1.f)</pre></td>
+</tr><tr class="source-neutral">
+  <td>25</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>26</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        return FLinearColor::FromSRGBColor(FColor::FromHex(Hex)).CopyWithNewOpacity(Alpha);</pre></td>
+</tr><tr class="source-neutral">
+  <td>27</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    }</pre></td>
+</tr><tr class="source-neutral">
+  <td>28</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>29</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    const FLinearColor Gold = Ink(TEXT(&quot;C9A45C&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>30</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    const FLinearColor Pearl = Ink(TEXT(&quot;E8E4D8&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>31</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    const FLinearColor Cyan = Ink(TEXT(&quot;7FD4E6&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>32</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    const FLinearColor Night = Ink(TEXT(&quot;0B1026&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>33</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    const FLinearColor Card = Ink(TEXT(&quot;121A38&quot;), .85f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>34</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>35</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>36</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>AArkGameMode::AArkGameMode()</pre></td>
+</tr><tr class="source-neutral">
+  <td>37</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>38</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    DefaultPawnClass = nullptr;</pre></td>
+</tr><tr class="source-neutral">
+  <td>39</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    HUDClass = nullptr;</pre></td>
+</tr><tr class="source-neutral">
+  <td>40</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>41</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>42</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>void AArkGameMode::BeginPlay()</pre></td>
+</tr><tr class="source-neutral">
+  <td>43</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>44</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Super::BeginPlay();</pre></td>
+</tr><tr class="source-neutral">
+  <td>45</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    APlayerController* PC = GetWorld()-&gt;GetFirstPlayerController();</pre></td>
+</tr><tr class="source-neutral">
+  <td>46</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    if (!PC || !PC-&gt;IsLocalController()) return;</pre></td>
+</tr><tr class="source-neutral">
+  <td>47</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>48</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>Kano CI Bot</span><span>2026-12-17</span><span class="blame-summary">[CI][Fix] Build the Ark showcase on Appl</span></td>
+  <td><pre>    // A single iterator step; the old for+break form trips</pre></td>
+</tr><tr class="source-neutral">
+  <td>49</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>Kano CI Bot</span><span>2026-12-17</span><span class="blame-summary">[CI][Fix] Build the Ark showcase on Appl</span></td>
+  <td><pre>    // -Wunreachable-code-loop-increment on Apple clang.</pre></td>
+</tr><tr class="source-neutral">
+  <td>50</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>Kano CI Bot</span><span>2026-12-17</span><span class="blame-summary">[CI][Fix] Build the Ark showcase on Appl</span></td>
+  <td><pre>    TActorIterator&lt;ACameraActor&gt; Camera(GetWorld());</pre></td>
+</tr><tr class="source-neutral">
+  <td>51</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>Kano CI Bot</span><span>2026-12-17</span><span class="blame-summary">[CI][Fix] Build the Ark showcase on Appl</span></td>
+  <td><pre>    if (Camera)</pre></td>
+</tr><tr class="source-neutral">
+  <td>52</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>53</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        PC-&gt;SetViewTarget(*Camera);</pre></td>
+</tr><tr class="source-neutral">
+  <td>54</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    }</pre></td>
+</tr><tr class="source-neutral">
+  <td>55</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    UArkPanel* Panel = CreateWidget&lt;UArkPanel&gt;(PC, UArkPanel::StaticClass());</pre></td>
+</tr><tr class="source-neutral">
+  <td>56</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Panel-&gt;AddToViewport();</pre></td>
+</tr><tr class="source-neutral">
+  <td>57</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    PC-&gt;SetShowMouseCursor(true);</pre></td>
+</tr><tr class="source-neutral">
+  <td>58</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    PC-&gt;SetInputMode(FInputModeGameAndUI().SetWidgetToFocus(Panel-&gt;TakeWidget()).SetHideCursorDuringCapture(false));</pre></td>
+</tr><tr class="source-neutral">
+  <td>59</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    UE_LOG(LogTemp, Display, TEXT(&quot;ARK_READY %s&quot;), *GetWorld()-&gt;GetMapName());</pre></td>
+</tr><tr class="source-neutral">
+  <td>60</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>61</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>62</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>int32 UArkChart::NativePaint(const FPaintArgs&amp; Args, const FGeometry&amp; Geometry, const FSlateRect&amp; Clip,</pre></td>
+</tr><tr class="source-neutral">
+  <td>63</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    FSlateWindowElementList&amp; List, int32 Layer, const FWidgetStyle&amp; Style, bool bEnabled) const</pre></td>
+</tr><tr class="source-uncovered">
+  <td>64</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>65</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    using namespace Ark;</pre></td>
+</tr><tr class="source-neutral">
+  <td>66</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    using V = FVector2f;</pre></td>
+</tr><tr class="source-uncovered">
+  <td>67</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    const auto Paint = Geometry.ToPaintGeometry();</pre></td>
+</tr><tr class="source-neutral">
+  <td>68</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    auto Trace = [&amp;](const TArray&lt;V&gt;&amp; Points, FLinearColor Color, float Width = 1.f)</pre></td>
+</tr><tr class="source-neutral">
+  <td>69</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>70</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        FSlateDrawElement::MakeLines(List, Layer, Paint, Points, ESlateDrawEffect::None, Color, true, Width);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>71</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    };</pre></td>
+</tr><tr class="source-neutral">
+  <td>72</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    auto Arc = [&amp;](V Center, V Radius, float Start, float Sweep, FLinearColor Color, float Width = 1.f)</pre></td>
+</tr><tr class="source-neutral">
+  <td>73</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>74</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        TArray&lt;V&gt; Points;</pre></td>
+</tr><tr class="source-neutral">
+  <td>75</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        for (int32 I = 0; I &lt;= 160; ++I)</pre></td>
+</tr><tr class="source-neutral">
+  <td>76</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        {</pre></td>
+</tr><tr class="source-neutral">
+  <td>77</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            const float A = Start + Sweep * I / 160.f;</pre></td>
+</tr><tr class="source-neutral">
+  <td>78</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            Points.Add(Center + V(FMath::Cos(A) * Radius.X, FMath::Sin(A) * Radius.Y));</pre></td>
+</tr><tr class="source-neutral">
+  <td>79</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        }</pre></td>
+</tr><tr class="source-neutral">
+  <td>80</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Trace(Points, Color, Width);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>81</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    };</pre></td>
+</tr><tr class="source-neutral">
+  <td>82</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    auto Star = [&amp;](V P, float Size, FLinearColor Color)</pre></td>
+</tr><tr class="source-neutral">
+  <td>83</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>84</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Trace({P - V(Size,0), P + V(Size,0)}, Color, 1.5f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>85</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Trace({P - V(0,Size*1.45f), P + V(0,Size*1.45f)}, Color, 1.5f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>86</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Arc(P, V(2.4f,2.4f), 0, 2*PI, Color, 2);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>87</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    };</pre></td>
+</tr><tr class="source-neutral">
+  <td>88</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    auto Chain = [&amp;](const TArray&lt;V&gt;&amp; Nodes)</pre></td>
+</tr><tr class="source-neutral">
+  <td>89</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>90</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        for (int32 I = 0; I &lt; Nodes.Num(); ++I)</pre></td>
+</tr><tr class="source-neutral">
+  <td>91</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        {</pre></td>
+</tr><tr class="source-neutral">
+  <td>92</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            Star(Nodes[I], I % 2 ? 4 : 7, Pearl.CopyWithNewOpacity(.85f));</pre></td>
+</tr><tr class="source-neutral">
+  <td>93</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            if (I == 0) continue;</pre></td>
+</tr><tr class="source-neutral">
+  <td>94</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            const V Delta = Nodes[I] - Nodes[I-1];</pre></td>
+</tr><tr class="source-neutral">
+  <td>95</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            const V Unit = Delta.GetSafeNormal();</pre></td>
+</tr><tr class="source-neutral">
+  <td>96</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            for (float D = 9; D + 6 &lt; Delta.Size() - 5; D += 12)</pre></td>
+</tr><tr class="source-neutral">
+  <td>97</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            {</pre></td>
+</tr><tr class="source-neutral">
+  <td>98</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>                const V P = Nodes[I-1] + Unit * D;</pre></td>
+</tr><tr class="source-neutral">
+  <td>99</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>                Trace({P,P+Unit*6}, Cyan.CopyWithNewOpacity(.46f));</pre></td>
+</tr><tr class="source-neutral">
+  <td>100</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            }</pre></td>
+</tr><tr class="source-neutral">
+  <td>101</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        }</pre></td>
+</tr><tr class="source-uncovered">
+  <td>102</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    };</pre></td>
+</tr><tr class="source-uncovered">
+  <td>103</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Chain({{42,382},{151,310},{206,168},{347,214},{463,153}});</pre></td>
+</tr><tr class="source-uncovered">
+  <td>104</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Chain({{704,246},{795,277},{940,163},{1023,195},{1176,104},{1274,162}});</pre></td>
+</tr><tr class="source-uncovered">
+  <td>105</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Chain({{1530,155},{1612,222},{1742,186},{1870,328},{1815,439}});</pre></td>
+</tr><tr class="source-uncovered">
+  <td>106</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    FString View;</pre></td>
+</tr><tr class="source-uncovered">
+  <td>107</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    FParse::Value(FCommandLine::Get(), TEXT(&quot;ArkView=&quot;), View);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>108</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    const bool bTerminal = GetWorld()-&gt;GetMapName().EndsWith(TEXT(&quot;ArkTerminal&quot;));</pre></td>
+</tr><tr class="source-uncovered">
+  <td>109</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    const V Center = View == TEXT(&quot;terminal&quot;) ? V(1560,534) : V(388,515);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>110</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    for (float R : {255.f,266.f,315.f})</pre></td>
+</tr><tr class="source-neutral">
+  <td>111</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-uncovered">
+  <td>112</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Arc(Center,V(R,R),0,2*PI,Gold.CopyWithNewOpacity(R==266 ? .44f : .18f));</pre></td>
+</tr><tr class="source-neutral">
+  <td>113</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    }</pre></td>
+</tr><tr class="source-uncovered">
+  <td>114</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    for (int32 I=0; I&lt;120; ++I)</pre></td>
+</tr><tr class="source-neutral">
+  <td>115</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-uncovered">
+  <td>116</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        const float A = I*PI/60;</pre></td>
+</tr><tr class="source-neutral">
+  <td>117</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        const V U(FMath::Cos(A), FMath::Sin(A));</pre></td>
+</tr><tr class="source-uncovered">
+  <td>118</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Trace({Center+U*266,Center+U*(I%5==0?279.f:270.f)},Gold.CopyWithNewOpacity(.52f));</pre></td>
+</tr><tr class="source-neutral">
+  <td>119</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    }</pre></td>
+</tr><tr class="source-uncovered">
+  <td>120</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Arc(Center,V(288,288),-.83f,1.3f,Gold.CopyWithNewOpacity(.65f),1.5f);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>121</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Arc(Center,V(288,288),2.34f,1.3f,Gold.CopyWithNewOpacity(.65f),1.5f);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>122</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Star(Center-V(0,266),10,Gold);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>123</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    if (bTerminal &amp;&amp; View != TEXT(&quot;decision&quot;))</pre></td>
+</tr><tr class="source-neutral">
+  <td>124</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-uncovered">
+  <td>125</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        const V Ground = View == TEXT(&quot;terminal&quot;) ? V(1528,908) : V(443,1020);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>126</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        for (int32 I = 1; I &lt;= 28; ++I)</pre></td>
+</tr><tr class="source-neutral">
+  <td>127</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        {</pre></td>
+</tr><tr class="source-uncovered">
+  <td>128</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            const float R = I * 6.f;</pre></td>
+</tr><tr class="source-uncovered">
+  <td>129</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            Arc(Ground,V(R,R*.21f),0,2*PI,Night.CopyWithNewOpacity(.9f-I*.03f),6.f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>130</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        }</pre></td>
+</tr><tr class="source-uncovered">
+  <td>131</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        for (float R : {207.f,218.f,253.f})</pre></td>
+</tr><tr class="source-uncovered">
+  <td>132</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            Arc(Ground,V(R,R*.21f),0,2*PI,Gold.CopyWithNewOpacity(R==218 ? 1.f : .55f),2);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>133</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    }</pre></td>
+</tr><tr class="source-neutral">
+  <td>134</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    else if (!bTerminal)</pre></td>
+</tr><tr class="source-neutral">
+  <td>135</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-uncovered">
+  <td>136</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Arc(Center,V(246,82),0,2*PI,Cyan.CopyWithNewOpacity(.34f));</pre></td>
+</tr><tr class="source-uncovered">
+  <td>137</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Arc(Center,V(90,247),0,2*PI,Cyan.CopyWithNewOpacity(.3f));</pre></td>
+</tr><tr class="source-uncovered">
+  <td>138</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Chain({{756,406},{859,476},{981,367},{1055,396},{1124,286}});</pre></td>
+</tr><tr class="source-uncovered">
+  <td>139</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Arc(V(981,367),V(26,26),0,2*PI,Gold,.9f);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>140</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Star(V(981,367),15,Gold);</pre></td>
+</tr><tr class="source-neutral">
+  <td>141</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    }</pre></td>
+</tr><tr class="source-uncovered">
+  <td>142</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    return Layer;</pre></td>
+</tr><tr class="source-uncovered">
+  <td>143</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>144</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>145</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>void UArkPanel::Place(UWidget* Widget, float X, float Y, float W, float H)</pre></td>
+</tr><tr class="source-neutral">
+  <td>146</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>147</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    UCanvasPanelSlot* SlotOnStage = Stage-&gt;AddChildToCanvas(Widget);</pre></td>
+</tr><tr class="source-neutral">
+  <td>148</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    SlotOnStage-&gt;SetPosition(FVector2D(X,Y));</pre></td>
+</tr><tr class="source-neutral">
+  <td>149</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    SlotOnStage-&gt;SetSize(FVector2D(W,H));</pre></td>
+</tr><tr class="source-neutral">
+  <td>150</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>151</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>152</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>UTextBlock* UArkPanel::Label(const FString&amp; Text, int32 Size, FLinearColor Color, float X, float Y,</pre></td>
+</tr><tr class="source-neutral">
+  <td>153</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    float W, int32 Spacing, FName Face)</pre></td>
+</tr><tr class="source-neutral">
+  <td>154</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>155</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    UTextBlock* Block = WidgetTree-&gt;ConstructWidget&lt;UTextBlock&gt;();</pre></td>
+</tr><tr class="source-neutral">
+  <td>156</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    FSlateFontInfo Font = FCoreStyle::GetDefaultFontStyle(Face,Size);</pre></td>
+</tr><tr class="source-neutral">
+  <td>157</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Font.LetterSpacing = Spacing;</pre></td>
+</tr><tr class="source-neutral">
+  <td>158</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Block-&gt;SetFont(Font);</pre></td>
+</tr><tr class="source-neutral">
+  <td>159</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Block-&gt;SetColorAndOpacity(Color);</pre></td>
+</tr><tr class="source-neutral">
+  <td>160</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Block-&gt;SetText(FText::FromString(Text));</pre></td>
+</tr><tr class="source-neutral">
+  <td>161</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Block-&gt;SetVisibility(ESlateVisibility::HitTestInvisible);</pre></td>
+</tr><tr class="source-neutral">
+  <td>162</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Place(Block,X,Y,W,Size*2.1f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>163</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    return Block;</pre></td>
+</tr><tr class="source-neutral">
+  <td>164</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>165</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>166</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>UButton* UArkPanel::Choice(const FString&amp; Text, float X, float Y, float Width, bool bPrimary)</pre></td>
+</tr><tr class="source-neutral">
+  <td>167</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>168</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    using namespace Ark;</pre></td>
+</tr><tr class="source-neutral">
+  <td>169</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    UButton* Button = WidgetTree-&gt;ConstructWidget&lt;UButton&gt;();</pre></td>
+</tr><tr class="source-neutral">
+  <td>170</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    FButtonStyle Look;</pre></td>
+</tr><tr class="source-neutral">
+  <td>171</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    const FLinearColor Fill = bPrimary ? Ink(TEXT(&quot;D84A3A&quot;)) : Night;</pre></td>
+</tr><tr class="source-neutral">
+  <td>172</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Look.SetNormal(FSlateRoundedBoxBrush(Fill,12.f,Gold.CopyWithNewOpacity(bPrimary ? 1.f : .45f),bPrimary ? 2.f : 1.f));</pre></td>
+</tr><tr class="source-neutral">
+  <td>173</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Look.SetHovered(FSlateRoundedBoxBrush(Fill*1.16f,12.f,Gold,2.f));</pre></td>
+</tr><tr class="source-neutral">
+  <td>174</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Look.SetPressed(FSlateRoundedBoxBrush(Fill*.75f,12.f,Gold,2.f));</pre></td>
+</tr><tr class="source-neutral">
+  <td>175</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Button-&gt;SetStyle(Look);</pre></td>
+</tr><tr class="source-neutral">
+  <td>176</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    UTextBlock* Caption = WidgetTree-&gt;ConstructWidget&lt;UTextBlock&gt;();</pre></td>
+</tr><tr class="source-neutral">
+  <td>177</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Caption-&gt;SetFont(FCoreStyle::GetDefaultFontStyle(TEXT(&quot;Bold&quot;),20));</pre></td>
+</tr><tr class="source-neutral">
+  <td>178</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Caption-&gt;SetColorAndOpacity(Pearl);</pre></td>
+</tr><tr class="source-neutral">
+  <td>179</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Caption-&gt;SetText(FText::FromString(Text));</pre></td>
+</tr><tr class="source-neutral">
+  <td>180</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Button-&gt;AddChild(Caption);</pre></td>
+</tr><tr class="source-neutral">
+  <td>181</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Place(Button,X,Y,Width,74);</pre></td>
+</tr><tr class="source-neutral">
+  <td>182</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    return Button;</pre></td>
+</tr><tr class="source-neutral">
+  <td>183</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>184</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>185</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>UImage* UArkPanel::Portrait(bool bNavigator, float Center, float Top, float Height, UCanvasPanel* Crop)</pre></td>
+</tr><tr class="source-neutral">
+  <td>186</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>187</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    const TCHAR* Path = bNavigator ? TEXT(&quot;/Game/Showcase/Common/T_Navigator.T_Navigator&quot;)</pre></td>
+</tr><tr class="source-neutral">
+  <td>188</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>                                   : TEXT(&quot;/Game/Showcase/Common/T_Engineer.T_Engineer&quot;);</pre></td>
+</tr><tr class="source-neutral">
+  <td>189</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    UTexture2D* Texture = LoadObject&lt;UTexture2D&gt;(nullptr,Path);</pre></td>
+</tr><tr class="source-neutral">
+  <td>190</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    UImage* Image = WidgetTree-&gt;ConstructWidget&lt;UImage&gt;();</pre></td>
+</tr><tr class="source-neutral">
+  <td>191</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    if (!ensure(Texture)) return Image;</pre></td>
+</tr><tr class="source-neutral">
+  <td>192</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    // The asynchronous texture resource may still report a square placeholder on the first tick.</pre></td>
+</tr><tr class="source-neutral">
+  <td>193</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    const float Width = Height * (bNavigator ? 1120.f / 2180.f : 1048.f / 2139.f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>194</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Image-&gt;SetBrushFromTexture(Texture);</pre></td>
+</tr><tr class="source-neutral">
+  <td>195</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Image-&gt;SetVisibility(ESlateVisibility::HitTestInvisible);</pre></td>
+</tr><tr class="source-neutral">
+  <td>196</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    UCanvasPanelSlot* Frame = (Crop ? Crop : Stage.Get())-&gt;AddChildToCanvas(Image);</pre></td>
+</tr><tr class="source-neutral">
+  <td>197</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Frame-&gt;SetPosition(FVector2D(Center-Width*.5f,Top));</pre></td>
+</tr><tr class="source-neutral">
+  <td>198</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Frame-&gt;SetSize(FVector2D(Width,Height));</pre></td>
+</tr><tr class="source-neutral">
+  <td>199</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    return Image;</pre></td>
+</tr><tr class="source-neutral">
+  <td>200</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>201</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>202</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>UButton* UArkPanel::Course(const FString&amp; Title, const FString&amp; Detail, int32 Index, float X, float Y, float Width)</pre></td>
+</tr><tr class="source-neutral">
+  <td>203</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>204</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    using namespace Ark;</pre></td>
+</tr><tr class="source-neutral">
+  <td>205</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    const bool bSelected = Index == 1;</pre></td>
+</tr><tr class="source-neutral">
+  <td>206</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    const float Height = Detail.IsEmpty() ? 96 : 136;</pre></td>
+</tr><tr class="source-neutral">
+  <td>207</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    const FLinearColor Fill = bSelected ? Ink(TEXT(&quot;233154&quot;)) : Ink(TEXT(&quot;101934&quot;),.97f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>208</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    UButton* Button = WidgetTree-&gt;ConstructWidget&lt;UButton&gt;();</pre></td>
+</tr><tr class="source-neutral">
+  <td>209</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    FButtonStyle Style;</pre></td>
+</tr><tr class="source-neutral">
+  <td>210</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Style.SetNormal(FSlateRoundedBoxBrush(Fill,16.f,bSelected ? Ink(TEXT(&quot;E8C580&quot;)) : Gold,bSelected ? 3.f : 1.f));</pre></td>
+</tr><tr class="source-neutral">
+  <td>211</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Style.SetHovered(FSlateRoundedBoxBrush(Ink(TEXT(&quot;293B61&quot;)),16.f,Pearl,2.f));</pre></td>
+</tr><tr class="source-neutral">
+  <td>212</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Style.SetPressed(FSlateRoundedBoxBrush(Night,16.f,Gold,2.f));</pre></td>
+</tr><tr class="source-neutral">
+  <td>213</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Button-&gt;SetStyle(Style);</pre></td>
+</tr><tr class="source-neutral">
+  <td>214</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Place(Button,X,Y,Width,Height);</pre></td>
+</tr><tr class="source-neutral">
+  <td>215</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Label(FString::Printf(TEXT(&quot;0%d&quot;),Index),17,Gold,X+32,Y+Height/2-14,80,115,TEXT(&quot;Bold&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>216</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Label(Title,23,bSelected ? Ink(TEXT(&quot;F4D18A&quot;)) : Pearl,X+104,Y+(Detail.IsEmpty()?29:21),</pre></td>
+</tr><tr class="source-neutral">
+  <td>217</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Width-145,5,TEXT(&quot;Bold&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>218</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    if (!Detail.IsEmpty()) Label(Detail,19,Ink(TEXT(&quot;C5D6E4&quot;)),X+104,Y+73,Width-126);</pre></td>
+</tr><tr class="source-neutral">
+  <td>219</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Label(bSelected ? TEXT(&quot;★&quot;) : TEXT(&quot;›&quot;),22,bSelected ? Gold : Cyan,X+Width-57,Y+Height/2-19,48);</pre></td>
+</tr><tr class="source-neutral">
+  <td>220</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    return Button;</pre></td>
+</tr><tr class="source-neutral">
+  <td>221</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>222</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>223</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>224</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>void UArkPanel::NativeOnInitialized()</pre></td>
+</tr><tr class="source-neutral">
+  <td>225</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>226</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    using namespace Ark;</pre></td>
+</tr><tr class="source-neutral">
+  <td>227</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Super::NativeOnInitialized();</pre></td>
+</tr><tr class="source-neutral">
+  <td>228</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    SetIsFocusable(true);</pre></td>
+</tr><tr class="source-neutral">
+  <td>229</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    SetVisibility(ESlateVisibility::Visible);</pre></td>
+</tr><tr class="source-neutral">
+  <td>230</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    UScaleBox* Fit = WidgetTree-&gt;ConstructWidget&lt;UScaleBox&gt;();</pre></td>
+</tr><tr class="source-neutral">
+  <td>231</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    WidgetTree-&gt;RootWidget = Fit;</pre></td>
+</tr><tr class="source-neutral">
+  <td>232</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Fit-&gt;SetStretch(EStretch::ScaleToFit);</pre></td>
+</tr><tr class="source-neutral">
+  <td>233</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    USizeBox* Frame = WidgetTree-&gt;ConstructWidget&lt;USizeBox&gt;();</pre></td>
+</tr><tr class="source-neutral">
+  <td>234</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Frame-&gt;SetWidthOverride(1920);</pre></td>
+</tr><tr class="source-neutral">
+  <td>235</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Frame-&gt;SetHeightOverride(1080);</pre></td>
+</tr><tr class="source-neutral">
+  <td>236</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Fit-&gt;AddChild(Frame);</pre></td>
+</tr><tr class="source-neutral">
+  <td>237</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Stage = WidgetTree-&gt;ConstructWidget&lt;UCanvasPanel&gt;();</pre></td>
+</tr><tr class="source-neutral">
+  <td>238</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Frame-&gt;AddChild(Stage);</pre></td>
+</tr><tr class="source-neutral">
+  <td>239</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    UArkChart* Chart = CreateWidget&lt;UArkChart&gt;(GetOwningPlayer(),UArkChart::StaticClass());</pre></td>
+</tr><tr class="source-neutral">
+  <td>240</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Chart-&gt;SetVisibility(ESlateVisibility::HitTestInvisible);</pre></td>
+</tr><tr class="source-neutral">
+  <td>241</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Place(Chart,0,0,1920,1080);</pre></td>
+</tr><tr class="source-neutral">
+  <td>242</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    auto Box = [&amp;](float X,float Y,float W,float H,FLinearColor Fill,float Radius=0.f,float Border=0.f)</pre></td>
+</tr><tr class="source-neutral">
+  <td>243</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>244</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        UImage* Shape = WidgetTree-&gt;ConstructWidget&lt;UImage&gt;();</pre></td>
+</tr><tr class="source-neutral">
+  <td>245</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Shape-&gt;SetBrush(FSlateRoundedBoxBrush(Fill,Radius,Gold,Border));</pre></td>
+</tr><tr class="source-neutral">
+  <td>246</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Shape-&gt;SetVisibility(ESlateVisibility::HitTestInvisible);</pre></td>
+</tr><tr class="source-neutral">
+  <td>247</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Place(Shape,X,Y,W,H);</pre></td>
+</tr><tr class="source-neutral">
+  <td>248</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        return Shape;</pre></td>
+</tr><tr class="source-neutral">
+  <td>249</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    };</pre></td>
+</tr><tr class="source-neutral">
+  <td>250</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    FParse::Value(FCommandLine::Get(), TEXT(&quot;ArkView=&quot;), View);</pre></td>
+</tr><tr class="source-neutral">
+  <td>251</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Box(88,78,44,2,Gold);</pre></td>
+</tr><tr class="source-neutral">
+  <td>252</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Message = WidgetTree-&gt;ConstructWidget&lt;UHorizonDialogueMsgTextBlock&gt;();</pre></td>
+</tr><tr class="source-neutral">
+  <td>253</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Message-&gt;bIsRichText = true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>254</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Message-&gt;bIsDialogueMsgText = true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>255</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Message-&gt;bIsAutoNextDialogueMsgPage = false;</pre></td>
+</tr><tr class="source-neutral">
+  <td>256</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Message-&gt;DialogueMsgSpeed = .027f;</pre></td>
+</tr><tr class="source-neutral">
+  <td>257</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Message-&gt;ColorAndOpacity = Pearl;</pre></td>
+</tr><tr class="source-neutral">
+  <td>258</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Message-&gt;Font = FCoreStyle::GetDefaultFontStyle(TEXT(&quot;Regular&quot;),28);</pre></td>
+</tr><tr class="source-neutral">
+  <td>259</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Message-&gt;LineMargin = FMargin(0,12,0,9);</pre></td>
+</tr><tr class="source-neutral">
+  <td>260</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Message-&gt;SetVisibility(ESlateVisibility::SelfHitTestInvisible);</pre></td>
+</tr><tr class="source-neutral">
+  <td>261</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Label(TEXT(&quot;KANOHORIZONIA  ·  HORIZON UI&quot;),15,Pearl,153,64,820,260,TEXT(&quot;Medium&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>262</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    if (View == TEXT(&quot;terminal&quot;))</pre></td>
+</tr><tr class="source-neutral">
+  <td>263</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>264</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Left = Portrait(true,1540,178,740);</pre></td>
+</tr><tr class="source-neutral">
+  <td>265</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Left-&gt;SetRenderScale(FVector2D(-1,1));</pre></td>
+</tr><tr class="source-neutral">
+  <td>266</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Box(90,147,1190,822,Ink(TEXT(&quot;111A38&quot;),.96f),24,1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>267</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Label(TEXT(&quot;ARK OBSERVATORY  /  TERMINAL&quot;),14,Cyan,154,198,850,206,TEXT(&quot;Medium&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>268</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Label(TEXT(&quot;Star Chart Terminal&quot;),36,Pearl,151,238,1040,0,TEXT(&quot;Bold&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>269</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Box(154,330,1062,78,Night,13,1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>270</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Label(TEXT(&quot;★&quot;),22,Gold,183,349,48);</pre></td>
+</tr><tr class="source-neutral">
+  <td>271</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Label(TEXT(&quot;Search constellations…&quot;),20,Ink(TEXT(&quot;B4C5D9&quot;)),236,352,884);</pre></td>
+</tr><tr class="source-neutral">
+  <td>272</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        const TCHAR* Names[] = {TEXT(&quot;Seikyu&quot;),TEXT(&quot;Cygnus Drift&quot;),TEXT(&quot;Orion Shoals&quot;),TEXT(&quot;Lyra Deep&quot;)};</pre></td>
+</tr><tr class="source-neutral">
+  <td>273</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        const TCHAR* Data[] = {TEXT(&quot;RA 06h 45m  ·  3.2 ly&quot;),TEXT(&quot;RA 20h 41m  ·  8.7 ly&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>274</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            TEXT(&quot;RA 05h 35m  ·  5.4 ly&quot;),TEXT(&quot;RA 18h 37m  ·  12.6 ly&quot;)};</pre></td>
+</tr><tr class="source-neutral">
+  <td>275</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        const TCHAR* Status[] = {TEXT(&quot;Route open&quot;),TEXT(&quot;Charted&quot;),TEXT(&quot;Caution&quot;),TEXT(&quot;Uncharted&quot;)};</pre></td>
+</tr><tr class="source-neutral">
+  <td>276</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        const FLinearColor Muted = Ink(TEXT(&quot;BDCCDD&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>277</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        for (int32 I = 0; I &lt; 4; ++I)</pre></td>
+</tr><tr class="source-neutral">
+  <td>278</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        {</pre></td>
+</tr><tr class="source-neutral">
+  <td>279</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            const float Y = 439+I*104;</pre></td>
+</tr><tr class="source-neutral">
+  <td>280</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            const FLinearColor Accent = I == 0 ? Cyan : (I == 2 ? Ink(TEXT(&quot;FFB172&quot;)) : Muted);</pre></td>
+</tr><tr class="source-neutral">
+  <td>281</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            Box(154,Y+97,1062,1,Gold.CopyWithNewOpacity(.38f));</pre></td>
+</tr><tr class="source-neutral">
+  <td>282</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            Label(I == 0 ? TEXT(&quot;★&quot;) : TEXT(&quot;·&quot;),20,I == 0 ? Gold : Muted,180,Y+30,46);</pre></td>
+</tr><tr class="source-neutral">
+  <td>283</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            Label(Names[I],22,I == 0 ? Gold : Pearl,234,Y+28,330,0,TEXT(&quot;Medium&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>284</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            if (I == 0) Box(234,Y+65,86,2,Gold);</pre></td>
+</tr><tr class="source-neutral">
+  <td>285</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            Label(Data[I],18,Muted,594,Y+33,366);</pre></td>
+</tr><tr class="source-neutral">
+  <td>286</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            Box(998,Y+20,212,54,Accent.CopyWithNewOpacity(.12f),27);</pre></td>
+</tr><tr class="source-neutral">
+  <td>287</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            Label(Status[I],17,Accent,998,Y+32,212,0,TEXT(&quot;Medium&quot;))-&gt;SetJustification(ETextJustify::Center);</pre></td>
+</tr><tr class="source-neutral">
+  <td>288</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        }</pre></td>
+</tr><tr class="source-neutral">
+  <td>289</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Label(TEXT(&quot;Rich text · hyperlinks · inline icons — Horizon UI&quot;),16,Cyan,156,888,1010,44);</pre></td>
+</tr><tr class="source-neutral">
+  <td>290</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        return;</pre></td>
+</tr><tr class="source-neutral">
+  <td>291</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    }</pre></td>
+</tr><tr class="source-neutral">
+  <td>292</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    if (View == TEXT(&quot;decision&quot;))</pre></td>
+</tr><tr class="source-neutral">
+  <td>293</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>294</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Left = Portrait(true,330,115,2070);</pre></td>
+</tr><tr class="source-neutral">
+  <td>295</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Box(785,136,1068,837,Ink(TEXT(&quot;0C142F&quot;),.89f),26,1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>296</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Label(TEXT(&quot;ARK OBSERVATORY  /  DECISION&quot;),14,Cyan,845,199,570,180,TEXT(&quot;Medium&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>297</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Box(1414,184,377,54,Ink(TEXT(&quot;852F30&quot;)),13);</pre></td>
+</tr><tr class="source-neutral">
+  <td>298</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Label(TEXT(&quot;ORION SHOALS · DRIFT +12%&quot;),15,Pearl,1476,197,340,42,TEXT(&quot;Bold&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>299</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Box(1435,198,3,28,Pearl)-&gt;SetRenderTransformAngle(30);</pre></td>
+</tr><tr class="source-neutral">
+  <td>300</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Box(1449,198,3,28,Pearl)-&gt;SetRenderTransformAngle(-30);</pre></td>
+</tr><tr class="source-neutral">
+  <td>301</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Box(1429,223,29,3,Pearl);</pre></td>
+</tr><tr class="source-neutral">
+  <td>302</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Box(1442,208,3,7,Pearl);</pre></td>
+</tr><tr class="source-neutral">
+  <td>303</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Box(1442,217,3,3,Pearl);</pre></td>
+</tr><tr class="source-neutral">
+  <td>304</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Label(TEXT(&quot;The drift is shifting.&quot;),38,Pearl,842,260,940,0,TEXT(&quot;Bold&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>305</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Speaker = Label(TEXT(&quot;&quot;),21,Pearl,846,345,974);</pre></td>
+</tr><tr class="source-neutral">
+  <td>306</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Box(832,430,968,152,Gold.CopyWithNewOpacity(.16f),22);</pre></td>
+</tr><tr class="source-neutral">
+  <td>307</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        First = Course(TEXT(&quot;Ride the gold current&quot;),TEXT(&quot;Fastest route. Narrow margin.&quot;),1,840,438,952);</pre></td>
+</tr><tr class="source-neutral">
+  <td>308</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Second = Course(TEXT(&quot;Thread the shoals&quot;),TEXT(&quot;Slow, precise, hands on the chart.&quot;),2,850,603,942);</pre></td>
+</tr><tr class="source-neutral">
+  <td>309</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Third = Course(TEXT(&quot;Hold position and rescan&quot;),TEXT(&quot;Safe. Costs us a day of starlight.&quot;),3,850,762,942);</pre></td>
+</tr><tr class="source-neutral">
+  <td>310</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    }</pre></td>
+</tr><tr class="source-neutral">
+  <td>311</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    else</pre></td>
+</tr><tr class="source-neutral">
+  <td>312</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>313</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Left = Portrait(true,428,102,936);</pre></td>
+</tr><tr class="source-neutral">
+  <td>314</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Box(718,288,1096,509,Card,26,1);</pre></td>
+</tr><tr class="source-neutral">
+  <td>315</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Box(784,431,964,1,Gold.CopyWithNewOpacity(.42f));</pre></td>
+</tr><tr class="source-neutral">
+  <td>316</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Label(TEXT(&quot;ARK OBSERVATORY    /    01&quot;),14,Cyan,789,334,630,230,TEXT(&quot;Medium&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>317</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Speaker = Label(TEXT(&quot;Navigator&quot;),33,Gold,785,366,725,8,TEXT(&quot;Bold&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>318</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Message-&gt;DefaultButtonStyleWidgetClass = UHorizonButton::StaticClass();</pre></td>
+</tr><tr class="source-neutral">
+  <td>319</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Message-&gt;OnHypertextClickedDelegateNative.AddWeakLambda(this,[this](const FHorizonDialogueHypertextResult&amp;)</pre></td>
+</tr><tr class="source-neutral">
+  <td>320</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        {</pre></td>
+</tr><tr class="source-neutral">
+  <td>321</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            ChooseFirst();</pre></td>
+</tr><tr class="source-neutral">
+  <td>322</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        });</pre></td>
+</tr><tr class="source-neutral">
+  <td>323</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Place(Message,787,469,978,186);</pre></td>
+</tr><tr class="source-neutral">
+  <td>324</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Underline = Box(0,0,0,2,Gold);</pre></td>
+</tr><tr class="source-neutral">
+  <td>325</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        First = Choice(TEXT(&quot;View star map&quot;),788,664,394,true);</pre></td>
+</tr><tr class="source-neutral">
+  <td>326</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Second = Choice(TEXT(&quot;Resupply first&quot;),1210,669,394,false);</pre></td>
+</tr><tr class="source-neutral">
+  <td>327</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    }</pre></td>
+</tr><tr class="source-neutral">
+  <td>328</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>329</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    First-&gt;OnClicked.AddDynamic(this,&amp;UArkPanel::ChooseFirst);</pre></td>
+</tr><tr class="source-neutral">
+  <td>330</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Second-&gt;OnClicked.AddDynamic(this,&amp;UArkPanel::ChooseSecond);</pre></td>
+</tr><tr class="source-neutral">
+  <td>331</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    if (Third) Third-&gt;OnClicked.AddDynamic(this,&amp;UArkPanel::ChooseThird);</pre></td>
+</tr><tr class="source-neutral">
+  <td>332</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    ShowPage(0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>333</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>334</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>335</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>FReply UArkPanel::NativeOnKeyDown(const FGeometry&amp; Geometry, const FKeyEvent&amp; Event)</pre></td>
+</tr><tr class="source-neutral">
+  <td>336</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>337</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    if (!First) return Super::NativeOnKeyDown(Geometry, Event);</pre></td>
+</tr><tr class="source-neutral">
+  <td>338</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    const FKey Key = Event.GetKey();</pre></td>
+</tr><tr class="source-neutral">
+  <td>339</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    if (Key == EKeys::SpaceBar || Key == EKeys::Enter) Advance();</pre></td>
+</tr><tr class="source-neutral">
+  <td>340</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    else if (Key == EKeys::One) ChooseFirst();</pre></td>
+</tr><tr class="source-neutral">
+  <td>341</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    else if (Key == EKeys::Two) ChooseSecond();</pre></td>
+</tr><tr class="source-neutral">
+  <td>342</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    else if (Key == EKeys::Three &amp;&amp; Third) ChooseThird();</pre></td>
+</tr><tr class="source-neutral">
+  <td>343</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    else return Super::NativeOnKeyDown(Geometry, Event);</pre></td>
+</tr><tr class="source-neutral">
+  <td>344</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    return FReply::Handled();</pre></td>
+</tr><tr class="source-neutral">
+  <td>345</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>346</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>347</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>FReply UArkPanel::NativeOnMouseButtonDown(const FGeometry&amp; Geometry, const FPointerEvent&amp; Event)</pre></td>
+</tr><tr class="source-neutral">
+  <td>348</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>349</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    if (!First || Event.GetEffectingButton() != EKeys::LeftMouseButton)</pre></td>
+</tr><tr class="source-neutral">
+  <td>350</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        return Super::NativeOnMouseButtonDown(Geometry, Event);</pre></td>
+</tr><tr class="source-neutral">
+  <td>351</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Advance();</pre></td>
+</tr><tr class="source-neutral">
+  <td>352</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    return FReply::Handled();</pre></td>
+</tr><tr class="source-neutral">
+  <td>353</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>354</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>355</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>void UArkPanel::NativeTick(const FGeometry&amp; Geometry, float Delta)</pre></td>
+</tr><tr class="source-neutral">
+  <td>356</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>357</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Super::NativeTick(Geometry, Delta);</pre></td>
+</tr><tr class="source-neutral">
+  <td>358</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    if (!First) return;</pre></td>
+</tr><tr class="source-neutral">
+  <td>359</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Age += Delta;</pre></td>
+</tr><tr class="source-neutral">
+  <td>360</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    for (UButton* Button : {First.Get(), Second.Get(), Third.Get()})</pre></td>
+</tr><tr class="source-neutral">
+  <td>361</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>362</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        if (Button) Button-&gt;SetRenderTranslation(FVector2D(0,Button-&gt;IsHovered() ? -5 : 0));</pre></td>
+</tr><tr class="source-neutral">
+  <td>363</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    }</pre></td>
+</tr><tr class="source-neutral">
+  <td>364</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    if (Third) return;</pre></td>
+</tr><tr class="source-neutral">
+  <td>365</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Underline-&gt;SetVisibility(ESlateVisibility::Collapsed);</pre></td>
+</tr><tr class="source-neutral">
+  <td>366</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    if (Page == 0 &amp;&amp; Message-&gt;IsDialogueMsgPageEnd())</pre></td>
+</tr><tr class="source-neutral">
+  <td>367</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>368</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        for (const auto&amp; Line : Message-&gt;GetDialogueLineInfoList())</pre></td>
+</tr><tr class="source-neutral">
+  <td>369</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        {</pre></td>
+</tr><tr class="source-neutral">
+  <td>370</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            for (const auto&amp; Block : Line.DialogueBlockInfoList)</pre></td>
+</tr><tr class="source-neutral">
+  <td>371</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            {</pre></td>
+</tr><tr class="source-neutral">
+  <td>372</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>                if (Block.MsgText != TEXT(&quot;star map&quot;)) continue;</pre></td>
+</tr><tr class="source-neutral">
+  <td>373</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>                if (UButton* Link = Cast&lt;UButton&gt;(Block.WidgetBackgroundWeakPtr.Get()))</pre></td>
+</tr><tr class="source-neutral">
+  <td>374</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>                {</pre></td>
+</tr><tr class="source-neutral">
+  <td>375</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>                    Link-&gt;SetBackgroundColor(FLinearColor::Transparent);</pre></td>
+</tr><tr class="source-neutral">
+  <td>376</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>                }</pre></td>
+</tr><tr class="source-neutral">
+  <td>377</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>                if (UWidget* Word = Block.WidgetWeakPtr.Get())</pre></td>
+</tr><tr class="source-neutral">
+  <td>378</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>                {</pre></td>
+</tr><tr class="source-neutral">
+  <td>379</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>                    auto* Anchor = CastChecked&lt;UCanvasPanelSlot&gt;(Word-&gt;Slot);</pre></td>
+</tr><tr class="source-neutral">
+  <td>380</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>                    auto* Rule = CastChecked&lt;UCanvasPanelSlot&gt;(Underline-&gt;Slot);</pre></td>
+</tr><tr class="source-neutral">
+  <td>381</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>                    Rule-&gt;SetPosition(FVector2D(787,469)+Anchor-&gt;GetPosition()+FVector2D(0,Block.BlockSize.Y-3));</pre></td>
+</tr><tr class="source-neutral">
+  <td>382</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>                    Rule-&gt;SetSize(FVector2D(Block.BlockSize.X,2));</pre></td>
+</tr><tr class="source-neutral">
+  <td>383</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>                    Underline-&gt;SetVisibility(ESlateVisibility::HitTestInvisible);</pre></td>
+</tr><tr class="source-neutral">
+  <td>384</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>                }</pre></td>
+</tr><tr class="source-neutral">
+  <td>385</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            }</pre></td>
+</tr><tr class="source-neutral">
+  <td>386</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        }</pre></td>
+</tr><tr class="source-neutral">
+  <td>387</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    }</pre></td>
+</tr><tr class="source-neutral">
+  <td>388</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>389</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>390</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>391</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>void UArkPanel::ShowPage(int32 Index)</pre></td>
+</tr><tr class="source-neutral">
+  <td>392</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>393</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Page = Index;</pre></td>
+</tr><tr class="source-neutral">
+  <td>394</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    if (Third)</pre></td>
+</tr><tr class="source-neutral">
+  <td>395</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>396</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        const TCHAR* Courses[] = {</pre></td>
+</tr><tr class="source-neutral">
+  <td>397</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            TEXT(&quot;Three courses, Captain. Only one keeps us clear of the shoals.&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>398</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            TEXT(&quot;Gold current selected. Watch the margin, Captain.&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>399</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            TEXT(&quot;Taking manual control. Keep the shoals to port.&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>400</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>            TEXT(&quot;Holding position. The next scan begins at dawn.&quot;)</pre></td>
+</tr><tr class="source-neutral">
+  <td>401</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        };</pre></td>
+</tr><tr class="source-neutral">
+  <td>402</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Speaker-&gt;SetText(FText::FromString(Courses[Page]));</pre></td>
+</tr><tr class="source-neutral">
+  <td>403</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        UE_LOG(LogTemp,Display,TEXT(&quot;ARK_PAGE %d&quot;),Page);</pre></td>
+</tr><tr class="source-neutral">
+  <td>404</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        return;</pre></td>
+</tr><tr class="source-neutral">
+  <td>405</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    }</pre></td>
+</tr><tr class="source-neutral">
+  <td>406</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    const TCHAR* Lines[] = {</pre></td>
+</tr><tr class="source-neutral">
+  <td>407</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        TEXT(&quot;&lt;text&gt;Captain, the route to&amp;nbsp;&lt;/text&gt;&lt;text color=\&quot;96601BFF\&quot; ruby.text=\&quot;せいきゅう\&quot; &quot;)</pre></td>
+</tr><tr class="source-neutral">
+  <td>408</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        TEXT(&quot;ruby.fontSize=\&quot;14\&quot; ruby.color=\&quot;36A8CAFF\&quot;&gt;Seikyu&lt;/text&gt;&lt;text&gt;&amp;nbsp;is open&amp;nbsp;&lt;/text&gt;&lt;text color=\&quot;96601BFF\&quot;&gt;★&lt;/text&gt;&lt;text&gt;.&lt;/text&gt;&lt;br/&gt;&quot;)</pre></td>
+</tr><tr class="source-neutral">
+  <td>409</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        TEXT(&quot;&lt;text&gt;View the&amp;nbsp;&lt;/text&gt;&lt;text href=\&quot;ar[redacted-path] color=\&quot;96601BFF\&quot; hoveredColor=\&quot;E8C580FF\&quot;&gt;star map&lt;/text&gt;&quot;)</pre></td>
+</tr><tr class="source-neutral">
+  <td>410</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        TEXT(&quot;&lt;text&gt;&amp;nbsp;or&amp;nbsp;&lt;/text&gt;&lt;text color=\&quot;36A8CAFF\&quot;&gt;resupply&lt;/text&gt;&lt;text&gt;&amp;nbsp;first?&lt;/text&gt;&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>411</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        TEXT(&quot;&lt;text&gt;Seikyu is marked on the eastern arc.&lt;/text&gt;&lt;br/&gt;&lt;text&gt;The next launch window opens at dawn.&lt;/text&gt;&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>412</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        TEXT(&quot;&lt;text&gt;Supplies are aboard, Captain.&lt;/text&gt;&lt;br/&gt;&lt;text&gt;We have enough fuel to reach Seikyu.&lt;/text&gt;&quot;)</pre></td>
+</tr><tr class="source-neutral">
+  <td>413</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    };</pre></td>
+</tr><tr class="source-neutral">
+  <td>414</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Message-&gt;SetTextAndRebuildDialogue(FText::FromString(Lines[Page]),true);</pre></td>
+</tr><tr class="source-neutral">
+  <td>415</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    Message-&gt;StartDialogue();</pre></td>
+</tr><tr class="source-neutral">
+  <td>416</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    UE_LOG(LogTemp,Display,TEXT(&quot;ARK_PAGE %d&quot;),Page);</pre></td>
+</tr><tr class="source-neutral">
+  <td>417</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>418</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>419</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>void UArkPanel::Advance()</pre></td>
+</tr><tr class="source-neutral">
+  <td>420</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>421</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    if (Third) { ShowPage(0); return; }</pre></td>
+</tr><tr class="source-neutral">
+  <td>422</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    if (!Message-&gt;IsDialogueMsgPageEnd())</pre></td>
+</tr><tr class="source-neutral">
+  <td>423</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>424</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        Message-&gt;SkipDialogue();</pre></td>
+</tr><tr class="source-neutral">
+  <td>425</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>        UE_LOG(LogTemp, Display, TEXT(&quot;ARK_SKIP %d&quot;), Page);</pre></td>
+</tr><tr class="source-neutral">
+  <td>426</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    }</pre></td>
+</tr><tr class="source-neutral">
+  <td>427</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>    else if (Page != 0) ShowPage(0);</pre></td>
+</tr><tr class="source-neutral">
+  <td>428</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>429</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>430</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>void UArkPanel::ChooseFirst() { ShowPage(1); }</pre></td>
+</tr><tr class="source-neutral">
+  <td>431</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>void UArkPanel::ChooseSecond() { ShowPage(2); }</pre></td>
+</tr><tr class="source-neutral">
+  <td>432</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>433</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-16</span><span class="blame-summary">feat(showcase): Ark Observatory scene in</span></td>
+  <td><pre>void UArkPanel::ChooseThird() { ShowPage(3); }</pre></td>
+</tr></tbody>
+  </table>
+</section>
+
+<section class="section">
+  <h2>Source lookup</h2>
+  <p>Status: <strong>embedded</strong></p>
+  <p>Resolved path hint: <code>E:\jenkins_ws\HorizonPlugin\HorizonUIPluginDemo\Package\Source\HorizonUIPluginDemo\Private\Showcase\Common\ArkGameMode.cpp</code></p>
+  <details><summary>Tried paths</summary><ul><li><code>E:\jenkins_ws\HorizonPlugin\HorizonUIPluginDemo\Package\Source\HorizonUIPluginDemo\Private\Showcase\Common\ArkGameMode.cpp</code></li></ul></details>
+</section>
+<p class="footer"><a href="../index.html">Back to coverage index</a> · <a href="../modules/source-horizonuiplugindemo-private-2344703870aa.html">Back to module</a></p>
+
+  </main>
+  <script>const t=document.getElementById("source-table"),b=document.getElementById("blame-toggle");b&&b.addEventListener("change",()=>t.classList.toggle("blame-on",b.checked));</script>
+</body>
+</html>

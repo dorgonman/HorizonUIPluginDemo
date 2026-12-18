@@ -1,15 +1,15 @@
 {
   "outputs": {
-    "cobertura.xml": "6b835c686d7e67ec5ae551ac6e35240826bb48f8833876614026ec03a5db13af",
-    "coverage-usability.txt": "8ba50861e965e14f5fb1d1096f02f63f5223608b7aa3a3963f881caa9cff953f",
-    "report-html/index.html": "45dac02d8d76dfba292aad5a9940df8c091ecb84727ddd5e1b259a569011195f",
-    "summary.txt": "90b105305698d330c522afd502b7df75749d540a80a2fe76e2a51fe4f9cd4276"
+    "cobertura.xml": "1531499190f777c95f27fbc8ede349a40cec0dd082f9bc8f01df675dcec6fb62",
+    "coverage-usability.txt": "cb0d125fc6d65e92f7bb854e152072b003cd008ccdae05da1bcfcb6ffa755e9b",
+    "report-html/index.html": "739477128814a6a258b1467f159d641b04f22b1470653e86be911a299467646a",
+    "summary.txt": "f21578f33c8b39375b88b90e97461241d03be3b89f1230e259cabefeb43e8235"
   },
   "product": "HorizonUIPluginDemo",
   "reason": "expected-coverage-present",
-  "revision": "779:c8f8fb2",
-  "run_id": "209c823b9b084b6b91b32790e9c67329",
+  "revision": "796:de0bc66",
+  "run_id": "5cc5f56dfff14eeea2c99c140534342b",
   "schema": "kanobuild.coverage-run.v1",
-  "started_ns": 1795461008759570700,
+  "started_ns": 1797540899181091800,
   "status": "usable"
 }

@@ -63,7 +63,7 @@
       <FullName>Plugin.SmokeTest.HorizonUI.EnumValidation</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.001708000898361206</Value>
+          <Value>0.0017746016383171082</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -81,10 +81,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.001708000898361206</ExecutionTime>
+      <ExecutionTime>0.0017746016383171082</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonUI.ModuleLoad</Name>
@@ -92,7 +92,7 @@
       <FullName>Plugin.SmokeTest.HorizonUI.ModuleLoad</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0015631988644599915</Value>
+          <Value>0.0015612021088600159</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -110,10 +110,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0015631988644599915</ExecutionTime>
+      <ExecutionTime>0.0015612021088600159</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonUI.StructInstantiation</Name>
@@ -121,7 +121,7 @@
       <FullName>Plugin.SmokeTest.HorizonUI.StructInstantiation</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.00144219771027565</Value>
+          <Value>0.0015345029532909393</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -139,10 +139,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.00144219771027565</ExecutionTime>
+      <ExecutionTime>0.0015345029532909393</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonUI.Success</Name>
@@ -150,7 +150,7 @@
       <FullName>Plugin.SmokeTest.HorizonUI.Success</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0014995001256465912</Value>
+          <Value>0.0015702024102210999</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -168,10 +168,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0014995001256465912</ExecutionTime>
+      <ExecutionTime>0.0015702024102210999</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.Runtime.BlueprintClassPath</Name>
@@ -179,7 +179,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.Runtime.BlueprintClassPath</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0015868991613388062</Value>
+          <Value>0.0020371004939079285</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -197,10 +197,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0015868991613388062</ExecutionTime>
+      <ExecutionTime>0.0020371004939079285</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.Runtime.DialogueSpaceDecorator</Name>
@@ -208,7 +208,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.Runtime.DialogueSpaceDecorator</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.001486998051404953</Value>
+          <Value>0.0016754008829593658</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -226,10 +226,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.001486998051404953</ExecutionTime>
+      <ExecutionTime>0.0016754008829593658</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.Runtime.DialogueTagQuery</Name>
@@ -237,7 +237,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.Runtime.DialogueTagQuery</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0014348030090332031</Value>
+          <Value>0.0017138980329036713</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -255,10 +255,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0014348030090332031</ExecutionTime>
+      <ExecutionTime>0.0017138980329036713</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.Runtime.MultiToggleState</Name>
@@ -266,7 +266,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.Runtime.MultiToggleState</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0017831027507781982</Value>
+          <Value>0.0015644021332263947</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -284,10 +284,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0017831027507781982</ExecutionTime>
+      <ExecutionTime>0.0015644021332263947</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.Runtime.StringSearch</Name>
@@ -295,7 +295,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.Runtime.StringSearch</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0021265000104904175</Value>
+          <Value>0.0018255002796649933</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -313,10 +313,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0021265000104904175</ExecutionTime>
+      <ExecutionTime>0.0018255002796649933</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.Runtime.WrapClassification</Name>
@@ -324,7 +324,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.Runtime.WrapClassification</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0016754977405071259</Value>
+          <Value>0.0014232993125915527</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -342,10 +342,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0016754977405071259</ExecutionTime>
+      <ExecutionTime>0.0014232993125915527</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.BlinkingCursor</Name>
@@ -353,7 +353,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.BlinkingCursor</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0019371993839740753</Value>
+          <Value>0.0018306002020835876</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -371,10 +371,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0019371993839740753</ExecutionTime>
+      <ExecutionTime>0.0018306002020835876</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.DialogueBlock</Name>
@@ -382,7 +382,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.DialogueBlock</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0013483017683029175</Value>
+          <Value>0.0026179030537605286</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -400,10 +400,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0013483017683029175</ExecutionTime>
+      <ExecutionTime>0.0026179030537605286</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.DialogueLine</Name>
@@ -411,7 +411,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.DialogueLine</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0014366991817951202</Value>
+          <Value>0.001567501574754715</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -429,10 +429,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0014366991817951202</ExecutionTime>
+      <ExecutionTime>0.001567501574754715</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.DialoguePage</Name>
@@ -440,7 +440,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.DialoguePage</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.001413099467754364</Value>
+          <Value>0.0029016993939876556</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -458,10 +458,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.001413099467754364</ExecutionTime>
+      <ExecutionTime>0.0029016993939876556</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.DialogueSegment</Name>
@@ -469,7 +469,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.DialogueSegment</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0014616027474403381</Value>
+          <Value>0.0016864985227584839</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -487,10 +487,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0014616027474403381</ExecutionTime>
+      <ExecutionTime>0.0016864985227584839</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.TextOverflow</Name>
@@ -498,7 +498,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.TextOverflow</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0017281994223594666</Value>
+          <Value>0.0020190998911857605</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -516,10 +516,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0017281994223594666</ExecutionTime>
+      <ExecutionTime>0.0020190998911857605</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow</Name>
@@ -527,7 +527,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.6450490951538086</Value>
+          <Value>0.671546220779419</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -545,10 +545,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.6450490951538086</ExecutionTime>
+      <ExecutionTime>0.671546220779419</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_DynamicSizeBox</Name>
@@ -556,7 +556,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_DynamicSizeBox</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.4626739025115967</Value>
+          <Value>0.5415984988212585</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -574,10 +574,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.4626739025115967</ExecutionTime>
+      <ExecutionTime>0.5415984988212585</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent</Name>
@@ -585,7 +585,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.979734480381012</Value>
+          <Value>1.1272636651992798</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -603,10 +603,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.979734480381012</ExecutionTime>
+      <ExecutionTime>1.1272636651992798</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD</Name>
@@ -614,7 +614,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.39386188983917236</Value>
+          <Value>0.5460795760154724</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -632,10 +632,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.39386188983917236</ExecutionTime>
+      <ExecutionTime>0.5460795760154724</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot</Name>
@@ -643,7 +643,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.38609910011291504</Value>
+          <Value>0.5874565243721008</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -661,10 +661,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.38609910011291504</ExecutionTime>
+      <ExecutionTime>0.5874565243721008</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_WBP_RadioButtonMain</Name>
@@ -672,7 +672,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_WBP_RadioButtonMain</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.39147889614105225</Value>
+          <Value>0.5660772919654846</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -690,10 +690,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.39147889614105225</ExecutionTime>
+      <ExecutionTime>0.5660772919654846</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_AutoPageLine</Name>
@@ -701,7 +701,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_AutoPageLine</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.6785842180252075</Value>
+          <Value>0.8205813765525818</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -719,10 +719,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.6785842180252075</ExecutionTime>
+      <ExecutionTime>0.8205813765525818</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_AutopagePadding</Name>
@@ -730,7 +730,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_AutopagePadding</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.5818126797676086</Value>
+          <Value>0.6999865174293518</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -748,10 +748,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.5818126797676086</ExecutionTime>
+      <ExecutionTime>0.6999865174293518</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_EdgeCaseTest</Name>
@@ -759,7 +759,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_EdgeCaseTest</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.5135546922683716</Value>
+          <Value>0.6815279722213745</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -777,10 +777,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.5135546922683716</ExecutionTime>
+      <ExecutionTime>0.6815279722213745</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment</Name>
@@ -788,7 +788,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.27654820680618286</Value>
+          <Value>0.4343808889389038</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -806,10 +806,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.27654820680618286</ExecutionTime>
+      <ExecutionTime>0.4343808889389038</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto01_Simple</Name>
@@ -817,7 +817,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto01_Simple</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.37545549869537354</Value>
+          <Value>0.5517154932022095</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -835,10 +835,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.37545549869537354</ExecutionTime>
+      <ExecutionTime>0.5517154932022095</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto02_RichTextSimple</Name>
@@ -846,7 +846,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto02_RichTextSimple</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.5294961929321289</Value>
+          <Value>0.7003834843635559</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -858,16 +858,16 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple' was similar!  Global Difference = 0.003992, Max Local Difference = 0.100309</Value>
+          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple' was similar!  Global Difference = 0.005676, Max Local Difference = 0.127942</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.5294961929321289</ExecutionTime>
+      <ExecutionTime>0.7003834843635559</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto03_RichTextFont</Name>
@@ -875,7 +875,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto03_RichTextFont</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.5300989747047424</Value>
+          <Value>0.6888352036476135</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -893,10 +893,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.5300989747047424</ExecutionTime>
+      <ExecutionTime>0.6888352036476135</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto04_RichTextPadding</Name>
@@ -904,7 +904,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto04_RichTextPadding</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.2764014005661011</Value>
+          <Value>0.4437302052974701</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -916,16 +916,16 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding' was similar!  Global Difference = 0.000623, Max Local Difference = 0.062307</Value>
+          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding' was similar!  Global Difference = 0.000594, Max Local Difference = 0.059365</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.2764014005661011</ExecutionTime>
+      <ExecutionTime>0.4437302052974701</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter</Name>
@@ -933,7 +933,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.3057461082935333</Value>
+          <Value>0.35356009006500244</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -951,10 +951,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.3057461082935333</ExecutionTime>
+      <ExecutionTime>0.35356009006500244</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto06_EventTrigger</Name>
@@ -962,7 +962,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto06_EventTrigger</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.2111691236495972</Value>
+          <Value>1.3723630905151367</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -980,10 +980,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.2111691236495972</ExecutionTime>
+      <ExecutionTime>1.3723630905151367</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto07_OverflowWarp</Name>
@@ -991,7 +991,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto07_OverflowWarp</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.28307628631591797</Value>
+          <Value>0.2797778844833374</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1003,16 +1003,16 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp' was similar!  Global Difference = 0.007340, Max Local Difference = 0.135079</Value>
+          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp' was similar!  Global Difference = 0.005623, Max Local Difference = 0.111834</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.28307628631591797</ExecutionTime>
+      <ExecutionTime>0.2797778844833374</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto08_HyperText</Name>
@@ -1020,7 +1020,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto08_HyperText</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.530947208404541</Value>
+          <Value>0.6991357803344727</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1032,16 +1032,16 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText' was similar!  Global Difference = 0.002269, Max Local Difference = 0.200135</Value>
+          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText' was similar!  Global Difference = 0.001184, Max Local Difference = 0.093075</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.530947208404541</ExecutionTime>
+      <ExecutionTime>0.6991357803344727</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto09_Sound</Name>
@@ -1049,7 +1049,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto09_Sound</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.6418472528457642</Value>
+          <Value>1.8040008544921875</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1061,16 +1061,16 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</Value>
+          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound' was similar!  Global Difference = 0.000531, Max Local Difference = 0.041522</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.6418472528457642</ExecutionTime>
+      <ExecutionTime>1.8040008544921875</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto10_StyleInfo</Name>
@@ -1078,7 +1078,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto10_StyleInfo</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.6745902895927429</Value>
+          <Value>0.8789783120155334</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1090,16 +1090,16 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto10_StyleInfo' was similar!  Global Difference = 0.006051, Max Local Difference = 0.218220</Value>
+          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto10_StyleInfo' was similar!  Global Difference = 0.006605, Max Local Difference = 0.237027</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.6745902895927429</ExecutionTime>
+      <ExecutionTime>0.8789783120155334</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto11_AutoPage</Name>
@@ -1107,7 +1107,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto11_AutoPage</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.3667360544204712</Value>
+          <Value>1.5548505783081055</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1125,10 +1125,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.3667360544204712</ExecutionTime>
+      <ExecutionTime>1.5548505783081055</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto12_AutoPage_Long</Name>
@@ -1136,7 +1136,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto12_AutoPage_Long</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.012863039970398</Value>
+          <Value>1.1615604162216187</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1154,10 +1154,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.012863039970398</ExecutionTime>
+      <ExecutionTime>1.1615604162216187</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto13_Justification</Name>
@@ -1165,7 +1165,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto13_Justification</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.5264976024627686</Value>
+          <Value>0.6963440775871277</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1183,10 +1183,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.5264976024627686</ExecutionTime>
+      <ExecutionTime>0.6963440775871277</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto14_SpriteSheet</Name>
@@ -1194,7 +1194,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto14_SpriteSheet</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.5554473996162415</Value>
+          <Value>0.7178115248680115</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1212,10 +1212,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.5554473996162415</ExecutionTime>
+      <ExecutionTime>0.7178115248680115</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox</Name>
@@ -1223,7 +1223,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.38072699308395386</Value>
+          <Value>0.562456488609314</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1241,10 +1241,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.38072699308395386</ExecutionTime>
+      <ExecutionTime>0.562456488609314</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto16_RubyText</Name>
@@ -1252,7 +1252,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto16_RubyText</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.5250709056854248</Value>
+          <Value>0.693151593208313</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1270,10 +1270,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.5250709056854248</ExecutionTime>
+      <ExecutionTime>0.693151593208313</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto17_Decorator</Name>
@@ -1281,7 +1281,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto17_Decorator</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.9495192170143127</Value>
+          <Value>1.1332011222839355</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1299,10 +1299,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.9495192170143127</ExecutionTime>
+      <ExecutionTime>1.1332011222839355</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto18_NewPageTag</Name>
@@ -1310,7 +1310,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto18_NewPageTag</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.5289431810379028</Value>
+          <Value>0.6824471950531006</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1328,10 +1328,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.5289431810379028</ExecutionTime>
+      <ExecutionTime>0.6824471950531006</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto20_Binlker</Name>
@@ -1339,7 +1339,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto20_Binlker</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.5501840114593506</Value>
+          <Value>0.6607859134674072</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1357,10 +1357,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.5501840114593506</ExecutionTime>
+      <ExecutionTime>0.6607859134674072</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.Tests.Rendering.GPUSort.Empty</Name>
@@ -1368,7 +1368,7 @@
       <FullName>Project.Functional Tests.Tests.Rendering.GPUSort.Empty</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.001075897365808487</Value>
+          <Value>0.001057799905538559</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1386,10 +1386,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.001075897365808487</ExecutionTime>
+      <ExecutionTime>0.001057799905538559</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.Tests.Rendering.GPUSort.IndirectDispatch</Name>
@@ -1397,7 +1397,7 @@
       <FullName>Project.Functional Tests.Tests.Rendering.GPUSort.IndirectDispatch</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0975009948015213</Value>
+          <Value>0.09816339612007141</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1415,10 +1415,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0975009948015213</ExecutionTime>
+      <ExecutionTime>0.09816339612007141</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.Tests.Rendering.GPUSort.Large</Name>
@@ -1426,7 +1426,7 @@
       <FullName>Project.Functional Tests.Tests.Rendering.GPUSort.Large</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.11297489702701569</Value>
+          <Value>0.1250101923942566</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1444,10 +1444,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.11297489702701569</ExecutionTime>
+      <ExecutionTime>0.1250101923942566</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.Tests.Rendering.GPUSort.Small</Name>
@@ -1455,7 +1455,7 @@
       <FullName>Project.Functional Tests.Tests.Rendering.GPUSort.Small</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.00600539892911911</Value>
+          <Value>0.006395101547241211</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1473,10 +1473,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.00600539892911911</ExecutionTime>
+      <ExecutionTime>0.006395101547241211</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-11-23T19:11:12Z</StartTime>
-      <EndTime>2026-11-23T19:11:12Z</EndTime>
+      <StartTime>2026-12-17T20:56:08Z</StartTime>
+      <EndTime>2026-12-17T20:56:08Z</EndTime>
     </Test>
   </Testing>
 </Site>
