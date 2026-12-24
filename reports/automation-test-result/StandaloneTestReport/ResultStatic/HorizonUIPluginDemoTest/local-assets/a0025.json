@@ -1,11 +1,11 @@
 {
-	"creationTime": "2026.12.18-04.55.22",
+	"creationTime": "2026.12.24-04.52.55",
 	"sourcePlatform": "Windows",
 	"sourceRHI": "D3D12",
 	"idealApprovedFolderPath": "Test/Screenshots/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot/Windows/D3D12_SM6",
 	"approvedFilePath": "Test/Screenshots/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot/Windows/D3D12_SM6/ufdh6eyf-lipfhy_90fvxg.png",
-	"incomingFilePath": "../../../../BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/DeviceCache/Win64/LocalDevice0/UserDir/Saved/Automation/Tmp/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot/Windows/D3D12_SM6/y0jire73hgn_et-_j35uwa.png",
-	"comparisonFilePath": "../../../../BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/DeviceCache/Win64/LocalDevice0/UserDir/Saved/Automation/Tmp/Delta/ImageCompare-2C156DC04825FBC766B3A48EF247854B.png",
+	"incomingFilePath": "../../../../BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/DeviceCache/Win64/LocalDevice0/UserDir/Saved/Automation/Tmp/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot/Windows/D3D12_SM6/zwdicecft53eidcjmj8imw.png",
+	"comparisonFilePath": "../../../../BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/DeviceCache/Win64/LocalDevice0/UserDir/Saved/Automation/Tmp/Delta/ImageCompare-93C4F16C47FD835D0175B1B8FD1714F6.png",
 	"reportApprovedFilePath": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot/Windows/D3D12_SM6/Approved.png",
 	"reportIncomingFilePath": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot/Windows/D3D12_SM6/Incoming.png",
 	"reportComparisonFilePath": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot/Windows/D3D12_SM6/Delta.png",
@@ -26,7 +26,7 @@
 	},
 	"errorMessage": "",
 	"screenshotPath": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot",
-	"comparisonId": "753FED3E490AE2589E427E87A9729129",
+	"comparisonId": "7E4458F249BDBF205A3E5E8E2F3EBF0B",
 	"bSkipAttachingImages": false,
 	"version": 3
 }

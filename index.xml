@@ -10,61 +10,61 @@
     <link>https://ue-horizonuiplugin.kanohorizonia.com/</link>
     <guid>https://ue-horizonuiplugin.kanohorizonia.com/</guid>
     <description>Horizon UI is an Unreal Engine UMG plugin for dialogue text and Flipbook widgets: rich text with inline images, hyperlinks, ruby text, decorators and typewriter-style message blocks ...</description>
-    <pubDate>Fri, 18 Dec 2026 05:39:51 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 08:32:49 GMT</pubDate>
   </item><item>
     <title>Coverage Summary</title>
     <link>https://ue-horizonuiplugin.kanohorizonia.com/coverage</link>
     <guid>https://ue-horizonuiplugin.kanohorizonia.com/coverage</guid>
-    <description>Coverage Summary Publish identity FieldValuePublish build[build-pages] deploy-HorizonUIPluginDemo.5.9.0.795.nupkg-132Release version[build-pages] deploy-HorizonUIPluginDemo.5.9.0.795.nupkg-132Published ...</description>
-    <pubDate>Fri, 18 Dec 2026 05:39:51 GMT</pubDate>
+    <description>Coverage Summary Publish identity FieldValuePublish build[build-pages] deploy-HorizonUIPluginDemo.5.9.0.799.nupkg-135Release version[build-pages] deploy-HorizonUIPluginDemo.5.9.0.799.nupkg-135Published ...</description>
+    <pubDate>Thu, 24 Dec 2026 08:32:48 GMT</pubDate>
   </item><item>
     <title>Automation Test Results</title>
     <link>https://ue-horizonuiplugin.kanohorizonia.com/testing</link>
     <guid>https://ue-horizonuiplugin.kanohorizonia.com/testing</guid>
-    <description>Automation Test Results Publish identity FieldValuePublish build[build-pages] deploy-HorizonUIPluginDemo.5.9.0.795.nupkg-132Release version[build-pages] deploy-HorizonUIPluginDemo.5.9.0.795.nupkg-132Published ...</description>
-    <pubDate>Fri, 18 Dec 2026 05:39:51 GMT</pubDate>
+    <description>Automation Test Results Publish identity FieldValuePublish build[build-pages] deploy-HorizonUIPluginDemo.5.9.0.799.nupkg-135Release version[build-pages] deploy-HorizonUIPluginDemo.5.9.0.799.nupkg-135Published ...</description>
+    <pubDate>Thu, 24 Dec 2026 08:32:48 GMT</pubDate>
   </item><item>
     <title>readme</title>
     <link>https://ue-horizonuiplugin.kanohorizonia.com/readme</link>
     <guid>https://ue-horizonuiplugin.kanohorizonia.com/readme</guid>
     <description>Get it on Fab Horizon UI Plugin on Fab — USD 19.99 (price checked 2026-12-13; see the Fab page for current pricing and licensing). Try before you buy: this demo project plus the free NuGet editor build (nuget.org/packages/HorizonUIPluginDemo) let you run the packaged demo before purchase.</description>
-    <pubDate>Fri, 18 Dec 2026 05:39:51 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 08:32:48 GMT</pubDate>
   </item><item>
     <title>project-readme</title>
     <link>https://ue-horizonuiplugin.kanohorizonia.com/project-readme</link>
     <guid>https://ue-horizonuiplugin.kanohorizonia.com/project-readme</guid>
     <description>Get it on Fab Horizon UI Plugin on Fab — USD 19.99 (price checked 2026-12-13; see the Fab page for current pricing and licensing). Try before you buy: this demo project plus the free NuGet editor build (nuget.org/packages/HorizonUIPluginDemo) let you run the packaged demo before purchase.</description>
-    <pubDate>Fri, 18 Dec 2026 05:39:51 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 08:32:48 GMT</pubDate>
   </item><item>
     <title>test-summary</title>
     <link>https://ue-horizonuiplugin.kanohorizonia.com/reports/automation-test-result/StandaloneTestReport/test-summary</link>
     <guid>https://ue-horizonuiplugin.kanohorizonia.com/reports/automation-test-result/StandaloneTestReport/test-summary</guid>
     <description>Test Summary Overall: UNSTABLE Coverage: VALID (Coverage report contains valid line data) Uncategorized: 37 Feature Suites SuiteStatusPassedFailedErrorsSkippedCollapsedDisplayedCLI ...</description>
-    <pubDate>Fri, 18 Dec 2026 05:39:44 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 08:32:46 GMT</pubDate>
   </item><item>
     <title>test-gap-backlog</title>
     <link>https://ue-horizonuiplugin.kanohorizonia.com/reports/automation-test-result/StandaloneTestReport/Coverage/test-gap-backlog</link>
     <guid>https://ue-horizonuiplugin.kanohorizonia.com/reports/automation-test-result/StandaloneTestReport/Coverage/test-gap-backlog</guid>
     <description>Coverage Test Gap Backlog TDD / unit suggestions Source/HorizonUIPluginDemo/Private/Showcase/Common/ArkGameMode.cpp (0/206, 0.00%) Plugins/HorizonUIPlugin/Source/HorizonUI/Private/FileSystem/HorizonFileSystem.cpp ...</description>
-    <pubDate>Fri, 18 Dec 2026 05:39:44 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 08:32:45 GMT</pubDate>
   </item><item>
     <title>tdd-bdd-summary</title>
     <link>https://ue-horizonuiplugin.kanohorizonia.com/reports/automation-test-result/StandaloneTestReport/bdd/tdd-bdd-summary</link>
     <guid>https://ue-horizonuiplugin.kanohorizonia.com/reports/automation-test-result/StandaloneTestReport/bdd/tdd-bdd-summary</guid>
     <description>TDD/BDD Summary (Generated) ⚠️ Auto-generated from executable metadata. Do not edit manually. Scenarios: 0 BDD: 0 TDD: 0 Passed: 0 Failed: 0 Skipped: 0 Missing: 0 Report Artifacts BDD docs path: bdd/index.md Scenario docs: 0 at bdd/scenarios Feature docs: 0 at bdd/features Mermaid diagrams: 0 at bdd/diagrams Coverage health: VALID Scenario coverage health: none Feature highlights source JSON: bdd/feature-highlights-source.json Feature highlights source Markdown: bdd/feature-highlights-source.md BDD Results Passed: 0 Failed: 0 Skipped: 0 Missing: 0 Feature Mapping None .</description>
-    <pubDate>Fri, 18 Dec 2026 05:39:44 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 08:32:45 GMT</pubDate>
   </item><item>
     <title>index</title>
     <link>https://ue-horizonuiplugin.kanohorizonia.com/reports/automation-test-result/StandaloneTestReport/bdd/</link>
     <guid>https://ue-horizonuiplugin.kanohorizonia.com/reports/automation-test-result/StandaloneTestReport/bdd/</guid>
     <description>BDD Index (Generated) ⚠️ Auto-generated from executable metadata. Do not edit manually. Total scenarios: 0 Validation errors: 0 Validation warnings: 0 Features None .</description>
-    <pubDate>Fri, 18 Dec 2026 05:39:43 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 08:32:45 GMT</pubDate>
   </item><item>
     <title>feature-highlights-source</title>
     <link>https://ue-horizonuiplugin.kanohorizonia.com/reports/automation-test-result/StandaloneTestReport/bdd/feature-highlights-source</link>
     <guid>https://ue-horizonuiplugin.kanohorizonia.com/reports/automation-test-result/StandaloneTestReport/bdd/feature-highlights-source</guid>
     <description>Feature Highlights Source (Generated) ⚠️ Auto-generated from executable metadata. Do not edit manually. None .</description>
-    <pubDate>Fri, 18 Dec 2026 05:39:43 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 08:32:45 GMT</pubDate>
   </item>
     </channel>
   </rss>
