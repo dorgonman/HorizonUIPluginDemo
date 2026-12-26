@@ -1,11 +1,11 @@
 {
-	"creationTime": "2026.12.24-04.53.09",
+	"creationTime": "2026.12.26-04.52.25",
 	"sourcePlatform": "Windows",
 	"sourceRHI": "D3D12",
 	"idealApprovedFolderPath": "Test/Screenshots/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator/Windows/D3D12_SM6",
 	"approvedFilePath": "Test/Screenshots/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator/Windows/D3D12_SM6/ufdh6eyf-lipfhy_90fvxg.png",
-	"incomingFilePath": "../../../../BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/DeviceCache/Win64/LocalDevice0/UserDir/Saved/Automation/Tmp/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator/Windows/D3D12_SM6/zwdicecft53eidcjmj8imw.png",
-	"comparisonFilePath": "../../../../BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/DeviceCache/Win64/LocalDevice0/UserDir/Saved/Automation/Tmp/Delta/ImageCompare-DEE2123A4D711A5A31C5A8B4E66BBA5D.png",
+	"incomingFilePath": "../../../../BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/DeviceCache/Win64/LocalDevice0/UserDir/Saved/Automation/Tmp/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator/Windows/D3D12_SM6/ozpkcumys_50ylu3purazw.png",
+	"comparisonFilePath": "../../../../BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/DeviceCache/Win64/LocalDevice0/UserDir/Saved/Automation/Tmp/Delta/ImageCompare-BE2207164021EA22CAA43796DDED7556.png",
 	"reportApprovedFilePath": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator/Windows/D3D12_SM6/Approved.png",
 	"reportIncomingFilePath": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator/Windows/D3D12_SM6/Incoming.png",
 	"reportComparisonFilePath": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator/Windows/D3D12_SM6/Delta.png",
@@ -26,7 +26,7 @@
 	},
 	"errorMessage": "",
 	"screenshotPath": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator",
-	"comparisonId": "BFB20DEE4A93EB3B4ED947A435902C6D",
+	"comparisonId": "7F859D9A46955A25C8F22DA234782A5F",
 	"bSkipAttachingImages": false,
 	"version": 3
 }

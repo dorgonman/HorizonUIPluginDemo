@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<coverage line-rate="0.5852" branch-rate="0.0000" complexity="117693" version="1.9" timestamp="1798059198" lines-covered="1515" lines-valid="2589" branches-covered="0" branches-valid="0">
+<coverage line-rate="0.5852" branch-rate="0.0000" complexity="117693" version="1.9" timestamp="1798231954" lines-covered="1515" lines-valid="2589" branches-covered="0" branches-valid="0">
   <packages><package line-rate="0.9500" branch-rate="0.0000" complexity="9" name="HorizonUIPluginDemo.Automation" lines-covered="19" lines-valid="20" branches-covered="0" branches-valid="0">
       <classes><class line-rate="1.0000" branch-rate="0.0000" complexity="1" name="UnrealGame.HorizonUIPluginDemoTestConfig" filename="Build/HorizonUIPluginDemo.Automation/HorizonUIPluginDemoTest.cs" lines-covered="7" lines-valid="7" branches-covered="0" branches-valid="0">
           <methods>

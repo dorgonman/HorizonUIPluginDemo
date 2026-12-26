@@ -1,6 +1,8 @@
 {
-  "publishDisplayName": "[build-pages] deploy-HorizonUIPluginDemo.5.9.0.799.nupkg-135",
-  "releaseVersion": "[build-pages] deploy-HorizonUIPluginDemo.5.9.0.799.nupkg-135",
-  "publishedAtUtc": "2026-12-24 08:29:38 UTC",
-  "publishedAtIso8601": "2026-12-24T08:29:38Z"
+  "packageId": "HorizonUIPluginDemo",
+  "packageVersion": "5.9.0.799",
+  "publishDisplayName": "[build-pages] deploy-HorizonUIPluginDemo.5.9.0.799.nupkg-136",
+  "publishedAtIso8601": "2026-12-26T08:28:32Z",
+  "publishedAtUtc": "2026-12-26 08:28:32 UTC",
+  "releaseVersion": "[build-pages] deploy-HorizonUIPluginDemo.5.9.0.799.nupkg-136"
 }
