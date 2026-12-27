@@ -2,7 +2,7 @@
 
 [Horizon UI Plugin on Fab](https://www.fab.com/listings/8a023ac1-4071-4d7e-b515-eaef5fb9690e) — USD 19.99 (price checked 2026-12-13; see the Fab page for current pricing and licensing).
 
-Try before you buy: this demo project plus the free NuGet editor build ([nuget.org/packages/HorizonUIPluginDemo](https://www.nuget.org/packages/HorizonUIPluginDemo/)) let you run the packaged demo before purchase. See "How to Run Demo Project before purchase" below.
+[Try the Win64 Editor demo](#try-the-win64-editor-demo) or [use the licensed plugin](#use-the-licensed-plugin).
 
 [Marketplace](https://www.unrealengine.com/marketplace/en-US/horizon-ui-plugin)
 
@@ -30,15 +30,55 @@ public feed: nuget.org
 [![nuget.org package in feed in ](https://img.shields.io/nuget/v/HorizonUIPluginDemo.svg)](https://www.nuget.org/packages/HorizonUIPluginDemo/)
 
 
-Note: 
+## Try the Win64 Editor demo
 
-master branch may be unstable since it is in development, please switch to tags, for example: editor/hsgame/4.25.0.290
+The free [HorizonUIPluginDemo package](https://www.nuget.org/packages/HorizonUIPluginDemo/)
+contains Editor binaries for the demo. It does not include licensed plugin source.
+The example below uses [5.9.0.799](https://www.nuget.org/packages/HorizonUIPluginDemo/5.9.0.799)
+for UE 5.9. Check the feed for the version that matches your demo revision.
+The development branch `main` can move ahead of published binaries.
 
-How to Run Demo Project before purchase:(Only for Win64 editor build, no source code)
-1. Double click install_game_package_from_nuget_org.cmd, and check if UE4Editor-*.dll are installed to Binaries\Win64 and Plugins\HorizonUIPlugin\Binaries\Win64\
-2. Double click HorizonUIPluginDemo.uproject  
+1. Use a clean copy of the matching demo project on Windows. Close the Editor.
+   Install UE 5.9 and make sure `nuget` and Git for Windows' `sh` are on PATH.
+2. In a normal PowerShell session at the project root, stage the exact version.
 
-  
+   ```powershell
+   .\install_game_package_from_nuget_org.ps1 -PackageVersion 5.9.0.799
+   ```
+
+3. Review the staged directory printed by the script. Check both Win64 payloads.
+   Staging alone leaves the project binaries unchanged. To copy those binaries, run
+
+   ```powershell
+   .\install_game_package_from_nuget_org.ps1 -PackageVersion 5.9.0.799 -Apply
+   ```
+
+4. Check for `UnrealEditor-*.dll` in `Binaries/Win64` and
+   `Plugins/HorizonUIPlugin/Binaries/Win64`. Open `HorizonUIPluginDemo.uproject`.
+   If the Editor reports incompatible modules, check the engine, project revision
+   and package version before continuing.
+
+## Use the licensed plugin
+
+Install Horizon UI Plugin for your engine version through Fab and enable it in
+your project's Plugins window. Restart the Editor. For C++ usage, add `HorizonUI`
+to the consuming module's dependencies as shown in the installation guide below.
+Check Fab for supported engine versions and platforms. The Win64 demo package
+does not establish support for other targets.
+
+## Ark Observatory showcase scene
+
+The product-page screenshots come from a playable showcase scene in this demo:
+open `Content/Showcase/ArkTerminal.umap` (`/Game/Showcase/ArkTerminal`) in the
+editor and press Play, or launch the project with that map. Three scenarios are
+selected with the `-ArkView=` command-line argument:
+
+- `-ArkView=dialogue` — route dialogue (rich text, ruby, hyperlink, responses)
+- `-ArkView=terminal` — star chart terminal (data rows, status chips)
+- `-ArkView=decision` — decision prompt (three course options)
+
+Example: `UnrealEditor.exe HorizonUIPluginDemo.uproject /Game/Showcase/ArkTerminal -game -ArkView=dialogue`
+
 ----------------------------------------------
               HorizonUIPlugin
                  5.9.0
@@ -164,7 +204,7 @@ filePath="/Game/UMG/DialogueMsgTextTest/ButtonStyle/BP_DialogueBackgroundButtonS
 </a>
 ```
 When you click, you will receive info assigned in href if you bind button's click callback.  
-Please check WidgetBlueprint'/Game/UMG/DialogueMsgTextTest/Tuto8_HyperText.Tuto8_HyperText'  
+Please check WidgetBlueprint'/Game/UMG/DialogueMsgTextTest/Tuto08_HyperText.Tuto08_HyperText'
 
 example 6: sound  
 
@@ -181,7 +221,7 @@ example 7: Custom Event && Callback
 Please Check WidgetBlueprint'/Game/UMG/DialogueMsgTextTest/Tuto06_EventTrigger.Tuto06_EventTrigger'
 
 ```
-<text eventName="Seg1", eventPayload="{"A":"Data1", "B":"Data2"}">This is simple test: </text>
+<text eventName="Seg1" eventPayload="{&quot;A&quot;:&quot;Data1&quot;,&quot;B&quot;:&quot;Data2&quot;}">This is simple test: </text>
 <text eventName="Seg2">12345678910 
 11121314151617181920</text>
 ```  
@@ -296,7 +336,7 @@ After apply the decorator, you will get following result:
 <text>The Message with special character '$' will be replaced by finding value in eventPayLoad from CurveTable(</text>
 <text tag="NoSpace" eventPayLoad="Default.HorizonUIDemoAttributeSet.Health, 1.4">$</text>
 <text>), and we can have multiple blocks and Decorators</text>
-<img eventPayload="ConfirmIcon" padding-top="-15" size="[100, 100]/>
+<img eventPayload="ConfirmIcon" padding-top="-15" size="[100, 100]" />
 <text tag="NoSpaceL">.</text>
 ```
 
@@ -793,16 +833,3 @@ Update to 4.25
 	NEW: First Version including core features.
 			1. HorizonFlipbookWidget
 			2. HorizonDialogueMsgTextBlock
-
-## Ark Observatory showcase scene
-
-The product-page screenshots come from a playable showcase scene in this demo:
-open `Content/Showcase/ArkTerminal.umap` (`/Game/Showcase/ArkTerminal`) in the
-editor and press Play, or launch the project with that map. Three scenarios are
-selected with the `-ArkView=` command-line argument:
-
-- `-ArkView=dialogue` — route dialogue (rich text, ruby, hyperlink, responses)
-- `-ArkView=terminal` — star chart terminal (data rows, status chips)
-- `-ArkView=decision` — decision prompt (three course options)
-
-Example: `UnrealEditor.exe HorizonUIPluginDemo.uproject /Game/Showcase/ArkTerminal -game -ArkView=dialogue`

@@ -115,8 +115,7 @@ unrealReleaseDeployPipeline(
         [src: 'assets/horizon-ui-showcase-decision.jpg', alt: 'Decision prompt with three course options and a drift warning in Horizon UI', caption: 'Decision prompt with selectable course options.'],
         [src: 'assets/horizon-ui-showcase-dialogue.jpg', alt: 'Route dialogue with coloured keywords, inline star icon, ruby text and hyperlink in Horizon UI', caption: 'Rich text dialogue: coloured keywords, inline icons, ruby annotation and hyperlinks.'],
       ],
-      publishedPackageVersion: '5.8.0.x',
-      ueSupportNote: 'Repository & docs: 5.9.0 (support documented to UE 5.9) · Latest published package: 5.8.0.x · Fab-supported versions: see the Fab listing.',
+      ueSupportNote: 'See Technical details for this build. Check NuGet for available Win64 Editor demo packages and the Fab listing for supported engine versions.',
       bundle: [
         fabUrl: 'https://www.fab.com/listings/54a27ce7-3e54-4526-bf18-e80e373ce667',
         priceUsd: 49.99,
