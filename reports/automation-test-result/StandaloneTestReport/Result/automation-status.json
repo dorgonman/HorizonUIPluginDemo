@@ -1,7 +1,9 @@
 {
-  "classification": "PASS",
+  "classification": "HARD_FAIL",
   "exitCode": 0,
   "hasRawEvidence": true,
-  "hasRequiredEvidence": true,
-  "missingRequiredEvidence": []
+  "hasRequiredEvidence": false,
+  "missingRequiredEvidence": [
+    "Missing required report-site evidence: Result/Report.json"
+  ]
 }

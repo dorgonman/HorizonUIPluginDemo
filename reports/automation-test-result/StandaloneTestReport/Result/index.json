@@ -15,26 +15,294 @@
 			"appInstanceLog": ""
 		}
 	],
-	"reportCreatedOn": "2026.12.25-20.52.26",
-	"succeeded": 49,
+	"reportCreatedOn": "2027.01.01-03.22.53",
+	"succeeded": 53,
 	"succeededWithWarnings": 0,
-	"failed": 0,
+	"failed": 5,
 	"notRun": 0,
 	"inProcess": 0,
-	"totalDuration": 18.455535888671875,
+	"totalDuration": 37.3463134765625,
 	"comparisonExported": true,
 	"comparisonExportDirectory": "[redacted-path]",
 	"tests": [
+		{
+			"testDisplayName": "ArkQuickStart",
+			"fullTestPath": "Plugin.Integration.HorizonUI.ArkQuickStart",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"2A0BD53E48730D74139AA9A53420D0C5"
+			],
+			"duration": 0.004062402993440628,
+			"dateTime": "2027.01.01-03.22.14",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "Skipped. Run /Game/Showcase/ArkTerminal -ArkView=dialogue for the first choice.",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FlipbookSeek",
+			"fullTestPath": "Plugin.Integration.HorizonUI.FlipbookSeek",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"2A0BD53E48730D74139AA9A53420D0C5"
+			],
+			"duration": 0.005568999797105789,
+			"dateTime": "2027.01.01-03.22.14",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "Paused seek frame=1 time=0.5000 UV min=(0.0625,0.0833) to (0.3958,0.0781)",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "TileViewNavigation",
+			"fullTestPath": "Plugin.Integration.HorizonUI.TileViewNavigation",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"2A0BD53E48730D74139AA9A53420D0C5"
+			],
+			"duration": 0.02865159884095192,
+			"dateTime": "2027.01.01-03.22.14",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=rebuild policy=1 offset=0.000 requested=-1 selected=-1 focus=0 tick=0 visible=6",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=middle policy=1 offset=30.000 requested=-1 selected=-1 focus=0 tick=0 visible=6",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=appearance policy=1 offset=30.000 requested=-1 selected=-1 focus=0 tick=0 visible=6",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=navigate policy=1 offset=75.625 requested=79 selected=79 focus=1 tick=0 visible=6",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=navigate policy=1 offset=0.000 requested=1 selected=1 focus=1 tick=0 visible=6",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=navigate policy=1 offset=75.625 requested=79 selected=79 focus=1 tick=0 visible=6",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=invalid policy=1 offset=75.625 requested=1000 selected=79 focus=1 tick=0 visible=6",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=delete-last policy=1 offset=75.625 requested=79 selected=78 focus=1 tick=0 visible=5",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=clear policy=1 offset=0.000 requested=2 selected=-1 focus=0 tick=0 visible=5",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=rebuild policy=2 offset=74.438 requested=-1 selected=-1 focus=0 tick=0 visible=6",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=middle policy=2 offset=30.000 requested=-1 selected=-1 focus=0 tick=0 visible=6",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=appearance policy=2 offset=30.000 requested=-1 selected=-1 focus=0 tick=0 visible=6",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=navigate policy=2 offset=75.625 requested=79 selected=79 focus=1 tick=0 visible=6",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=navigate policy=2 offset=0.000 requested=1 selected=1 focus=1 tick=0 visible=6",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=navigate policy=2 offset=75.625 requested=79 selected=79 focus=1 tick=0 visible=6",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=invalid policy=2 offset=75.625 requested=1000 selected=79 focus=1 tick=0 visible=6",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=delete-last policy=2 offset=75.625 requested=79 selected=78 focus=1 tick=0 visible=5",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "phase=clear policy=2 offset=0.000 requested=2 selected=-1 focus=0 tick=0 visible=5",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.14"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
 		{
 			"testDisplayName": "EnumValidation",
 			"fullTestPath": "Plugin.SmokeTest.HorizonUI.EnumValidation",
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.002040598541498184,
-			"dateTime": "2026.12.25-20.52.07",
+			"duration": 0.003095097839832306,
+			"dateTime": "2027.01.01-03.22.14",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -46,10 +314,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.002233598381280899,
-			"dateTime": "2026.12.25-20.52.07",
+			"duration": 0.00248660147190094,
+			"dateTime": "2027.01.01-03.22.14",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -61,10 +329,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.0021141022443771362,
-			"dateTime": "2026.12.25-20.52.07",
+			"duration": 0.0024337023496627808,
+			"dateTime": "2027.01.01-03.22.14",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -76,10 +344,25 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.0013961978256702423,
-			"dateTime": "2026.12.25-20.52.07",
+			"duration": 0.0026918984949588776,
+			"dateTime": "2027.01.01-03.22.14",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "ReadmeMarkup",
+			"fullTestPath": "Plugin.UnitTests.HorizonUI.Demo.ReadmeMarkup",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"2A0BD53E48730D74139AA9A53420D0C5"
+			],
+			"duration": 0.0065918006002902985,
+			"dateTime": "2027.01.01-03.22.14",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -91,11 +374,1561 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.0014802031219005585,
-			"dateTime": "2026.12.25-20.52.07",
+			"duration": 0.0029792971909046173,
+			"dateTime": "2027.01.01-03.22.15",
 			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "ButtonLifecycle",
+			"fullTestPath": "Plugin.UnitTests.HorizonUI.Runtime.ButtonLifecycle",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"2A0BD53E48730D74139AA9A53420D0C5"
+			],
+			"duration": 0.005554899573326111,
+			"dateTime": "2027.01.01-03.22.15",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "cycle=1 pressed=1 released=1 clicked=1 hovered=1 unhovered=1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "cycle=2 pressed=2 released=2 clicked=2 hovered=2 unhovered=2",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "cycle=3 pressed=3 released=3 clicked=3 hovered=3 unhovered=3",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "cycle=4 pressed=4 released=4 clicked=4 hovered=4 unhovered=4",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "cycle=5 pressed=5 released=5 clicked=5 hovered=5 unhovered=5",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "cycle=6 pressed=6 released=6 clicked=6 hovered=6 unhovered=6",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "cycle=7 pressed=7 released=7 clicked=7 hovered=7 unhovered=7",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "cycle=8 pressed=8 released=8 clicked=8 hovered=8 unhovered=8",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "cycle=9 pressed=9 released=9 clicked=9 hovered=9 unhovered=9",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "cycle=10 pressed=10 released=10 clicked=10 hovered=10 unhovered=10",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "key=Enter activations=1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "key=Gamepad_FaceButton_Bottom activations=1",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "DialogueSegmentSpacing",
+			"fullTestPath": "Plugin.UnitTests.HorizonUI.Runtime.DialogueSegmentSpacing",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"2A0BD53E48730D74139AA9A53420D0C5"
+			],
+			"duration": 0.05991340056061745,
+			"dateTime": "2027.01.01-03.22.15",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=0 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=0 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=367.000 'Oh, I'm so sorry I've been '] [2:0 x=30.000 w=125.000 'missing.'] [2:1 x=155.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=0 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=367.000 'Oh, I'm so sorry I've been '] [2:0 x=30.000 w=125.000 'missing.'] [2:1 x=155.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=0 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=1 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=100.000 'Oh, I'm'] [0:2 x=585.000 w=384.000 'so sorry I've been missing.'] [0:3 x=969.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=1 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=259.000 'so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=1 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=259.000 'so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=1 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=100.000 'Oh, I'm'] [0:2 x=585.000 w=384.000 'so sorry I've been missing.'] [0:3 x=969.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=2 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=384.000 'so sorry I've been missing.'] [0:3 x=977.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=2 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=259.000 'so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=2 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=259.000 'so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=2 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=384.000 'so sorry I've been missing.'] [0:3 x=977.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=3 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=100.000 'Oh, I'm'] [0:3 x=585.000 w=384.000 'so sorry I've been missing.'] [0:4 x=969.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=3 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=3 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=3 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=100.000 'Oh, I'm'] [0:3 x=585.000 w=384.000 'so sorry I've been missing.'] [0:4 x=969.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=4 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=4 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=4 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=4 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=5 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=5 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=5 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=5 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=0 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=0 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=367.000 'Oh, I'm so sorry I've been '] [2:0 x=30.000 w=125.000 'missing.'] [2:1 x=155.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=0 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=367.000 'Oh, I'm so sorry I've been '] [2:0 x=30.000 w=125.000 'missing.'] [2:1 x=155.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=0 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=1 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=985.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=1 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=267.000 ' so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=1 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=267.000 ' so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=1 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=985.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=2 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=116.000 '  Oh, I'm'] [0:2 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:3 x=30.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=2 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=108.000 ' Oh, I'm'] [1:2 x=138.000 w=267.000 ' so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=2 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=108.000 ' Oh, I'm'] [1:2 x=138.000 w=267.000 ' so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=2 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=116.000 '  Oh, I'm'] [0:2 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:3 x=30.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=3 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=985.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=3 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=3 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=3 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=985.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=4 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:4 x=30.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=4 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=4 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=4 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:4 x=30.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=5 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:4 x=30.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=5 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=5 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=5 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:4 x=30.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=0 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=0 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=455.000 ' Oh, I'm so sorry I've been missi'] [2:0 x=30.000 w=45.000 'ng.'] [2:1 x=75.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=0 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=455.000 ' Oh, I'm so sorry I've been missi'] [2:0 x=30.000 w=45.000 'ng.'] [2:1 x=75.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=0 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=1 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=100.000 'Oh, I'm'] [0:2 x=585.000 w=384.000 'so sorry I've been missing.'] [0:3 x=969.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=1 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=22.000 'O'] [1:1 x=30.000 w=78.000 'h, I'm'] [1:2 x=108.000 w=375.000 'so sorry I've been missing'] [2:2 x=30.000 w=9.000 '.'] [2:3 x=39.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=1 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=22.000 'O'] [1:1 x=30.000 w=78.000 'h, I'm'] [1:2 x=108.000 w=375.000 'so sorry I've been missing'] [2:2 x=30.000 w=9.000 '.'] [2:3 x=39.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=1 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=100.000 'Oh, I'm'] [0:2 x=585.000 w=384.000 'so sorry I've been missing.'] [0:3 x=969.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=2 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=384.000 'so sorry I've been missing.'] [0:3 x=977.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=2 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=357.000 'so sorry I've been missin'] [2:2 x=30.000 w=27.000 'g.'] [2:3 x=57.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=2 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=357.000 'so sorry I've been missin'] [2:2 x=30.000 w=27.000 'g.'] [2:3 x=57.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=2 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=384.000 'so sorry I've been missing.'] [0:3 x=977.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=3 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=100.000 'Oh, I'm'] [0:3 x=585.000 w=384.000 'so sorry I've been missing.'] [0:4 x=969.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=3 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=22.000 'O'] [1:2 x=30.000 w=78.000 'h, I'm'] [1:3 x=108.000 w=375.000 'so sorry I've been missing'] [2:3 x=30.000 w=9.000 '.'] [2:4 x=39.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=3 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=22.000 'O'] [1:2 x=30.000 w=78.000 'h, I'm'] [1:3 x=108.000 w=375.000 'so sorry I've been missing'] [2:3 x=30.000 w=9.000 '.'] [2:4 x=39.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=3 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=100.000 'Oh, I'm'] [0:3 x=585.000 w=384.000 'so sorry I've been missing.'] [0:4 x=969.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=4 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=4 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=357.000 'so sorry I've been missin'] [2:3 x=30.000 w=27.000 'g.'] [2:4 x=57.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=4 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=357.000 'so sorry I've been missin'] [2:3 x=30.000 w=27.000 'g.'] [2:4 x=57.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=4 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=5 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=5 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=357.000 'so sorry I've been missin'] [2:3 x=30.000 w=27.000 'g.'] [2:4 x=57.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=5 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=357.000 'so sorry I've been missin'] [2:3 x=30.000 w=27.000 'g.'] [2:4 x=57.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=5 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=0 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=0 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=455.000 ' Oh, I'm so sorry I've been missi'] [2:0 x=30.000 w=45.000 'ng.'] [2:1 x=75.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=0 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=455.000 ' Oh, I'm so sorry I've been missi'] [2:0 x=30.000 w=45.000 'ng.'] [2:1 x=75.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=0 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=1 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=985.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=1 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=347.000 ' so sorry I've been missi'] [2:2 x=30.000 w=45.000 'ng.'] [2:3 x=75.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=1 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=347.000 ' so sorry I've been missi'] [2:2 x=30.000 w=45.000 'ng.'] [2:3 x=75.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=1 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=985.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=2 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=116.000 '  Oh, I'm'] [0:2 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=993.000 w=8.000 ' '] [1:3 x=30.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=2 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=108.000 ' Oh, I'm'] [1:2 x=138.000 w=347.000 ' so sorry I've been missi'] [2:2 x=30.000 w=45.000 'ng.'] [2:3 x=75.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=2 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=108.000 ' Oh, I'm'] [1:2 x=138.000 w=347.000 ' so sorry I've been missi'] [2:2 x=30.000 w=45.000 'ng.'] [2:3 x=75.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=2 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=116.000 '  Oh, I'm'] [0:2 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=993.000 w=8.000 ' '] [1:3 x=30.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=3 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=985.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=3 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=3 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=3 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=985.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=4 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=993.000 w=8.000 ' '] [1:4 x=30.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=4 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=4 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=4 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=993.000 w=8.000 ' '] [1:4 x=30.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=5 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=993.000 w=8.000 ' '] [1:4 x=30.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=5 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=5 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "case=5 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=993.000 w=8.000 ' '] [1:4 x=30.000 w=0.000 '']",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=SizeBox dpi=0.75 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=Canvas dpi=0.75 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=ScaleBox dpi=0.75 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293] [x=744.750 y=7.500 leading=6 width=6]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=SizeBox dpi=1.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=Canvas dpi=1.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=ScaleBox dpi=1.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392] [x=993.000 y=10.000 leading=8 width=8]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=SizeBox dpi=1.25 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=Canvas dpi=1.25 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=ScaleBox dpi=1.25 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493] [x=1241.250 y=12.500 leading=10 width=10]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=SizeBox dpi=1.50 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=Canvas dpi=1.50 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=ScaleBox dpi=1.50 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587] [x=1489.500 y=15.000 leading=12 width=12]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=SizeBox dpi=2.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=Canvas dpi=2.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=ScaleBox dpi=2.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781] [x=1986.000 y=20.000 leading=16 width=16]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=SizeBox dpi=0.75 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293] [x=744.750 y=7.500 leading=6 width=6]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=Canvas dpi=0.75 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293] [x=744.750 y=7.500 leading=6 width=6]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=ScaleBox dpi=0.75 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293] [x=744.750 y=7.500 leading=6 width=6]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=SizeBox dpi=1.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392] [x=993.000 y=10.000 leading=8 width=8]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=Canvas dpi=1.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392] [x=993.000 y=10.000 leading=8 width=8]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=ScaleBox dpi=1.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392] [x=993.000 y=10.000 leading=8 width=8]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=SizeBox dpi=1.25 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493] [x=1241.250 y=12.500 leading=10 width=10]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=Canvas dpi=1.25 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493] [x=1241.250 y=12.500 leading=10 width=10]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=ScaleBox dpi=1.25 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493] [x=1241.250 y=12.500 leading=10 width=10]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=SizeBox dpi=1.50 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587] [x=1489.500 y=15.000 leading=12 width=12]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=Canvas dpi=1.50 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587] [x=1489.500 y=15.000 leading=12 width=12]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=ScaleBox dpi=1.50 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587] [x=1489.500 y=15.000 leading=12 width=12]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=SizeBox dpi=2.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781] [x=1986.000 y=20.000 leading=16 width=16]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=Canvas dpi=2.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781] [x=1986.000 y=20.000 leading=16 width=16]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "layout=ScaleBox dpi=2.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781] [x=1986.000 y=20.000 leading=16 width=16]",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				}
+			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": []
@@ -106,10 +1939,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.0024204999208450317,
-			"dateTime": "2026.12.25-20.52.07",
+			"duration": 0.003928199410438538,
+			"dateTime": "2027.01.01-03.22.15",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -121,11 +1954,131 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.0014410018920898438,
-			"dateTime": "2026.12.25-20.52.07",
+			"duration": 0.00279950350522995,
+			"dateTime": "2027.01.01-03.22.15",
 			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "DialogueTiming",
+			"fullTestPath": "Plugin.UnitTests.HorizonUI.Runtime.DialogueTiming",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"2A0BD53E48730D74139AA9A53420D0C5"
+			],
+			"duration": 0.01943109929561615,
+			"dateTime": "2027.01.01-03.22.15",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "FPS=30 seconds=10 index=370 events=300",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "FPS=60 seconds=10 index=370 events=370",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "FPS=75 seconds=10 index=370 events=370",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "FPS=120 seconds=10 index=370 events=370",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "FPS=144 seconds=10 index=370 events=370",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				}
+			],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "FlipbookTiming",
+			"fullTestPath": "Plugin.UnitTests.HorizonUI.Runtime.FlipbookTiming",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"2A0BD53E48730D74139AA9A53420D0C5"
+			],
+			"duration": 0.0026842020452022552,
+			"dateTime": "2027.01.01-03.22.15",
+			"entries": [
+				{
+					"event": {
+						"type": "Info",
+						"message": "FPS=30 time=0.250000 loop=3 frame=0 starts=4 finishes=0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "FPS=60 time=0.250000 loop=3 frame=0 starts=4 finishes=0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "FPS=120 time=0.250000 loop=3 frame=0 starts=4 finishes=0",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.15"
+				}
+			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": []
@@ -136,10 +2089,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.0018876977264881134,
-			"dateTime": "2026.12.25-20.52.07",
+			"duration": 0.003903299570083618,
+			"dateTime": "2027.01.01-03.22.15",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -151,10 +2104,25 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.001397799700498581,
-			"dateTime": "2026.12.25-20.52.07",
+			"duration": 0.0018840022385120392,
+			"dateTime": "2027.01.01-03.22.15",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "TileViewSelection",
+			"fullTestPath": "Plugin.UnitTests.HorizonUI.Runtime.TileViewSelection",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"2A0BD53E48730D74139AA9A53420D0C5"
+			],
+			"duration": 0.002514500170946121,
+			"dateTime": "2027.01.01-03.22.15",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -166,10 +2134,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.0014226026833057404,
-			"dateTime": "2026.12.25-20.52.07",
+			"duration": 0.0026743002235889435,
+			"dateTime": "2027.01.01-03.22.15",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -181,10 +2149,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.001862999051809311,
-			"dateTime": "2026.12.25-20.52.07",
+			"duration": 0.002714298665523529,
+			"dateTime": "2027.01.01-03.22.15",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -196,10 +2164,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.0014322996139526367,
-			"dateTime": "2026.12.25-20.52.07",
+			"duration": 0.002595897763967514,
+			"dateTime": "2027.01.01-03.22.15",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -211,10 +2179,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.0014073997735977173,
-			"dateTime": "2026.12.25-20.52.07",
+			"duration": 0.0057238005101680756,
+			"dateTime": "2027.01.01-03.22.15",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -226,10 +2194,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.0014104992151260376,
-			"dateTime": "2026.12.25-20.52.07",
+			"duration": 0.002624601125717163,
+			"dateTime": "2027.01.01-03.22.15",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -241,10 +2209,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.0014815032482147217,
-			"dateTime": "2026.12.25-20.52.07",
+			"duration": 0.004084300249814987,
+			"dateTime": "2027.01.01-03.22.15",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -256,10 +2224,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.0015618987381458282,
-			"dateTime": "2026.12.25-20.52.07",
+			"duration": 0.0029266998171806335,
+			"dateTime": "2027.01.01-03.22.15",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -271,33 +2239,33 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.710223376750946,
-			"dateTime": "2026.12.25-20.52.07",
+			"duration": 1.3192793130874634,
+			"dateTime": "2027.01.01-03.22.15",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "0E77E026433E366AA61C1DA03480860D"
+						"artifact": "99395A8D4CDAE821CA235C8A5EB701F2"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.08"
+					"timestamp": "2027.01.01-03.22.16"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "0E77E026433E366AA61C1DA03480860D",
+					"iD": "99395A8D4CDAE821CA235C8A5EB701F2",
 					"name": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/61469031/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow/Windows/D3D12_SM6/Incoming.png",
 						"difference": "imageCompare/61469031/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow/Windows/D3D12_SM6/Delta.png",
+						"unapproved": "imageCompare/61469031/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow/Windows/D3D12_SM6/Incoming.png",
 						"approved": "imageCompare/61469031/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow/Windows/D3D12_SM6/Approved.png"
 					}
 				}
@@ -309,28 +2277,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.4794415831565857,
-			"dateTime": "2026.12.25-20.52.08",
+			"duration": 1.1182289123535156,
+			"dateTime": "2027.01.01-03.22.16",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DynamicSizeBox' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "D70BB31042C2A7793134609FA1F1C3FA"
+						"artifact": "36DD47BD483E7AB1D5D196A31BE1BD10"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.08"
+					"timestamp": "2027.01.01-03.22.18"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "D70BB31042C2A7793134609FA1F1C3FA",
+					"iD": "36DD47BD483E7AB1D5D196A31BE1BD10",
 					"name": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DynamicSizeBox",
 					"type": "Comparison",
 					"files": {
@@ -347,33 +2315,33 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.9662079811096191,
-			"dateTime": "2026.12.25-20.52.08",
+			"duration": 1.8020755052566528,
+			"dateTime": "2027.01.01-03.22.18",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "C6F71C4F4DAC1C5129ABD8BB4B29C9ED"
+						"artifact": "A3662BF04F01A67FDAA79FA9C3C9D8BB"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.09"
+					"timestamp": "2027.01.01-03.22.19"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "C6F71C4F4DAC1C5129ABD8BB4B29C9ED",
+					"iD": "A3662BF04F01A67FDAA79FA9C3C9D8BB",
 					"name": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent",
 					"type": "Comparison",
 					"files": {
-						"difference": "imageCompare/61469031/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent/Windows/D3D12_SM6/Delta.png",
 						"unapproved": "imageCompare/61469031/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/61469031/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent/Windows/D3D12_SM6/Delta.png",
 						"approved": "imageCompare/61469031/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent/Windows/D3D12_SM6/Approved.png"
 					}
 				}
@@ -385,33 +2353,33 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.38485419750213623,
-			"dateTime": "2026.12.25-20.52.09",
+			"duration": 0.6833814978599548,
+			"dateTime": "2027.01.01-03.22.19",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "5DC57D6448748E1BC150F7857B4AA1B2"
+						"artifact": "FAC360F84F2E04E12F021B81D5037115"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.10"
+					"timestamp": "2027.01.01-03.22.20"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "5DC57D6448748E1BC150F7857B4AA1B2",
+					"iD": "FAC360F84F2E04E12F021B81D5037115",
 					"name": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/61469031/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD/Windows/D3D12_SM6/Incoming.png",
 						"difference": "imageCompare/61469031/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD/Windows/D3D12_SM6/Delta.png",
+						"unapproved": "imageCompare/61469031/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD/Windows/D3D12_SM6/Incoming.png",
 						"approved": "imageCompare/61469031/UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD/Windows/D3D12_SM6/Approved.png"
 					}
 				}
@@ -423,28 +2391,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.39790499210357666,
-			"dateTime": "2026.12.25-20.52.10",
+			"duration": 0.6986656188964844,
+			"dateTime": "2027.01.01-03.22.20",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "120E7B924D92192B463B2F873B85A366"
+						"artifact": "BC3822F64F4ED171445E8080E5B4BDF4"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.10"
+					"timestamp": "2027.01.01-03.22.21"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "120E7B924D92192B463B2F873B85A366",
+					"iD": "BC3822F64F4ED171445E8080E5B4BDF4",
 					"name": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot",
 					"type": "Comparison",
 					"files": {
@@ -461,28 +2429,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.41122740507125854,
-			"dateTime": "2026.12.25-20.52.10",
+			"duration": 0.7976287007331848,
+			"dateTime": "2027.01.01-03.22.21",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_WBP_RadioButtonMain' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "D991EB7848FF751167423FB4C2769EAB"
+						"artifact": "F61693D741C0B8706B361182BEF362D7"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.11"
+					"timestamp": "2027.01.01-03.22.22"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "D991EB7848FF751167423FB4C2769EAB",
+					"iD": "F61693D741C0B8706B361182BEF362D7",
 					"name": "UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_WBP_RadioButtonMain",
 					"type": "Comparison",
 					"files": {
@@ -497,30 +2465,206 @@
 			"testDisplayName": "FunctionalUIScreenshotTest_AutoPageLine",
 			"fullTestPath": "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_AutoPageLine",
 			"tags": [],
-			"state": "Success",
+			"state": "Fail",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.6732268929481506,
-			"dateTime": "2026.12.25-20.52.11",
+			"duration": 1.5461225509643555,
+			"dateTime": "2027.01.01-03.22.22",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_AutoPageLine' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
-						"context": "",
-						"artifact": "C6669055443931369987E0AE4820711A"
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.11"
+					"timestamp": "2027.01.01-03.22.22"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.22"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.22"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.22"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.22"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.22"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.22"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.22"
+				},
+				{
+					"event": {
+						"type": "Error",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_AutoPageLine' test failed, Screenshots were different!  Global Difference = 0.001048, Max Local Difference = 0.077787",
+						"context": "",
+						"artifact": "1E0393BE4C7F05CD4B821DBEB04C5E9C"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.23"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.23"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.23"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.23"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.23"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.23"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.23"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.23"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.23"
 				}
 			],
 			"warnings": 0,
-			"errors": 0,
+			"errors": 1,
 			"artifacts": [
 				{
-					"iD": "C6669055443931369987E0AE4820711A",
+					"iD": "1E0393BE4C7F05CD4B821DBEB04C5E9C",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_AutoPageLine",
 					"type": "Comparison",
 					"files": {
@@ -535,30 +2679,206 @@
 			"testDisplayName": "FunctionalUIScreenshotTest_AutopagePadding",
 			"fullTestPath": "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_AutopagePadding",
 			"tags": [],
-			"state": "Success",
+			"state": "Fail",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.5645887851715088,
-			"dateTime": "2026.12.25-20.52.11",
+			"duration": 1.5061383247375488,
+			"dateTime": "2027.01.01-03.22.23",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_AutopagePadding' was similar!  Global Difference = 0.001184, Max Local Difference = 0.056086",
-						"context": "",
-						"artifact": "5DC009E9450C53FAC10B49AC876343C6"
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.12"
+					"timestamp": "2027.01.01-03.22.23"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.23"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.23"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.23"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.23"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.23"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.23"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.23"
+				},
+				{
+					"event": {
+						"type": "Error",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_AutopagePadding' test failed, Screenshots were different!  Global Difference = 0.007457, Max Local Difference = 0.101852",
+						"context": "",
+						"artifact": "29FD8E0C445D5013E79184B3140C5220"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.25"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.25"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.25"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.25"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.25"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.25"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.25"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.25"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.25"
 				}
 			],
 			"warnings": 0,
-			"errors": 0,
+			"errors": 1,
 			"artifacts": [
 				{
-					"iD": "5DC009E9450C53FAC10B49AC876343C6",
+					"iD": "29FD8E0C445D5013E79184B3140C5220",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_AutopagePadding",
 					"type": "Comparison",
 					"files": {
@@ -575,28 +2895,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.51800137758255,
-			"dateTime": "2026.12.25-20.52.12",
+			"duration": 1.0757169723510742,
+			"dateTime": "2027.01.01-03.22.25",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_EdgeCaseTest' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "EB468EC049F4E9208342018A97E19934"
+						"artifact": "02295E6B43E56906AD21ED8DD623BA06"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.12"
+					"timestamp": "2027.01.01-03.22.26"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "EB468EC049F4E9208342018A97E19934",
+					"iD": "02295E6B43E56906AD21ED8DD623BA06",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_EdgeCaseTest",
 					"type": "Comparison",
 					"files": {
@@ -613,28 +2933,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.2732085883617401,
-			"dateTime": "2026.12.25-20.52.12",
+			"duration": 0.5321754813194275,
+			"dateTime": "2027.01.01-03.22.26",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "94547CE743BA995C8D8BEFB9122FDE8E"
+						"artifact": "DD5ADFB741AF0EC8BA21E4B2FF0DF7D5"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.13"
+					"timestamp": "2027.01.01-03.22.26"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "94547CE743BA995C8D8BEFB9122FDE8E",
+					"iD": "DD5ADFB741AF0EC8BA21E4B2FF0DF7D5",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment",
 					"type": "Comparison",
 					"files": {
@@ -651,28 +2971,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.38633719086647034,
-			"dateTime": "2026.12.25-20.52.13",
+			"duration": 0.7142181992530823,
+			"dateTime": "2027.01.01-03.22.27",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto01_Simple' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "B7A1EF9E4729D078D0A6E0B977067BA8"
+						"artifact": "60C8FBBD45350D34AB981190BF0E0B57"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.13"
+					"timestamp": "2027.01.01-03.22.27"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "B7A1EF9E4729D078D0A6E0B977067BA8",
+					"iD": "60C8FBBD45350D34AB981190BF0E0B57",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto01_Simple",
 					"type": "Comparison",
 					"files": {
@@ -689,28 +3009,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.5232511162757874,
-			"dateTime": "2026.12.25-20.52.13",
+			"duration": 0.929226279258728,
+			"dateTime": "2027.01.01-03.22.27",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple' was similar!  Global Difference = 0.005676, Max Local Difference = 0.127942",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple' was similar!  Global Difference = 0.001890, Max Local Difference = 0.094522",
 						"context": "",
-						"artifact": "1BCD548A406D7ED10A3A82AABBC9F70C"
+						"artifact": "15C5E430487F00EF025ED98A5158D5F7"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.14"
+					"timestamp": "2027.01.01-03.22.28"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "1BCD548A406D7ED10A3A82AABBC9F70C",
+					"iD": "15C5E430487F00EF025ED98A5158D5F7",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple",
 					"type": "Comparison",
 					"files": {
@@ -727,28 +3047,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.5247377753257751,
-			"dateTime": "2026.12.25-20.52.14",
+			"duration": 0.9697303771972656,
+			"dateTime": "2027.01.01-03.22.28",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto03_RichTextFont' was similar!  Global Difference = 0.000081, Max Local Difference = 0.008054",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto03_RichTextFont' was similar!  Global Difference = 0.001617, Max Local Difference = 0.059172",
 						"context": "",
-						"artifact": "A659FBF84DCE1512C12DB5889CBD2E3B"
+						"artifact": "C4ED91934F671919EDE254AF2B89E522"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.14"
+					"timestamp": "2027.01.01-03.22.29"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "A659FBF84DCE1512C12DB5889CBD2E3B",
+					"iD": "C4ED91934F671919EDE254AF2B89E522",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto03_RichTextFont",
 					"type": "Comparison",
 					"files": {
@@ -765,28 +3085,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.27156201004981995,
-			"dateTime": "2026.12.25-20.52.14",
+			"duration": 0.5070924162864685,
+			"dateTime": "2027.01.01-03.22.29",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding' was similar!  Global Difference = 0.000594, Max Local Difference = 0.059365",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding' was similar!  Global Difference = 0.000623, Max Local Difference = 0.062307",
 						"context": "",
-						"artifact": "B75F27B94C50E06A0BA31687A30BDCEE"
+						"artifact": "E0DFEE044DCFA5C6F001A1930D95E811"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.14"
+					"timestamp": "2027.01.01-03.22.30"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "B75F27B94C50E06A0BA31687A30BDCEE",
+					"iD": "E0DFEE044DCFA5C6F001A1930D95E811",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding",
 					"type": "Comparison",
 					"files": {
@@ -803,28 +3123,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.27763259410858154,
-			"dateTime": "2026.12.25-20.52.14",
+			"duration": 0.5039101839065552,
+			"dateTime": "2027.01.01-03.22.30",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "E3E274C74A9DC7C3662A52B0E8C43211"
+						"artifact": "FBEE318B410EA470EFAEA8B83BC470CA"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.15"
+					"timestamp": "2027.01.01-03.22.30"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "E3E274C74A9DC7C3662A52B0E8C43211",
+					"iD": "FBEE318B410EA470EFAEA8B83BC470CA",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter",
 					"type": "Comparison",
 					"files": {
@@ -841,28 +3161,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 1.206956386566162,
-			"dateTime": "2026.12.25-20.52.15",
+			"duration": 2.440175771713257,
+			"dateTime": "2027.01.01-03.22.30",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto06_EventTrigger' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "2943D57E4FA194755563AD95A8EBA9E0"
+						"artifact": "37F158274E700443580BD9A250ED6A92"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.16"
+					"timestamp": "2027.01.01-03.22.33"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "2943D57E4FA194755563AD95A8EBA9E0",
+					"iD": "37F158274E700443580BD9A250ED6A92",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto06_EventTrigger",
 					"type": "Comparison",
 					"files": {
@@ -879,28 +3199,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.2902703881263733,
-			"dateTime": "2026.12.25-20.52.16",
+			"duration": 0.6218029260635376,
+			"dateTime": "2027.01.01-03.22.33",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp' was similar!  Global Difference = 0.005639, Max Local Difference = 0.111834",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp' was similar!  Global Difference = 0.005994, Max Local Difference = 0.112172",
 						"context": "",
-						"artifact": "605EDD4F452D3A512687AB8AF90E2DE2"
+						"artifact": "DA2F6B364DFE56FE7F1DC883B0B6C484"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.16"
+					"timestamp": "2027.01.01-03.22.33"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "605EDD4F452D3A512687AB8AF90E2DE2",
+					"iD": "DA2F6B364DFE56FE7F1DC883B0B6C484",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp",
 					"type": "Comparison",
 					"files": {
@@ -915,36 +3235,212 @@
 			"testDisplayName": "FunctionalUIScreenshotTest_Tuto08_HyperText",
 			"fullTestPath": "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto08_HyperText",
 			"tags": [],
-			"state": "Success",
+			"state": "Fail",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.5375252962112427,
-			"dateTime": "2026.12.25-20.52.16",
+			"duration": 1.031576156616211,
+			"dateTime": "2027.01.01-03.22.33",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText' was similar!  Global Difference = 0.000201, Max Local Difference = 0.020062",
-						"context": "",
-						"artifact": "ADA955B8463CFFF6A34BEC9120DA491E"
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.17"
+					"timestamp": "2027.01.01-03.22.34"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.34"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.34"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.34"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.34"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.34"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.34"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.34"
+				},
+				{
+					"event": {
+						"type": "Error",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText' test failed, Screenshots were different!  Global Difference = 0.009236, Max Local Difference = 0.262153",
+						"context": "",
+						"artifact": "69121A1D4EEEE151BB2EEAABE874017C"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.34"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.34"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.34"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.34"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.34"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.34"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.34"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.34"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.34"
 				}
 			],
 			"warnings": 0,
-			"errors": 0,
+			"errors": 1,
 			"artifacts": [
 				{
-					"iD": "ADA955B8463CFFF6A34BEC9120DA491E",
+					"iD": "69121A1D4EEEE151BB2EEAABE874017C",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText",
 					"type": "Comparison",
 					"files": {
-						"unapproved": "imageCompare/61469031/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText/Windows/D3D12_SM6/Incoming.png",
 						"difference": "imageCompare/61469031/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText/Windows/D3D12_SM6/Delta.png",
-						"approved": "imageCompare/61469031/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText/Windows/D3D12_SM6/Approved.png"
+						"approved": "imageCompare/61469031/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText/Windows/D3D12_SM6/Approved.png",
+						"unapproved": "imageCompare/61469031/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText/Windows/D3D12_SM6/Incoming.png"
 					}
 				}
 			]
@@ -955,28 +3451,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 1.6625319719314575,
-			"dateTime": "2026.12.25-20.52.17",
+			"duration": 4.09291410446167,
+			"dateTime": "2027.01.01-03.22.34",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound' was similar!  Global Difference = 0.000554, Max Local Difference = 0.042872",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound' was similar!  Global Difference = 0.000520, Max Local Difference = 0.039931",
 						"context": "",
-						"artifact": "612F79984EB62B50CC335BAFB586CE86"
+						"artifact": "D46B9331450B803DB098438E6361A09C"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.18"
+					"timestamp": "2027.01.01-03.22.39"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "612F79984EB62B50CC335BAFB586CE86",
+					"iD": "D46B9331450B803DB098438E6361A09C",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound",
 					"type": "Comparison",
 					"files": {
@@ -991,30 +3487,261 @@
 			"testDisplayName": "FunctionalUIScreenshotTest_Tuto10_StyleInfo",
 			"fullTestPath": "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto10_StyleInfo",
 			"tags": [],
-			"state": "Success",
+			"state": "Fail",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.6882625222206116,
-			"dateTime": "2026.12.25-20.52.19",
+			"duration": 1.230116844177246,
+			"dateTime": "2027.01.01-03.22.39",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto10_StyleInfo' was similar!  Global Difference = 0.005338, Max Local Difference = 0.196422",
-						"context": "",
-						"artifact": "786570064BD41CCA4DFF4B8533B90681"
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.19"
+					"timestamp": "2027.01.01-03.22.39"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.39"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.39"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.39"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.39"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.39"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.39"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.39"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogStreaming: FlushAsyncLoading(96): 1 QueuedPackages, 0 AsyncPackages",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.39"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogSlate: Synchronously lazy loading font file '../../../Engine/Content/EngineFonts/Faces/DroidSansMono.ufont' with subface index 0 in Game thread.",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.39"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogSlate: Took 0.001179 seconds to synchronously load lazily loaded font '../../../Engine/Content/EngineFonts/Faces/DroidSansMono.ufont' (77K) on Game thread.",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.39"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogSlate: Freetype font face in memory successfully created with synchronously loaded cooked font file '../../../Engine/Content/EngineFonts/Faces/DroidSansMono.ufont' subface 0 in Game thread.",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.39"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogSlate: Font face '../../../Engine/Content/EngineFonts/Faces/DroidSansMono.ufont' subface index 0 successfully added to font face map in Game thread.",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.39"
+				},
+				{
+					"event": {
+						"type": "Error",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto10_StyleInfo' test failed, Screenshots were different!  Global Difference = 0.026502, Max Local Difference = 0.362944",
+						"context": "",
+						"artifact": "AEFFD4F24185FCD87FD520A40EE46D22"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.40"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.40"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.40"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.40"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.40"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.40"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.40"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.40"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.40"
 				}
 			],
 			"warnings": 0,
-			"errors": 0,
+			"errors": 1,
 			"artifacts": [
 				{
-					"iD": "786570064BD41CCA4DFF4B8533B90681",
+					"iD": "AEFFD4F24185FCD87FD520A40EE46D22",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto10_StyleInfo",
 					"type": "Comparison",
 					"files": {
@@ -1029,30 +3756,206 @@
 			"testDisplayName": "FunctionalUIScreenshotTest_Tuto11_AutoPage",
 			"fullTestPath": "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto11_AutoPage",
 			"tags": [],
-			"state": "Success",
+			"state": "Fail",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 1.3838372230529785,
-			"dateTime": "2026.12.25-20.52.19",
+			"duration": 2.471919536590576,
+			"dateTime": "2027.01.01-03.22.40",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto11_AutoPage' was similar!  Global Difference = 0.001731, Max Local Difference = 0.112799",
-						"context": "",
-						"artifact": "938F164A4C02AB47EAEB0E8A0128F3EB"
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.21"
+					"timestamp": "2027.01.01-03.22.40"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.40"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.40"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.40"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.40"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.40"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.40"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.40"
+				},
+				{
+					"event": {
+						"type": "Error",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto11_AutoPage' test failed, Screenshots were different!  Global Difference = 0.052076, Max Local Difference = 0.371287",
+						"context": "",
+						"artifact": "E1C4E3E642BDD35943EE858E195A983E"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.42"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.42"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.42"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.42"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.42"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.42"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.42"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.42"
+				},
+				{
+					"event": {
+						"type": "Info",
+						"message": "LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.\nThis is not allowed, possible solutions:\n1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority >= ECVF_SetByScalability.\n2. Use explicit Set, Cvar->Set(<Value>, <SetByPriority>)",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2027.01.01-03.22.42"
 				}
 			],
 			"warnings": 0,
-			"errors": 0,
+			"errors": 1,
 			"artifacts": [
 				{
-					"iD": "938F164A4C02AB47EAEB0E8A0128F3EB",
+					"iD": "E1C4E3E642BDD35943EE858E195A983E",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto11_AutoPage",
 					"type": "Comparison",
 					"files": {
@@ -1069,28 +3972,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 1.0279171466827393,
-			"dateTime": "2026.12.25-20.52.21",
+			"duration": 1.967164158821106,
+			"dateTime": "2027.01.01-03.22.42",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto12_AutoPage_Long' was similar!  Global Difference = 0.001707, Max Local Difference = 0.170621",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto12_AutoPage_Long' was similar!  Global Difference = 0.003620, Max Local Difference = 0.319878",
 						"context": "",
-						"artifact": "D4AE1869480D64930B16979D5409A5FF"
+						"artifact": "37261B014D9F1068D749808643EB8215"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.22"
+					"timestamp": "2027.01.01-03.22.44"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "D4AE1869480D64930B16979D5409A5FF",
+					"iD": "37261B014D9F1068D749808643EB8215",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto12_AutoPage_Long",
 					"type": "Comparison",
 					"files": {
@@ -1107,28 +4010,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.5353074073791504,
-			"dateTime": "2026.12.25-20.52.22",
+			"duration": 0.8953682780265808,
+			"dateTime": "2027.01.01-03.22.44",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto13_Justification' was similar!  Global Difference = 0.001032, Max Local Difference = 0.034385",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto13_Justification' was similar!  Global Difference = 0.008297, Max Local Difference = 0.104745",
 						"context": "",
-						"artifact": "C6B7E9AE41A358A6D4D589B5AACE58EA"
+						"artifact": "EF4978044626ACE8053385853799C047"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.22"
+					"timestamp": "2027.01.01-03.22.45"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "C6B7E9AE41A358A6D4D589B5AACE58EA",
+					"iD": "EF4978044626ACE8053385853799C047",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto13_Justification",
 					"type": "Comparison",
 					"files": {
@@ -1145,28 +4048,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.5580577254295349,
-			"dateTime": "2026.12.25-20.52.22",
+			"duration": 1.0682995319366455,
+			"dateTime": "2027.01.01-03.22.45",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto14_SpriteSheet' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "A805C7564B68B5C17888E1A8C039EA3D"
+						"artifact": "98C802BF4D3C950CD8CB24969E796E79"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.23"
+					"timestamp": "2027.01.01-03.22.46"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "A805C7564B68B5C17888E1A8C039EA3D",
+					"iD": "98C802BF4D3C950CD8CB24969E796E79",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto14_SpriteSheet",
 					"type": "Comparison",
 					"files": {
@@ -1183,28 +4086,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.3866460919380188,
-			"dateTime": "2026.12.25-20.52.23",
+			"duration": 0.6159732937812805,
+			"dateTime": "2027.01.01-03.22.47",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox' was similar!  Global Difference = 0.000095, Max Local Difference = 0.009549",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox' was similar!  Global Difference = 0.003412, Max Local Difference = 0.115548",
 						"context": "",
-						"artifact": "1FCF316240C267600F32378820432D22"
+						"artifact": "0D780EE04594F84D7639F788C43966A3"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.23"
+					"timestamp": "2027.01.01-03.22.47"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "1FCF316240C267600F32378820432D22",
+					"iD": "0D780EE04594F84D7639F788C43966A3",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox",
 					"type": "Comparison",
 					"files": {
@@ -1221,28 +4124,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.5368419885635376,
-			"dateTime": "2026.12.25-20.52.23",
+			"duration": 0.7555339932441711,
+			"dateTime": "2027.01.01-03.22.47",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto16_RubyText' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "71E044D341C57624C7B56C93E40B561C"
+						"artifact": "E4C206D0444F32BD0193F3912B75312E"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.24"
+					"timestamp": "2027.01.01-03.22.48"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "71E044D341C57624C7B56C93E40B561C",
+					"iD": "E4C206D0444F32BD0193F3912B75312E",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto16_RubyText",
 					"type": "Comparison",
 					"files": {
@@ -1259,33 +4162,33 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.9824851751327515,
-			"dateTime": "2026.12.25-20.52.24",
+			"duration": 1.4497450590133667,
+			"dateTime": "2027.01.01-03.22.48",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
-						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
+						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator' was similar!  Global Difference = 0.002031, Max Local Difference = 0.066985",
 						"context": "",
-						"artifact": "7F859D9A46955A25C8F22DA234782A5F"
+						"artifact": "4512D8C048CE685D26EB599920A250AB"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.25"
+					"timestamp": "2027.01.01-03.22.49"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "7F859D9A46955A25C8F22DA234782A5F",
+					"iD": "4512D8C048CE685D26EB599920A250AB",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator",
 					"type": "Comparison",
 					"files": {
-						"difference": "imageCompare/61469031/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator/Windows/D3D12_SM6/Delta.png",
 						"unapproved": "imageCompare/61469031/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/61469031/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator/Windows/D3D12_SM6/Delta.png",
 						"approved": "imageCompare/61469031/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator/Windows/D3D12_SM6/Approved.png"
 					}
 				}
@@ -1297,33 +4200,33 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.5157003998756409,
-			"dateTime": "2026.12.25-20.52.25",
+			"duration": 0.8432424068450928,
+			"dateTime": "2027.01.01-03.22.49",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto18_NewPageTag' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "0667BC684F68FDAD5E6524B400142EFB"
+						"artifact": "E8A7078D4B053D9B09C495BA66EA56BF"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.25"
+					"timestamp": "2027.01.01-03.22.50"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "0667BC684F68FDAD5E6524B400142EFB",
+					"iD": "E8A7078D4B053D9B09C495BA66EA56BF",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto18_NewPageTag",
 					"type": "Comparison",
 					"files": {
-						"difference": "imageCompare/61469031/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto18_NewPageTag/Windows/D3D12_SM6/Delta.png",
 						"unapproved": "imageCompare/61469031/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto18_NewPageTag/Windows/D3D12_SM6/Incoming.png",
+						"difference": "imageCompare/61469031/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto18_NewPageTag/Windows/D3D12_SM6/Delta.png",
 						"approved": "imageCompare/61469031/UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto18_NewPageTag/Windows/D3D12_SM6/Approved.png"
 					}
 				}
@@ -1335,28 +4238,28 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.554487407207489,
-			"dateTime": "2026.12.25-20.52.25",
+			"duration": 0.9462832808494568,
+			"dateTime": "2027.01.01-03.22.50",
 			"entries": [
 				{
 					"event": {
 						"type": "Info",
 						"message": "Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto20_Binlker' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000",
 						"context": "",
-						"artifact": "51DA25674189CE942AEC5CBF9EB795D6"
+						"artifact": "4EC3C96D4FACFA9BB0F990B7033CD85F"
 					},
 					"filename": "",
 					"lineNumber": -1,
-					"timestamp": "2026.12.25-20.52.26"
+					"timestamp": "2027.01.01-03.22.51"
 				}
 			],
 			"warnings": 0,
 			"errors": 0,
 			"artifacts": [
 				{
-					"iD": "51DA25674189CE942AEC5CBF9EB795D6",
+					"iD": "4EC3C96D4FACFA9BB0F990B7033CD85F",
 					"name": "UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto20_Binlker",
 					"type": "Comparison",
 					"files": {
@@ -1373,10 +4276,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.001164902001619339,
-			"dateTime": "2026.12.25-20.52.26",
+			"duration": 0.002018403261899948,
+			"dateTime": "2027.01.01-03.22.51",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -1388,10 +4291,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.09877480566501617,
-			"dateTime": "2026.12.25-20.52.26",
+			"duration": 0.9365316033363342,
+			"dateTime": "2027.01.01-03.22.51",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -1403,10 +4306,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.09395420551300049,
-			"dateTime": "2026.12.25-20.52.26",
+			"duration": 1.0746577978134155,
+			"dateTime": "2027.01.01-03.22.52",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,
@@ -1418,10 +4321,10 @@
 			"tags": [],
 			"state": "Success",
 			"deviceInstance": [
-				"1F87E7BD4CC21650679A5A9DE2F4CE38"
+				"2A0BD53E48730D74139AA9A53420D0C5"
 			],
-			"duration": 0.005417201668024063,
-			"dateTime": "2026.12.25-20.52.26",
+			"duration": 0.014881301671266556,
+			"dateTime": "2027.01.01-03.22.53",
 			"entries": [],
 			"warnings": 0,
 			"errors": 0,

@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "contractId": "kano-report-site-v1",
   "title": "Win64-Standalone Development Standalone Report",
-  "generatedAt": "2026-12-25T20:56:44Z",
+  "generatedAt": "2027-01-01T03:26:40Z",
   "reportRoot": "StandaloneTestReport",
   "cards": [
     {
@@ -73,17 +73,16 @@
       "id": "raw-gauntlet-report",
       "title": "Raw Gauntlet report",
       "kind": "raw-evidence",
-      "status": "present",
+      "status": "missing",
       "required": true,
-      "sourcePath": "Result/index.html",
+      "sourcePath": "Result/Report.json",
       "sourceFormat": "raw-gauntlet",
       "evidenceRole": "raw-test-evidence",
       "linkPolicy": {
         "relative": true,
-        "targetExists": true,
+        "targetExists": false,
         "publishWhenMissing": false
-      },
-      "href": "Result/index.html"
+      }
     },
     {
       "id": "screenshots",

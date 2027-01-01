@@ -304,7 +304,7 @@ tbody tr:hover td {
         <h1>UHorizonButtonUserWidget</h1>
         <p>Plugins/HorizonUIPlugin/Source/HorizonUI/Private/Widget/Blueprint/HorizonButtonUserWidget.cpp · Per-file coverage drilldown with source embedded at report generation time when resolvable.</p>
       </div>
-      <div class="chip-row"><span class="chip">Line: 32.14%</span></div>
+      <div class="chip-row"><span class="chip">Line: 71.91%</span></div>
     </header>
     
 <nav class="breadcrumbs"><a href="../index.html">Coverage</a><span class="sep">/</span><a href="../modules/plugins-horizonuiplugin-source-horizonui-private-fcd2b2eca7a5.html">Plugins/HorizonUIPlugin/Source/HorizonUI/Private</a><span class="sep">/</span><span>UHorizonButtonUserWidget</span></nav>
@@ -313,7 +313,7 @@ tbody tr:hover td {
   <h2>File overview</h2>
   <div class="card-grid">
     <div class="card"><span class="label">Module</span><div class="value compact">Plugins/HorizonUIPlugin/Source/HorizonUI/Private</div></div>
-    <div class="card"><span class="label">Line coverage</span><div class="value metric-bad">32.14%</div></div>
+    <div class="card"><span class="label">Line coverage</span><div class="value metric-warn">71.91%</div></div>
     
   </div>
 </section>
@@ -476,72 +476,72 @@ tbody tr:hover td {
   <td>31</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (Button_Main)</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	BindButtonDelegates();</pre></td>
+</tr><tr class="source-covered">
   <td>32</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-covered">
-  <td>33</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		Button_Main-&gt;OnPressed.AddDynamic(this, &amp;ThisClass::NativeOnButtonPressed);</pre></td>
-</tr><tr class="source-covered">
-  <td>34</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		Button_Main-&gt;OnReleased.AddDynamic(this, &amp;ThisClass::NativeOnButtonReleased);</pre></td>
-</tr><tr class="source-covered">
-  <td>35</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		Button_Main-&gt;OnClicked.AddDynamic(this, &amp;ThisClass::NativeOnButtonClicked);</pre></td>
-</tr><tr class="source-covered">
-  <td>36</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		Button_Main-&gt;OnHovered.AddDynamic(this, &amp;ThisClass::NativeOnButtonHovered);</pre></td>
-</tr><tr class="source-covered">
-  <td>37</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		Button_Main-&gt;OnUnhovered.AddDynamic(this, &amp;ThisClass::NativeOnButtonUnhovered);</pre></td>
-</tr><tr class="source-neutral">
-  <td>38</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-covered">
-  <td>39</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
-  <td>40</td>
+  <td>33</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
 </tr><tr class="source-neutral">
-  <td>41</td>
+  <td>34</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonButtonUserWidget::NativeConstruct()</pre></td>
+  <td><pre>void UHorizonButtonUserWidget::BindButtonDelegates()</pre></td>
 </tr><tr class="source-covered">
-  <td>42</td>
+  <td>35</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>{</pre></td>
 </tr><tr class="source-covered">
-  <td>43</td>
+  <td>36</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::NativeConstruct();</pre></td>
+  <td><pre>	if (Button_Main)</pre></td>
 </tr><tr class="source-neutral">
-  <td>44</td>
+  <td>37</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
+  <td>38</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		Button_Main-&gt;OnPressed.AddUniqueDynamic(this, &amp;ThisClass::NativeOnButtonPressed);</pre></td>
+</tr><tr class="source-covered">
+  <td>39</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		Button_Main-&gt;OnReleased.AddUniqueDynamic(this, &amp;ThisClass::NativeOnButtonReleased);</pre></td>
+</tr><tr class="source-covered">
+  <td>40</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		Button_Main-&gt;OnClicked.AddUniqueDynamic(this, &amp;ThisClass::NativeOnButtonClicked);</pre></td>
+</tr><tr class="source-covered">
+  <td>41</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		Button_Main-&gt;OnHovered.AddUniqueDynamic(this, &amp;ThisClass::NativeOnButtonHovered);</pre></td>
+</tr><tr class="source-covered">
+  <td>42</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		Button_Main-&gt;OnUnhovered.AddUniqueDynamic(this, &amp;ThisClass::NativeOnButtonUnhovered);</pre></td>
+</tr><tr class="source-neutral">
+  <td>43</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
+  <td>44</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>45</td>
   <td class="blame-cell no-blame"></td>
@@ -551,105 +551,105 @@ tbody tr:hover td {
   <td>46</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>void UHorizonButtonUserWidget::NativeConstruct()</pre></td>
+</tr><tr class="source-covered">
   <td>47</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>{</pre></td>
 </tr><tr class="source-neutral">
   <td>48</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	// A cached instance can reconstruct its Slate tree without another NativeOnInitialized.</pre></td>
+</tr><tr class="source-covered">
   <td>49</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonButtonUserWidget::NativeDestruct()</pre></td>
+  <td><pre>	BindButtonDelegates();</pre></td>
 </tr><tr class="source-covered">
   <td>50</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	Super::NativeConstruct();</pre></td>
+</tr><tr class="source-covered">
   <td>51</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	// Clean up button delegates to prevent dangling references</pre></td>
-</tr><tr class="source-covered">
-  <td>52</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if (Button_Main)</pre></td>
-</tr><tr class="source-neutral">
-  <td>53</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-covered">
-  <td>54</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		Button_Main-&gt;OnPressed.RemoveDynamic(this, &amp;ThisClass::NativeOnButtonPressed);</pre></td>
-</tr><tr class="source-covered">
-  <td>55</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		Button_Main-&gt;OnReleased.RemoveDynamic(this, &amp;ThisClass::NativeOnButtonReleased);</pre></td>
-</tr><tr class="source-covered">
-  <td>56</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		Button_Main-&gt;OnClicked.RemoveDynamic(this, &amp;ThisClass::NativeOnButtonClicked);</pre></td>
-</tr><tr class="source-covered">
-  <td>57</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		Button_Main-&gt;OnHovered.RemoveDynamic(this, &amp;ThisClass::NativeOnButtonHovered);</pre></td>
-</tr><tr class="source-covered">
-  <td>58</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		Button_Main-&gt;OnUnhovered.RemoveDynamic(this, &amp;ThisClass::NativeOnButtonUnhovered);</pre></td>
-</tr><tr class="source-neutral">
-  <td>59</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-covered">
-  <td>60</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	Super::NativeDestruct();</pre></td>
-</tr><tr class="source-covered">
-  <td>61</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
-  <td>62</td>
+  <td>52</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
 </tr><tr class="source-neutral">
-  <td>63</td>
+  <td>53</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonButtonUserWidget::NativeTick(const FGeometry&amp; MyGeometry, float InDeltaTime)</pre></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>54</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonButtonUserWidget::NativeDestruct()</pre></td>
 </tr><tr class="source-covered">
-  <td>64</td>
+  <td>55</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>56</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	// Clean up button delegates to prevent dangling references</pre></td>
+</tr><tr class="source-covered">
+  <td>57</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (Button_Main)</pre></td>
+</tr><tr class="source-neutral">
+  <td>58</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
+  <td>59</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		Button_Main-&gt;OnPressed.RemoveDynamic(this, &amp;ThisClass::NativeOnButtonPressed);</pre></td>
+</tr><tr class="source-covered">
+  <td>60</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		Button_Main-&gt;OnReleased.RemoveDynamic(this, &amp;ThisClass::NativeOnButtonReleased);</pre></td>
+</tr><tr class="source-covered">
+  <td>61</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		Button_Main-&gt;OnClicked.RemoveDynamic(this, &amp;ThisClass::NativeOnButtonClicked);</pre></td>
+</tr><tr class="source-covered">
+  <td>62</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		Button_Main-&gt;OnHovered.RemoveDynamic(this, &amp;ThisClass::NativeOnButtonHovered);</pre></td>
+</tr><tr class="source-covered">
+  <td>63</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		Button_Main-&gt;OnUnhovered.RemoveDynamic(this, &amp;ThisClass::NativeOnButtonUnhovered);</pre></td>
+</tr><tr class="source-neutral">
+  <td>64</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-covered">
   <td>65</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::NativeTick(MyGeometry, InDeltaTime);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	Super::NativeDestruct();</pre></td>
+</tr><tr class="source-covered">
   <td>66</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
@@ -661,42 +661,42 @@ tbody tr:hover td {
   <td>68</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonButtonUserWidget::OnSynchronizeProperties_Implementation()</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>void UHorizonButtonUserWidget::NativeTick(const FGeometry&amp; MyGeometry, float InDeltaTime)</pre></td>
+</tr><tr class="source-covered">
   <td>69</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
+</tr><tr class="source-covered">
   <td>70</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (TextBlock_Main)</pre></td>
+  <td><pre>	Super::NativeTick(MyGeometry, InDeltaTime);</pre></td>
 </tr><tr class="source-neutral">
   <td>71</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>72</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		TextBlock_Main-&gt;SetText(FText::AsCultureInvariant(Text_Main));</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>73</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre>void UHorizonButtonUserWidget::OnSynchronizeProperties_Implementation()</pre></td>
 </tr><tr class="source-neutral">
   <td>74</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>{</pre></td>
 </tr><tr class="source-neutral">
   <td>75</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (Image_Main)</pre></td>
+  <td><pre>	if (TextBlock_Main)</pre></td>
 </tr><tr class="source-neutral">
   <td>76</td>
   <td class="blame-cell no-blame"></td>
@@ -706,7 +706,7 @@ tbody tr:hover td {
   <td>77</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		Image_Main-&gt;SetBrush(SlateBrush_ImageMain);</pre></td>
+  <td><pre>		TextBlock_Main-&gt;SetText(FText::AsCultureInvariant(Text_Main));</pre></td>
 </tr><tr class="source-neutral">
   <td>78</td>
   <td class="blame-cell no-blame"></td>
@@ -716,67 +716,67 @@ tbody tr:hover td {
   <td>79</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>80</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>	if (Image_Main)</pre></td>
 </tr><tr class="source-neutral">
   <td>81</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>82</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		Image_Main-&gt;SetBrush(SlateBrush_ImageMain);</pre></td>
 </tr><tr class="source-neutral">
   <td>83</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>84</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonButtonUserWidget::SetIsEnabled(bool bInIsEnabled)</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	</pre></td>
+</tr><tr class="source-neutral">
   <td>85</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
   <td>86</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::SetIsEnabled(bInIsEnabled);</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>87</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
-</tr><tr class="source-uncovered">
+</tr><tr class="source-neutral">
   <td>88</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (Button_Main)</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>89</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
+  <td><pre>void UHorizonButtonUserWidget::SetIsEnabled(bool bInIsEnabled)</pre></td>
 </tr><tr class="source-uncovered">
   <td>90</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		Button_Main-&gt;SetIsEnabled(bInIsEnabled);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
   <td>91</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre>	Super::SetIsEnabled(bInIsEnabled);</pre></td>
 </tr><tr class="source-neutral">
   <td>92</td>
   <td class="blame-cell no-blame"></td>
@@ -786,7 +786,7 @@ tbody tr:hover td {
   <td>93</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (TextBlock_Main)</pre></td>
+  <td><pre>	if (Button_Main)</pre></td>
 </tr><tr class="source-neutral">
   <td>94</td>
   <td class="blame-cell no-blame"></td>
@@ -796,7 +796,7 @@ tbody tr:hover td {
   <td>95</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		TextBlock_Main-&gt;SetIsEnabled(bInIsEnabled);</pre></td>
+  <td><pre>		Button_Main-&gt;SetIsEnabled(bInIsEnabled);</pre></td>
 </tr><tr class="source-neutral">
   <td>96</td>
   <td class="blame-cell no-blame"></td>
@@ -811,7 +811,7 @@ tbody tr:hover td {
   <td>98</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (Image_Main)</pre></td>
+  <td><pre>	if (TextBlock_Main)</pre></td>
 </tr><tr class="source-neutral">
   <td>99</td>
   <td class="blame-cell no-blame"></td>
@@ -821,7 +821,7 @@ tbody tr:hover td {
   <td>100</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		Image_Main-&gt;SetIsEnabled(bInIsEnabled);</pre></td>
+  <td><pre>		TextBlock_Main-&gt;SetIsEnabled(bInIsEnabled);</pre></td>
 </tr><tr class="source-neutral">
   <td>101</td>
   <td class="blame-cell no-blame"></td>
@@ -836,659 +836,684 @@ tbody tr:hover td {
   <td>103</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>	if (Image_Main)</pre></td>
 </tr><tr class="source-neutral">
   <td>104</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
   <td>105</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#if 1 // Button Delegate</pre></td>
+  <td><pre>		Image_Main-&gt;SetIsEnabled(bInIsEnabled);</pre></td>
 </tr><tr class="source-neutral">
   <td>106</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonButtonUserWidget::NativeOnButtonPressed()</pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>107</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre></pre></td>
+</tr><tr class="source-uncovered">
   <td>108</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	OnButtonPressedDelegate.Broadcast(this);</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>109</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	OnButtonPressedDelegateNative.Broadcast(this);</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>110</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	ReceiveOnButtonPressed();</pre></td>
+  <td><pre>#if 1 // Button Delegate</pre></td>
 </tr><tr class="source-neutral">
   <td>111</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>void UHorizonButtonUserWidget::NativeOnButtonPressed()</pre></td>
 </tr><tr class="source-neutral">
   <td>112</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>{</pre></td>
 </tr><tr class="source-neutral">
   <td>113</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonButtonUserWidget::NativeOnButtonReleased()</pre></td>
+  <td><pre>	OnButtonPressedDelegate.Broadcast(this);</pre></td>
 </tr><tr class="source-neutral">
   <td>114</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
+  <td><pre>	OnButtonPressedDelegateNative.Broadcast(this);</pre></td>
 </tr><tr class="source-neutral">
   <td>115</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	OnButtonReleasedDelegate.Broadcast(this);</pre></td>
+  <td><pre>	ReceiveOnButtonPressed();</pre></td>
 </tr><tr class="source-neutral">
   <td>116</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	OnButtonReleasedDelegateNative.Broadcast(this);</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>117</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	ReceiveOnButtonReleased();</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>118</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>void UHorizonButtonUserWidget::NativeOnButtonReleased()</pre></td>
 </tr><tr class="source-neutral">
   <td>119</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>{</pre></td>
 </tr><tr class="source-neutral">
   <td>120</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonButtonUserWidget::NativeOnButtonClicked()</pre></td>
+  <td><pre>	OnButtonReleasedDelegate.Broadcast(this);</pre></td>
 </tr><tr class="source-neutral">
   <td>121</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
+  <td><pre>	OnButtonReleasedDelegateNative.Broadcast(this);</pre></td>
 </tr><tr class="source-neutral">
   <td>122</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	OnButtonClickedDelegate.Broadcast(this);</pre></td>
+  <td><pre>	ReceiveOnButtonReleased();</pre></td>
 </tr><tr class="source-neutral">
   <td>123</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	OnButtonClickedDelegateNative.Broadcast(this);</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>124</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	ReceiveOnButtonClicked();</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>125</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>void UHorizonButtonUserWidget::NativeOnButtonClicked()</pre></td>
 </tr><tr class="source-neutral">
   <td>126</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>{</pre></td>
 </tr><tr class="source-neutral">
   <td>127</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonButtonUserWidget::NativeOnButtonHovered()</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	OnButtonClickedDelegate.Broadcast(this);</pre></td>
+</tr><tr class="source-neutral">
   <td>128</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	OnButtonClickedDelegateNative.Broadcast(this);</pre></td>
+</tr><tr class="source-neutral">
   <td>129</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (Button_Main)</pre></td>
+  <td><pre>	ReceiveOnButtonClicked();</pre></td>
 </tr><tr class="source-neutral">
   <td>130</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
   <td>131</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		auto pOwningPlayer = GetOwningPlayer();</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>132</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#if UE_VERSION_OLDER_THAN(5,2,0)</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>void UHorizonButtonUserWidget::NativeOnButtonHovered()</pre></td>
+</tr><tr class="source-covered">
   <td>133</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		if (bFocusOnHovered &amp;&amp; Button_Main-&gt;IsFocusable)</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
   <td>134</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#else</pre></td>
-</tr><tr class="source-uncovered">
-  <td>135</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		if (bFocusOnHovered &amp;&amp; Button_Main-&gt;GetIsFocusable())</pre></td>
+  <td><pre>	if (Button_Main)</pre></td>
 </tr><tr class="source-neutral">
-  <td>136</td>
+  <td>135</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#endif</pre></td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
+  <td>136</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		auto pOwningPlayer = GetOwningPlayer();</pre></td>
 </tr><tr class="source-neutral">
   <td>137</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
+  <td><pre>#if UE_VERSION_OLDER_THAN(5,2,0)</pre></td>
 </tr><tr class="source-neutral">
   <td>138</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			//bButtonFocused = true;</pre></td>
+  <td><pre>		if (bFocusOnHovered &amp;&amp; Button_Main-&gt;IsFocusable)</pre></td>
 </tr><tr class="source-neutral">
   <td>139</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>#else</pre></td>
+</tr><tr class="source-covered">
   <td>140</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			if (!Button_Main-&gt;HasUserFocus(pOwningPlayer))</pre></td>
+  <td><pre>		if (bFocusOnHovered &amp;&amp; Button_Main-&gt;GetIsFocusable())</pre></td>
 </tr><tr class="source-neutral">
   <td>141</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>#endif</pre></td>
+</tr><tr class="source-neutral">
   <td>142</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				Button_Main-&gt;SetUserFocus(pOwningPlayer);</pre></td>
+  <td><pre>		{</pre></td>
 </tr><tr class="source-neutral">
   <td>143</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
+  <td><pre>			//bButtonFocused = true;</pre></td>
 </tr><tr class="source-neutral">
   <td>144</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			OnButtonHoveredDelegate.Broadcast(this);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre></pre></td>
+</tr><tr class="source-uncovered">
   <td>145</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			OnButtonHoveredDelegateNative.Broadcast(this);</pre></td>
+  <td><pre>			if (!Button_Main-&gt;HasUserFocus(pOwningPlayer))</pre></td>
 </tr><tr class="source-neutral">
   <td>146</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			ReceiveOnButtonHovered();</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>			{</pre></td>
+</tr><tr class="source-uncovered">
   <td>147</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			</pre></td>
+  <td><pre>				Button_Main-&gt;SetUserFocus(pOwningPlayer);</pre></td>
 </tr><tr class="source-neutral">
   <td>148</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
+  <td><pre>			}</pre></td>
 </tr><tr class="source-neutral">
   <td>149</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		else</pre></td>
+  <td><pre>			OnButtonHoveredDelegate.Broadcast(this);</pre></td>
 </tr><tr class="source-neutral">
   <td>150</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-uncovered">
-  <td>151</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			OnButtonHoveredDelegate.Broadcast(this);</pre></td>
-</tr><tr class="source-uncovered">
-  <td>152</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
   <td><pre>			OnButtonHoveredDelegateNative.Broadcast(this);</pre></td>
-</tr><tr class="source-uncovered">
-  <td>153</td>
-  <td class="blame-cell no-blame">0</td>
+</tr><tr class="source-neutral">
+  <td>151</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>			ReceiveOnButtonHovered();</pre></td>
+</tr><tr class="source-neutral">
+  <td>152</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			</pre></td>
+</tr><tr class="source-neutral">
+  <td>153</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
 </tr><tr class="source-neutral">
   <td>154</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
+  <td><pre>		else</pre></td>
 </tr><tr class="source-neutral">
   <td>155</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>		{</pre></td>
+</tr><tr class="source-covered">
   <td>156</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			OnButtonHoveredDelegate.Broadcast(this);</pre></td>
+</tr><tr class="source-covered">
+  <td>157</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			OnButtonHoveredDelegateNative.Broadcast(this);</pre></td>
+</tr><tr class="source-covered">
+  <td>158</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			ReceiveOnButtonHovered();</pre></td>
+</tr><tr class="source-neutral">
+  <td>159</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>160</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
+  <td>161</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
-  <td>157</td>
+  <td>162</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>158</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonButtonUserWidget::NativeOnButtonUnhovered()</pre></td>
-</tr><tr class="source-uncovered">
-  <td>159</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
-  <td>160</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if (Button_Main)</pre></td>
-</tr><tr class="source-neutral">
-  <td>161</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-uncovered">
-  <td>162</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		auto pOwningPlayer = GetOwningPlayer();</pre></td>
 </tr><tr class="source-neutral">
   <td>163</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>void UHorizonButtonUserWidget::NativeOnButtonUnhovered()</pre></td>
+</tr><tr class="source-covered">
   <td>164</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#if UE_VERSION_OLDER_THAN(5,2,0)</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
   <td>165</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		if (bFocusOnHovered &amp;&amp; Button_Main-&gt;IsFocusable)</pre></td>
+  <td><pre>	if (Button_Main)</pre></td>
 </tr><tr class="source-neutral">
   <td>166</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#else</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
   <td>167</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		if (bFocusOnHovered &amp;&amp; Button_Main-&gt;GetIsFocusable())</pre></td>
+  <td><pre>		auto pOwningPlayer = GetOwningPlayer();</pre></td>
 </tr><tr class="source-neutral">
   <td>168</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#endif</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>169</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
+  <td><pre>#if UE_VERSION_OLDER_THAN(5,2,0)</pre></td>
 </tr><tr class="source-neutral">
   <td>170</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
+  <td><pre>		if (bFocusOnHovered &amp;&amp; Button_Main-&gt;IsFocusable)</pre></td>
+</tr><tr class="source-neutral">
+  <td>171</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#else</pre></td>
+</tr><tr class="source-covered">
+  <td>172</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (bFocusOnHovered &amp;&amp; Button_Main-&gt;GetIsFocusable())</pre></td>
+</tr><tr class="source-neutral">
+  <td>173</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#endif</pre></td>
+</tr><tr class="source-neutral">
+  <td>174</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>175</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
   <td><pre>			//bButtonFocused = false;</pre></td>
 </tr><tr class="source-uncovered">
-  <td>171</td>
+  <td>176</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
   <td><pre>			if (Button_Main-&gt;HasUserFocus(pOwningPlayer))</pre></td>
 </tr><tr class="source-neutral">
-  <td>172</td>
+  <td>177</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>			{</pre></td>
 </tr><tr class="source-uncovered">
-  <td>173</td>
+  <td>178</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
   <td><pre>				OnButtonUnhoveredDelegate.Broadcast(this);</pre></td>
 </tr><tr class="source-uncovered">
-  <td>174</td>
+  <td>179</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
   <td><pre>				OnButtonUnhoveredDelegateNative.Broadcast(this);</pre></td>
 </tr><tr class="source-uncovered">
-  <td>175</td>
+  <td>180</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
   <td><pre>				ReceiveOnButtonUnhovered();</pre></td>
 </tr><tr class="source-neutral">
-  <td>176</td>
+  <td>181</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>			}</pre></td>
 </tr><tr class="source-neutral">
-  <td>177</td>
+  <td>182</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>178</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		else</pre></td>
-</tr><tr class="source-neutral">
-  <td>179</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-uncovered">
-  <td>180</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			OnButtonUnhoveredDelegate.Broadcast(this);</pre></td>
-</tr><tr class="source-uncovered">
-  <td>181</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			OnButtonUnhoveredDelegateNative.Broadcast(this);</pre></td>
-</tr><tr class="source-uncovered">
-  <td>182</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			ReceiveOnButtonUnhovered();</pre></td>
 </tr><tr class="source-neutral">
   <td>183</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
+  <td><pre>		else</pre></td>
 </tr><tr class="source-neutral">
   <td>184</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		{</pre></td>
+</tr><tr class="source-covered">
   <td>185</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>			OnButtonUnhoveredDelegate.Broadcast(this);</pre></td>
+</tr><tr class="source-covered">
   <td>186</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>			OnButtonUnhoveredDelegateNative.Broadcast(this);</pre></td>
+</tr><tr class="source-covered">
   <td>187</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>			ReceiveOnButtonUnhovered();</pre></td>
 </tr><tr class="source-neutral">
   <td>188</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		}</pre></td>
 </tr><tr class="source-neutral">
   <td>189</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>190</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonButtonUserWidget::NativeOnAddedToFocusPath(const FFocusEvent&amp; InFocusEvent)</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	</pre></td>
+</tr><tr class="source-covered">
   <td>191</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
   <td>192</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (false == bButtonFocused)</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>193</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>194</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		OnButtonFocusDelegate.Broadcast(this, InFocusEvent);</pre></td>
-</tr><tr class="source-uncovered">
-  <td>195</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		OnButtonFocusDelegateNative.Broadcast(this, InFocusEvent);</pre></td>
-</tr><tr class="source-uncovered">
-  <td>196</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		ReceiveOnButtonFocus(InFocusEvent);</pre></td>
-</tr><tr class="source-neutral">
-  <td>197</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-uncovered">
-  <td>198</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	bButtonFocused = true;</pre></td>
-</tr><tr class="source-uncovered">
-  <td>199</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	Super::NativeOnAddedToFocusPath(InFocusEvent);</pre></td>
-</tr><tr class="source-uncovered">
-  <td>200</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>201</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>195</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonButtonUserWidget::NativeOnAddedToFocusPath(const FFocusEvent&amp; InFocusEvent)</pre></td>
+</tr><tr class="source-covered">
+  <td>196</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
+  <td>197</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (false == bButtonFocused)</pre></td>
+</tr><tr class="source-neutral">
+  <td>198</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
+  <td>199</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		OnButtonFocusDelegate.Broadcast(this, InFocusEvent);</pre></td>
+</tr><tr class="source-covered">
+  <td>200</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		OnButtonFocusDelegateNative.Broadcast(this, InFocusEvent);</pre></td>
+</tr><tr class="source-covered">
+  <td>201</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		ReceiveOnButtonFocus(InFocusEvent);</pre></td>
 </tr><tr class="source-neutral">
   <td>202</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonButtonUserWidget::NativeOnRemovedFromFocusPath(const FFocusEvent&amp; InFocusEvent)</pre></td>
-</tr><tr class="source-uncovered">
-  <td>203</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
-  <td>204</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if (bButtonFocused)</pre></td>
-</tr><tr class="source-neutral">
-  <td>205</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-uncovered">
-  <td>206</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		OnButtonFocusLostDelegate.Broadcast(this, InFocusEvent);</pre></td>
-</tr><tr class="source-uncovered">
-  <td>207</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		OnButtonFocusLostDelegateNative.Broadcast(this, InFocusEvent);</pre></td>
-</tr><tr class="source-uncovered">
-  <td>208</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		ReceiveOnOnButtonFocusLost(InFocusEvent);</pre></td>
-</tr><tr class="source-neutral">
-  <td>209</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
   <td><pre>	}</pre></td>
-</tr><tr class="source-uncovered">
-  <td>210</td>
-  <td class="blame-cell no-blame">0</td>
+</tr><tr class="source-covered">
+  <td>203</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	bButtonFocused = false;</pre></td>
-</tr><tr class="source-uncovered">
-  <td>211</td>
-  <td class="blame-cell no-blame">0</td>
+  <td><pre>	bButtonFocused = true;</pre></td>
+</tr><tr class="source-covered">
+  <td>204</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::NativeOnRemovedFromFocusPath(InFocusEvent);</pre></td>
-</tr><tr class="source-uncovered">
-  <td>212</td>
-  <td class="blame-cell no-blame">0</td>
+  <td><pre>	Super::NativeOnAddedToFocusPath(InFocusEvent);</pre></td>
+</tr><tr class="source-covered">
+  <td>205</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
-  <td>213</td>
+  <td>206</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>207</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonButtonUserWidget::NativeOnRemovedFromFocusPath(const FFocusEvent&amp; InFocusEvent)</pre></td>
+</tr><tr class="source-covered">
+  <td>208</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
+  <td>209</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (bButtonFocused)</pre></td>
+</tr><tr class="source-neutral">
+  <td>210</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
+  <td>211</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		OnButtonFocusLostDelegate.Broadcast(this, InFocusEvent);</pre></td>
+</tr><tr class="source-covered">
+  <td>212</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		OnButtonFocusLostDelegateNative.Broadcast(this, InFocusEvent);</pre></td>
+</tr><tr class="source-covered">
+  <td>213</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		ReceiveOnOnButtonFocusLost(InFocusEvent);</pre></td>
 </tr><tr class="source-neutral">
   <td>214</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>FReply UHorizonButtonUserWidget::NativeOnFocusReceived(const FGeometry&amp; InGeometry, const FFocusEvent&amp; InFocusEvent)</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
   <td>215</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	bButtonFocused = false;</pre></td>
+</tr><tr class="source-covered">
   <td>216</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	FReply reply = FReply::Handled();//Super::NativeOnFocusReceived(InGeometry, InFocusEvent);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	Super::NativeOnRemovedFromFocusPath(InFocusEvent);</pre></td>
+</tr><tr class="source-covered">
   <td>217</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>218</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
-</tr><tr class="source-uncovered">
-  <td>218</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if (InFocusEvent.GetCause() != EFocusCause::Cleared)</pre></td>
 </tr><tr class="source-neutral">
   <td>219</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
+  <td><pre>FReply UHorizonButtonUserWidget::NativeOnFocusReceived(const FGeometry&amp; InGeometry, const FFocusEvent&amp; InFocusEvent)</pre></td>
 </tr><tr class="source-uncovered">
   <td>220</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		auto pOwningPlayer = GetOwningPlayer();</pre></td>
+  <td><pre>{</pre></td>
 </tr><tr class="source-uncovered">
   <td>221</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		if (Button_Main &amp;&amp; !Button_Main-&gt;HasUserFocus(pOwningPlayer))</pre></td>
+  <td><pre>	FReply reply = FReply::Handled();//Super::NativeOnFocusReceived(InGeometry, InFocusEvent);</pre></td>
 </tr><tr class="source-neutral">
   <td>222</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-uncovered">
   <td>223</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			TSharedPtr&lt;SWidget&gt; safeWidget = Button_Main-&gt;GetCachedWidget();</pre></td>
-</tr><tr class="source-uncovered">
-  <td>224</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			if (safeWidget.IsValid())</pre></td>
+  <td><pre>	if (InFocusEvent.GetCause() != EFocusCause::Cleared)</pre></td>
 </tr><tr class="source-neutral">
-  <td>225</td>
+  <td>224</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>225</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		auto pOwningPlayer = GetOwningPlayer();</pre></td>
 </tr><tr class="source-uncovered">
   <td>226</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				reply.SetUserFocus(safeWidget.ToSharedRef(), InFocusEvent.GetCause());</pre></td>
+  <td><pre>		if (Button_Main &amp;&amp; !Button_Main-&gt;HasUserFocus(pOwningPlayer))</pre></td>
 </tr><tr class="source-neutral">
   <td>227</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
+  <td><pre>		{</pre></td>
 </tr><tr class="source-uncovered">
   <td>228</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>			TSharedPtr&lt;SWidget&gt; safeWidget = Button_Main-&gt;GetCachedWidget();</pre></td>
+</tr><tr class="source-uncovered">
   <td>229</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre>			if (safeWidget.IsValid())</pre></td>
 </tr><tr class="source-neutral">
   <td>230</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>231</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				reply.SetUserFocus(safeWidget.ToSharedRef(), InFocusEvent.GetCause());</pre></td>
+</tr><tr class="source-neutral">
+  <td>232</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			}</pre></td>
+</tr><tr class="source-uncovered">
+  <td>233</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>234</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>235</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
 </tr><tr class="source-neutral">
-  <td>231</td>
+  <td>236</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	return reply;</pre></td>
 </tr><tr class="source-uncovered">
-  <td>232</td>
+  <td>237</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
-  <td>233</td>
+  <td>238</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
 </tr><tr class="source-neutral">
-  <td>234</td>
+  <td>239</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>#endif // Button Delegate</pre></td>

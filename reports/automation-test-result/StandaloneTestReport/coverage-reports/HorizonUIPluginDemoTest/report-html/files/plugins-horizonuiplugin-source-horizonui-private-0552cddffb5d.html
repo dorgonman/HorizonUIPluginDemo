@@ -396,399 +396,414 @@ tbody tr:hover td {
   <td>15</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	bool bWithSpaceL = true;</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	// An event-only text segment has no glyph to separate. Explicit spacing tags still win.</pre></td>
+</tr><tr class="source-covered">
   <td>16</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	bool bWithSpaceR = false;</pre></td>
+  <td><pre>	const bool bEventOnly = InCurrentSegInfo.TypeEnum == EHorizonDialogueSegmentType::Text</pre></td>
 </tr><tr class="source-neutral">
   <td>17</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-covered">
+  <td><pre>		&amp;&amp; InCurrentSegInfo.Text.IsEmpty() &amp;&amp; InCurrentSegInfo.EventName.IsSet();</pre></td>
+</tr><tr class="source-neutral">
   <td>18</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if(bDefaultWithSpaceL_AlphabeticOnly)</pre></td>
+  <td><pre>	bool bWithSpaceL = !bEventOnly;</pre></td>
 </tr><tr class="source-neutral">
   <td>19</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
+  <td><pre>	bool bWithSpaceR = false;</pre></td>
+</tr><tr class="source-neutral">
+  <td>20</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
+  <td>21</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if(bDefaultWithSpaceL_AlphabeticOnly)</pre></td>
+</tr><tr class="source-neutral">
+  <td>22</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
   <td><pre>	{</pre></td>
 </tr><tr class="source-covered">
-  <td>20</td>
+  <td>23</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>		if (!InCurrentSegInfo.Text.IsEmpty())</pre></td>
 </tr><tr class="source-neutral">
-  <td>21</td>
+  <td>24</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>		{</pre></td>
 </tr><tr class="source-covered">
-  <td>22</td>
+  <td>25</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>			bWithSpaceL = UHorizonWidgetFunctionLibrary::IsAlphabetic(InCurrentSegInfo.Text[0]);</pre></td>
 </tr><tr class="source-neutral">
-  <td>23</td>
+  <td>26</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>		}</pre></td>
 </tr><tr class="source-neutral">
-  <td>24</td>
+  <td>27</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
-  <td>25</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>26</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-covered">
-  <td>27</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if (InCurrentSegInfo.Tags.Contains(&quot;NoSpace&quot;))</pre></td>
 </tr><tr class="source-neutral">
   <td>28</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>29</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		bWithSpaceL = false;</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
   <td>30</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		bWithSpaceR = false;</pre></td>
+  <td><pre>	if (InCurrentSegInfo.Tags.Contains(&quot;NoSpace&quot;))</pre></td>
 </tr><tr class="source-neutral">
   <td>31</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
   <td>32</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	else if(InCurrentSegInfo.Tags.Contains(&quot;WithSpace&quot;))</pre></td>
+  <td><pre>		bWithSpaceL = false;</pre></td>
 </tr><tr class="source-neutral">
   <td>33</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
+  <td><pre>		bWithSpaceR = false;</pre></td>
+</tr><tr class="source-neutral">
+  <td>34</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
+  <td>35</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	else if(InCurrentSegInfo.Tags.Contains(&quot;WithSpace&quot;))</pre></td>
+</tr><tr class="source-neutral">
+  <td>36</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
   <td><pre>	{</pre></td>
 </tr><tr class="source-covered">
-  <td>34</td>
+  <td>37</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>		bWithSpaceL = true;</pre></td>
 </tr><tr class="source-neutral">
-  <td>35</td>
+  <td>38</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>		bWithSpaceR = true;</pre></td>
 </tr><tr class="source-covered">
-  <td>36</td>
+  <td>39</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
-  <td>37</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	else</pre></td>
-</tr><tr class="source-neutral">
-  <td>38</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
-  <td>39</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		// Handle Append Space to Segment Left </pre></td>
 </tr><tr class="source-neutral">
   <td>40</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>	else</pre></td>
+</tr><tr class="source-neutral">
   <td>41</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			if (InCurrentSegInfo.Tags.Contains(&quot;NoSpaceL&quot;))</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>42</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>		// Handle Append Space to Segment Left </pre></td>
+</tr><tr class="source-neutral">
   <td>43</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				bWithSpaceL = false;</pre></td>
+  <td><pre>		{</pre></td>
 </tr><tr class="source-covered">
   <td>44</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-covered">
-  <td>45</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			else if (InCurrentSegInfo.Tags.Contains(&quot;WithSpaceL&quot;))</pre></td>
+  <td><pre>			if (InCurrentSegInfo.Tags.Contains(&quot;NoSpaceL&quot;))</pre></td>
 </tr><tr class="source-neutral">
-  <td>46</td>
+  <td>45</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>			{</pre></td>
+</tr><tr class="source-covered">
+  <td>46</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				bWithSpaceL = false;</pre></td>
 </tr><tr class="source-covered">
   <td>47</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				bWithSpaceL = true;</pre></td>
+  <td><pre>			}</pre></td>
 </tr><tr class="source-covered">
   <td>48</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
+  <td><pre>			else if (InCurrentSegInfo.Tags.Contains(&quot;WithSpaceL&quot;))</pre></td>
 </tr><tr class="source-neutral">
   <td>49</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			else</pre></td>
-</tr><tr class="source-neutral">
-  <td>50</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
   <td><pre>			{</pre></td>
+</tr><tr class="source-covered">
+  <td>50</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				bWithSpaceL = true;</pre></td>
 </tr><tr class="source-covered">
   <td>51</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				if(InCurrentSegInfoIndex == 0)</pre></td>
+  <td><pre>			}</pre></td>
 </tr><tr class="source-neutral">
   <td>52</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				{</pre></td>
+  <td><pre>			else</pre></td>
 </tr><tr class="source-neutral">
   <td>53</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>					bWithSpaceL = false;</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>			{</pre></td>
+</tr><tr class="source-covered">
   <td>54</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				}</pre></td>
+  <td><pre>				if(InCurrentSegInfoIndex == 0)</pre></td>
 </tr><tr class="source-neutral">
   <td>55</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
+  <td><pre>				{</pre></td>
 </tr><tr class="source-neutral">
   <td>56</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
+  <td><pre>					bWithSpaceL = false;</pre></td>
 </tr><tr class="source-neutral">
   <td>57</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>				}</pre></td>
 </tr><tr class="source-neutral">
   <td>58</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		// Handle Append Space to Segment Right</pre></td>
+  <td><pre>			}</pre></td>
 </tr><tr class="source-neutral">
   <td>59</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
   <td>60</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			if (InCurrentSegInfo.Tags.Contains(&quot;NoSpaceR&quot;))</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>61</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
+  <td><pre>		// Handle Append Space to Segment Right</pre></td>
 </tr><tr class="source-neutral">
   <td>62</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				bWithSpaceR = false;</pre></td>
-</tr><tr class="source-neutral">
-  <td>63</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
+  <td><pre>		{</pre></td>
 </tr><tr class="source-covered">
-  <td>64</td>
+  <td>63</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			else if (InCurrentSegInfo.Tags.Contains(&quot;WithSpaceR&quot;))</pre></td>
+  <td><pre>			if (InCurrentSegInfo.Tags.Contains(&quot;NoSpaceR&quot;))</pre></td>
 </tr><tr class="source-neutral">
-  <td>65</td>
+  <td>64</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>			{</pre></td>
 </tr><tr class="source-neutral">
+  <td>65</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				bWithSpaceR = false;</pre></td>
+</tr><tr class="source-neutral">
   <td>66</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				bWithSpaceR = true;</pre></td>
-</tr><tr class="source-neutral">
-  <td>67</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
   <td><pre>			}</pre></td>
+</tr><tr class="source-covered">
+  <td>67</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			else if (InCurrentSegInfo.Tags.Contains(&quot;WithSpaceR&quot;))</pre></td>
 </tr><tr class="source-neutral">
   <td>68</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
+  <td><pre>			{</pre></td>
 </tr><tr class="source-neutral">
   <td>69</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre>				bWithSpaceR = true;</pre></td>
 </tr><tr class="source-neutral">
   <td>70</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>			}</pre></td>
 </tr><tr class="source-neutral">
   <td>71</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		}</pre></td>
 </tr><tr class="source-neutral">
   <td>72</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	</pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>73</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (bWithSpaceR)</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>74</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-covered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>75</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		InCurrentSegInfo.Text.Append(Space.ToString());</pre></td>
-</tr><tr class="source-neutral">
-  <td>76</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-covered">
-  <td>77</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if (bWithSpaceL)</pre></td>
-</tr><tr class="source-neutral">
-  <td>78</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
-  <td>79</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		if(InCurrentSegInfoIndex == 0)</pre></td>
-</tr><tr class="source-neutral">
-  <td>80</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-covered">
-  <td>81</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			InCurrentSegInfo.Text.InsertAt(0, FirstLineSpaceL.ToString());</pre></td>
-</tr><tr class="source-neutral">
-  <td>82</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>83</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		else</pre></td>
-</tr><tr class="source-neutral">
-  <td>84</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-covered">
-  <td>85</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			InCurrentSegInfo.Text.InsertAt(0, Space.ToString());</pre></td>
-</tr><tr class="source-neutral">
-  <td>86</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>87</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	</pre></td>
 </tr><tr class="source-neutral">
-  <td>88</td>
+  <td>76</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (bWithSpaceR)</pre></td>
+</tr><tr class="source-neutral">
+  <td>77</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
+  <td>78</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		InCurrentSegInfo.Text.Append(Space.ToString());</pre></td>
+</tr><tr class="source-neutral">
+  <td>79</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
+  <td>80</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (bWithSpaceL)</pre></td>
+</tr><tr class="source-neutral">
+  <td>81</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
+  <td>82</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if(InCurrentSegInfoIndex == 0)</pre></td>
+</tr><tr class="source-neutral">
+  <td>83</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-covered">
+  <td>84</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			InCurrentSegInfo.Text.InsertAt(0, FirstLineSpaceL.ToString());</pre></td>
+</tr><tr class="source-neutral">
+  <td>85</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>86</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		else</pre></td>
+</tr><tr class="source-neutral">
+  <td>87</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-covered">
+  <td>88</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			InCurrentSegInfo.Text.InsertAt(0, Space.ToString());</pre></td>
 </tr><tr class="source-neutral">
   <td>89</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		}</pre></td>
 </tr><tr class="source-neutral">
   <td>90</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-covered">
+  <td><pre>	</pre></td>
+</tr><tr class="source-neutral">
   <td>91</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	return bWithSpaceR || bWithSpaceL;</pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>92</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
-</tr><tr class="source-covered">
+</tr><tr class="source-neutral">
   <td>93</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
+  <td>94</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return bWithSpaceR || bWithSpaceL;</pre></td>
+</tr><tr class="source-neutral">
+  <td>95</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
+  <td>96</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
-  <td>94</td>
+  <td>97</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>

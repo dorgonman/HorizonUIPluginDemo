@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "contractId": "kano-report-site-v1",
   "title": "HorizonUIPluginDemoTest Reports",
-  "generatedAt": "2026-12-25T20:52:59Z",
+  "generatedAt": "2027-01-01T03:23:59Z",
   "reportRoot": ".",
   "cards": [
     {
@@ -108,10 +108,10 @@
     "reason": "Coverage report contains valid line data",
     "slug": "HorizonUIPluginDemoTest",
     "xmlPath": "Coverage/HorizonUIPluginDemoTest/cobertura.xml",
-    "linesValid": 2589,
-    "linesCovered": 1515,
+    "linesValid": 2777,
+    "linesCovered": 1779,
     "packageCount": 3,
-    "classCount": 46,
-    "sourceFileCount": 38
+    "classCount": 55,
+    "sourceFileCount": 42
   }
 }

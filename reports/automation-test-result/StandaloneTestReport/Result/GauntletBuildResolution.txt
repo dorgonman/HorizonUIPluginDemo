@@ -1,13 +1,14 @@
 gauntletBuildResolutionVersion=1
-timestamp=2026-12-26 04:51:46
-hostMachine=PC-TiffanyHo
+timestamp=2027-01-01 11:21:11
+hostMachine=dorgon-pc
 requestedBuildArg=-build=local
-normalizedBuildArg=-build=E:\EpicGames\Installed\UE_5.9\HorizonUIPluginDemo\Intermediate\BuildUpstreamInput\GauntletBuildRoot
-normalizedBuildPath=E:\EpicGames\Installed\UE_5.9\HorizonUIPluginDemo\Intermediate\BuildUpstreamInput\GauntletBuildRoot
-selectedStandaloneBuildRoot=E:\EpicGames\Installed\UE_5.9/HorizonUIPluginDemo/Intermediate/BuildArtifacts/BuildPackage/Win64/main/5.9.0.799/Development/Standalone
-adapterRoot=E:\EpicGames\Installed\UE_5.9/HorizonUIPluginDemo/Intermediate/BuildUpstreamInput/GauntletBuildRoot
-adapterLink=E:\EpicGames\Installed\UE_5.9/HorizonUIPluginDemo/Intermediate/BuildUpstreamInput/GauntletBuildRoot/Windows
-adapterResolvedTarget=E:\EpicGames\Installed\UE_5.9\HorizonUIPluginDemo\Intermediate\BuildArtifacts\BuildPackage\Win64\main\5.9.0.799\Development\Standalone
+normalizedBuildArg=-build=H:\EpicGames\Installed\UE_5.9\HorizonUIPluginDemo\Intermediate\BuildUpstreamInput\GauntletBuildRoot
+normalizedBuildPath=H:\EpicGames\Installed\UE_5.9\HorizonUIPluginDemo\Intermediate\BuildUpstreamInput\GauntletBuildRoot
+selectedStandaloneBuildRoot=H:\EpicGames\Installed\UE_5.9/HorizonUIPluginDemo/Intermediate/BuildArtifacts/BuildPackage/Win64/main/5.9.0.805/Development/Standalone
+selectedStandaloneIdentity={"branch":"main","configuration":"Development","engineBuildSha256":"602c34437af66dc551c2282ec8d42f071aff69484c030df437844e2bea5fdebb","engineCommit":null,"engineKind":"installed","engineVersion":"5.9.0","executableSha256":"288abc23e7c078ac97f6b2e81ecdbc8e3eeee08cae4ba16dadd7bf2e3f1dc6ca","kind":"Standalone","platform":"Win64","project":"HorizonUIPluginDemo","projectCommit":"c61b93b0ab69b2d69bb1bbf3e1fbac2e90c7ea80","revision":"805","schemaVersion":1,"version":"5.9.0.805"}
+adapterRoot=H:\EpicGames\Installed\UE_5.9/HorizonUIPluginDemo/Intermediate/BuildUpstreamInput/GauntletBuildRoot
+adapterLink=H:\EpicGames\Installed\UE_5.9/HorizonUIPluginDemo/Intermediate/BuildUpstreamInput/GauntletBuildRoot/Windows
+adapterResolvedTarget=H:\EpicGames\Installed\UE_5.9\HorizonUIPluginDemo\Intermediate\BuildArtifacts\BuildPackage\Win64\main\5.9.0.805\Development\Standalone
 targetPlatform=Win64
 configuration=Development
 buildKind=Standalone
@@ -17,13 +18,13 @@ editorPlatform=<disabled>
 clientPlatform=Win64
 serverPlatform=<disabled>
 artifactName=HorizonUIPluginDemoTest_Win64_Development_standalone-client0
-reportRoot=E:\EpicGames\Installed\UE_5.9\HorizonUIPluginDemo\Intermediate\BuildArtifacts\BuildPackage\Win64\main\5.9.0.799\Development\StandaloneTestReport
-testResultReportDirectory=E:\EpicGames\Installed\UE_5.9\HorizonUIPluginDemo\Intermediate\BuildGauntletTestReports\HorizonUIPluginDemoTest_Win64_Development_standalone-client0\AutomationReport
-qaRawLogDirectory=/e/EpicGames/Installed/UE_5.9/HorizonUIPluginDemo/Intermediate/BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/Logs
+reportRoot=H:\EpicGames\Installed\UE_5.9\HorizonUIPluginDemo\Intermediate\BuildArtifacts\BuildPackage\Win64\main\5.9.0.805\Development\StandaloneTestReport
+testResultReportDirectory=H:\EpicGames\Installed\UE_5.9\HorizonUIPluginDemo\Intermediate\BuildGauntletTestReports\HorizonUIPluginDemoTest_Win64_Development_standalone-client0\AutomationReport
+qaRawLogDirectory=/h/EpicGames/Installed/UE_5.9/HorizonUIPluginDemo/Intermediate/BuildGauntletTemp/HorizonUIPluginDemoTest_Win64_Development_standalone-client0/Logs
 notes=Device assignment/install target is resolved by Gauntlet runtime per platform and device pool.
-hostOsCaption=Microsoft Windows 10 ±M·~ª©
-hostOsVersion=10.0.19045
-hostMemoryGiB=31.96
-hostCpuName=Intel(R) Core(TM) i7-7700K CPU @ 4.20GHz
-hostCpuLogicalCores=8
-hostGpuNames=NVIDIA GeForce RTX 3070
+hostOsCaption=Microsoft Windows 11 Pro
+hostOsVersion=10.0.26300
+hostMemoryGiB=127.91
+hostCpuName=AMD Ryzen 9 5950X 16-Core Processor
+hostCpuLogicalCores=32
+hostGpuNames=Microsoft Remote Display Adapter | NVIDIA GeForce RTX 3090

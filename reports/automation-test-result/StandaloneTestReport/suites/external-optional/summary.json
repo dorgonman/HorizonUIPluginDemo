@@ -1,14 +1,14 @@
 {
   "id": "external-optional",
   "title": "External Optional",
-  "status": "SKIPPED",
-  "tests": 0,
-  "passed": 0,
+  "status": "PASS",
+  "tests": 2,
+  "passed": 2,
   "failed": 0,
   "errors": 0,
   "skipped": 0,
   "syntheticCollapsed": 0,
-  "displayedCases": 0,
+  "displayedCases": 2,
   "rawReports": [
     "ResultStatic/HorizonUIPluginDemoTest/tests.xml",
     "Coverage/HorizonUIPluginDemoTest/cobertura.xml",

@@ -304,7 +304,7 @@ tbody tr:hover td {
         <h1>UHorizonFlipbookWidget</h1>
         <p>Plugins/HorizonUIPlugin/Source/HorizonUI/Private/Widget/Components/HorizonFlipbookWidget.cpp · Per-file coverage drilldown with source embedded at report generation time when resolvable.</p>
       </div>
-      <div class="chip-row"><span class="chip">Line: 54.69%</span></div>
+      <div class="chip-row"><span class="chip">Line: 77.50%</span></div>
     </header>
     
 <nav class="breadcrumbs"><a href="../index.html">Coverage</a><span class="sep">/</span><a href="../modules/plugins-horizonuiplugin-source-horizonui-private-fcd2b2eca7a5.html">Plugins/HorizonUIPlugin/Source/HorizonUI/Private</a><span class="sep">/</span><span>UHorizonFlipbookWidget</span></nav>
@@ -313,7 +313,7 @@ tbody tr:hover td {
   <h2>File overview</h2>
   <div class="card-grid">
     <div class="card"><span class="label">Module</span><div class="value compact">Plugins/HorizonUIPlugin/Source/HorizonUI/Private</div></div>
-    <div class="card"><span class="label">Line coverage</span><div class="value metric-bad">54.69%</div></div>
+    <div class="card"><span class="label">Line coverage</span><div class="value metric-warn">77.50%</div></div>
     
   </div>
 </section>
@@ -586,7 +586,7 @@ tbody tr:hover td {
   <td>53</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonFlipbookWidget::Tick(float DeltaTime) </pre></td>
+  <td><pre>void UHorizonFlipbookWidget::Tick(float DeltaTime)</pre></td>
 </tr><tr class="source-covered">
   <td>54</td>
   <td class="blame-cell no-blame">1</td>
@@ -601,7 +601,7 @@ tbody tr:hover td {
   <td>56</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (PaperFlipbook) </pre></td>
+  <td><pre>	if (!PaperFlipbook || !IsTickable() || !FMath::IsFinite(DeltaTime) || DeltaTime &lt;= 0.0f)</pre></td>
 </tr><tr class="source-neutral">
   <td>57</td>
   <td class="blame-cell no-blame"></td>
@@ -611,232 +611,232 @@ tbody tr:hover td {
   <td>58</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		//if NumOfLoop &lt;= 0, then it will loop forever</pre></td>
-</tr><tr class="source-covered">
-  <td>59</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		if (NumOfLoop &lt;= 0 || CurrentNumOfLoop &lt; NumOfLoop) </pre></td>
+  <td><pre>		return;</pre></td>
 </tr><tr class="source-neutral">
-  <td>60</td>
+  <td>59</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		{  </pre></td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
+  <td>60</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const double Duration = PaperFlipbook-&gt;GetTotalDuration();</pre></td>
 </tr><tr class="source-covered">
   <td>61</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			if (FMath::IsNearlyZero(CurrentDuration))</pre></td>
+  <td><pre>	if (!FMath::IsFinite(Duration) || Duration &lt;= 0.0)</pre></td>
 </tr><tr class="source-neutral">
   <td>62</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
   <td>63</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>				OnAnimationStart.Broadcast(CurrentNumOfLoop);</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>		return;</pre></td>
+</tr><tr class="source-neutral">
   <td>64</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				OnAnimationStartNative.Broadcast(CurrentNumOfLoop);</pre></td>
-</tr><tr class="source-neutral">
-  <td>65</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-covered">
-  <td>66</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			CurrentDuration += DeltaTime;</pre></td>
-</tr><tr class="source-neutral">
-  <td>67</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-covered">
-  <td>68</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			SetCurrentImage(CurrentDuration);</pre></td>
-</tr><tr class="source-covered">
-  <td>69</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			if (CurrentDuration &gt; PaperFlipbook-&gt;GetTotalDuration()) </pre></td>
-</tr><tr class="source-neutral">
-  <td>70</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>71</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				CurrentDuration = 0;</pre></td>
-</tr><tr class="source-neutral">
-  <td>72</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				//prevent overflow crash</pre></td>
-</tr><tr class="source-covered">
-  <td>73</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				if (CurrentNumOfLoop &lt; TNumericLimits&lt;int32&gt;::Max()) </pre></td>
-</tr><tr class="source-neutral">
-  <td>74</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				{</pre></td>
-</tr><tr class="source-covered">
-  <td>75</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>					CurrentNumOfLoop += 1;</pre></td>
-</tr><tr class="source-neutral">
-  <td>76</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				}</pre></td>
-</tr><tr class="source-neutral">
-  <td>77</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>78</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>79</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		else</pre></td>
-</tr><tr class="source-neutral">
-  <td>80</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-neutral">
-  <td>81</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-uncovered">
-  <td>82</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			if (!bAnimationFinished)</pre></td>
-</tr><tr class="source-neutral">
-  <td>83</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-neutral">
-  <td>84</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				bAnimationFinished = true;</pre></td>
-</tr><tr class="source-uncovered">
-  <td>85</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				OnAnimationFinished.Broadcast();</pre></td>
-</tr><tr class="source-uncovered">
-  <td>86</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				OnAnimationFinishedNative.Broadcast();</pre></td>
-</tr><tr class="source-neutral">
-  <td>87</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>88</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			</pre></td>
-</tr><tr class="source-neutral">
-  <td>89</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>90</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>91</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
-  <td>92</td>
+  <td>65</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
 </tr><tr class="source-neutral">
-  <td>93</td>
+  <td>66</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	// Count every crossing, but limit callback work after a long stall. The final active loop</pre></td>
+</tr><tr class="source-neutral">
+  <td>67</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	// is always represented even when intermediate start notifications have to be coalesced.</pre></td>
+</tr><tr class="source-neutral">
+  <td>68</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	constexpr int32 MaxStarts = 64;</pre></td>
+</tr><tr class="source-covered">
+  <td>69</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const double Elapsed = CurrentDuration + DeltaTime;</pre></td>
+</tr><tr class="source-covered">
+  <td>70</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const double Crossings = FMath::FloorToDouble(Elapsed / Duration);</pre></td>
+</tr><tr class="source-covered">
+  <td>71</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const int32 Remaining = TNumericLimits&lt;int32&gt;::Max() - CurrentNumOfLoop;</pre></td>
+</tr><tr class="source-covered">
+  <td>72</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const int32 Completed = CurrentNumOfLoop + static_cast&lt;int32&gt;(FMath::Min(Crossings, double(Remaining)));</pre></td>
+</tr><tr class="source-covered">
+  <td>73</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const bool bFinish = NumOfLoop &gt; 0 &amp;&amp; Completed &gt;= NumOfLoop;</pre></td>
+</tr><tr class="source-neutral">
+  <td>74</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const int32 LastActive = bFinish ? NumOfLoop - 1 : Completed;</pre></td>
+</tr><tr class="source-covered">
+  <td>75</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const int64 FirstStart = int64(CurrentNumOfLoop) + (bPendingStart ? 0 : 1);</pre></td>
+</tr><tr class="source-covered">
+  <td>76</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const int64 Starts = FMath::Min&lt;int64&gt;(MaxStarts, int64(LastActive) - FirstStart + 1);</pre></td>
+</tr><tr class="source-covered">
+  <td>77</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	bPendingStart = false;</pre></td>
+</tr><tr class="source-covered">
+  <td>78</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	for (int64 Index = 0; Index &lt; Starts; ++Index)</pre></td>
+</tr><tr class="source-neutral">
+  <td>79</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
+  <td>80</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		CurrentNumOfLoop = Index + 1 == Starts ? LastActive : static_cast&lt;int32&gt;(FirstStart + Index);</pre></td>
+</tr><tr class="source-covered">
+  <td>81</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		CurrentDuration = 0.0;</pre></td>
+</tr><tr class="source-covered">
+  <td>82</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		OnAnimationStart.Broadcast(CurrentNumOfLoop);</pre></td>
+</tr><tr class="source-covered">
+  <td>83</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		OnAnimationStartNative.Broadcast(CurrentNumOfLoop);</pre></td>
+</tr><tr class="source-covered">
+  <td>84</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (!bIsStartTick || bPendingStart || CurrentDuration != 0.0)</pre></td>
+</tr><tr class="source-neutral">
+  <td>85</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>86</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			return;</pre></td>
+</tr><tr class="source-neutral">
+  <td>87</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>88</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>89</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
 </tr><tr class="source-covered">
-  <td>94</td>
+  <td>90</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>	CurrentNumOfLoop = bFinish ? NumOfLoop : Completed;</pre></td>
+</tr><tr class="source-covered">
+  <td>91</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	CurrentDuration = bFinish ? Duration : FMath::Fmod(Elapsed, Duration);</pre></td>
+</tr><tr class="source-neutral">
+  <td>92</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	SetCurrentImage(static_cast&lt;float&gt;(CurrentDuration));</pre></td>
+</tr><tr class="source-neutral">
+  <td>93</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (bFinish)</pre></td>
+</tr><tr class="source-neutral">
+  <td>94</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>95</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#endif // override</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		bAnimationFinished = true;</pre></td>
+</tr><tr class="source-covered">
   <td>96</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		OnAnimationFinished.Broadcast();</pre></td>
+</tr><tr class="source-covered">
   <td>97</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#if 1 // Functions</pre></td>
+  <td><pre>		OnAnimationFinishedNative.Broadcast();</pre></td>
 </tr><tr class="source-neutral">
   <td>98</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
   <td>99</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>100</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>UWorld* UHorizonFlipbookWidget::GetTickableGameObjectWorld() const</pre></td>
+  <td><pre>#endif // override</pre></td>
 </tr><tr class="source-neutral">
   <td>101</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>102</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	return GetWorld();</pre></td>
+  <td><pre>#if 1 // Functions</pre></td>
 </tr><tr class="source-neutral">
   <td>103</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>104</td>
   <td class="blame-cell no-blame"></td>
@@ -846,112 +846,112 @@ tbody tr:hover td {
   <td>105</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonFlipbookWidget::SetFlipbook(UPaperFlipbook* InFlipbook)</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>UWorld* UHorizonFlipbookWidget::GetTickableGameObjectWorld() const</pre></td>
+</tr><tr class="source-neutral">
   <td>106</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
+</tr><tr class="source-neutral">
   <td>107</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	PaperFlipbook = InFlipbook;</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	return GetWorld();</pre></td>
+</tr><tr class="source-neutral">
   <td>108</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	ResetAnimation();</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>109</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>110</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>void UHorizonFlipbookWidget::SetFlipbook(UPaperFlipbook* InFlipbook)</pre></td>
+</tr><tr class="source-covered">
   <td>111</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>112</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonFlipbookWidget::ResetAnimation() </pre></td>
-</tr><tr class="source-uncovered">
-  <td>113</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
-  <td>114</td>
-  <td class="blame-cell no-blame">0</td>
+</tr><tr class="source-covered">
+  <td>112</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	CurrentDuration = 0;</pre></td>
+  <td><pre>	PaperFlipbook = InFlipbook;</pre></td>
+</tr><tr class="source-covered">
+  <td>113</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	ResetAnimation();</pre></td>
+</tr><tr class="source-neutral">
+  <td>114</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>115</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	CurrentNumOfLoop = 0;</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>116</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	CurrentSpriteIndex = -1;</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>117</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	bAnimationFinished = false;</pre></td>
+  <td><pre>void UHorizonFlipbookWidget::ResetAnimation() </pre></td>
 </tr><tr class="source-uncovered">
   <td>118</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	SetCurrentImage(CurrentDuration);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
   <td>119</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>	CurrentDuration = 0;</pre></td>
 </tr><tr class="source-neutral">
   <td>120</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	CurrentNumOfLoop = 0;</pre></td>
+</tr><tr class="source-uncovered">
   <td>121</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	CurrentSpriteIndex = -1;</pre></td>
+</tr><tr class="source-uncovered">
   <td>122</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonFlipbookWidget::PlayAnimation()</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>	bAnimationFinished = false;</pre></td>
+</tr><tr class="source-uncovered">
   <td>123</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>	bPendingStart = true;</pre></td>
+</tr><tr class="source-uncovered">
   <td>124</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	ResetAnimation();</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>	SetCurrentImage(0.0f);</pre></td>
+</tr><tr class="source-neutral">
   <td>125</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	bIsStartTick = true;</pre></td>
-</tr><tr class="source-covered">
-  <td>126</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>126</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>127</td>
   <td class="blame-cell no-blame"></td>
@@ -961,25 +961,25 @@ tbody tr:hover td {
   <td>128</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonFlipbookWidget::StopAnimation()</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>void UHorizonFlipbookWidget::PlayAnimation()</pre></td>
+</tr><tr class="source-covered">
   <td>129</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
+</tr><tr class="source-covered">
   <td>130</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>	ResetAnimation();</pre></td>
-</tr><tr class="source-uncovered">
+</tr><tr class="source-covered">
   <td>131</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	bIsStartTick = false;</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	bIsStartTick = true;</pre></td>
+</tr><tr class="source-covered">
   <td>132</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
@@ -991,17 +991,17 @@ tbody tr:hover td {
   <td>134</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>void UHorizonFlipbookWidget::StopAnimation()</pre></td>
+</tr><tr class="source-uncovered">
   <td>135</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonFlipbookWidget::PauseAnimation()</pre></td>
+  <td><pre>{</pre></td>
 </tr><tr class="source-uncovered">
   <td>136</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
+  <td><pre>	ResetAnimation();</pre></td>
 </tr><tr class="source-uncovered">
   <td>137</td>
   <td class="blame-cell no-blame">0</td>
@@ -1021,27 +1021,27 @@ tbody tr:hover td {
   <td>140</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonFlipbookWidget::ResumeAnimation()</pre></td>
-</tr><tr class="source-uncovered">
-  <td>141</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
-  <td>142</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	bIsStartTick = true;</pre></td>
-</tr><tr class="source-uncovered">
-  <td>143</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
-  <td>144</td>
+  <td>141</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>void UHorizonFlipbookWidget::PauseAnimation()</pre></td>
+</tr><tr class="source-covered">
+  <td>142</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
+  <td>143</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	bIsStartTick = false;</pre></td>
+</tr><tr class="source-covered">
+  <td>144</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>145</td>
   <td class="blame-cell no-blame"></td>
@@ -1051,7 +1051,7 @@ tbody tr:hover td {
   <td>146</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>float UHorizonFlipbookWidget::GetCurrentAnimationDuration() </pre></td>
+  <td><pre>void UHorizonFlipbookWidget::ResumeAnimation()</pre></td>
 </tr><tr class="source-uncovered">
   <td>147</td>
   <td class="blame-cell no-blame">0</td>
@@ -1061,7 +1061,7 @@ tbody tr:hover td {
   <td>148</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	return CurrentDuration;</pre></td>
+  <td><pre>	bIsStartTick = true;</pre></td>
 </tr><tr class="source-uncovered">
   <td>149</td>
   <td class="blame-cell no-blame">0</td>
@@ -1071,37 +1071,37 @@ tbody tr:hover td {
   <td>150</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonFlipbookWidget::SetCurrentAnimationDuration(float InDuration)</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>151</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>152</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	CurrentDuration = InDuration;</pre></td>
+  <td><pre>float UHorizonFlipbookWidget::GetCurrentAnimationDuration() </pre></td>
 </tr><tr class="source-uncovered">
   <td>153</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
   <td>154</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	return static_cast&lt;float&gt;(CurrentDuration);</pre></td>
+</tr><tr class="source-uncovered">
   <td>155</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>156</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonFlipbookWidget::SetCurrentImage(float currentDuration) </pre></td>
+  <td><pre>void UHorizonFlipbookWidget::SetCurrentAnimationDuration(float InDuration)</pre></td>
 </tr><tr class="source-covered">
   <td>157</td>
   <td class="blame-cell no-blame">1</td>
@@ -1111,199 +1111,279 @@ tbody tr:hover td {
   <td>158</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	DECLARE_HORIZONUI_QUICK_SCOPE_CYCLE_COUNTER(UHorizonFlipbookWidget, SetCurrentImage)</pre></td>
-</tr><tr class="source-covered">
-  <td>159</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if (PaperFlipbook) </pre></td>
+  <td><pre>	if (PaperFlipbook &amp;&amp; FMath::IsFinite(InDuration))</pre></td>
 </tr><tr class="source-neutral">
-  <td>160</td>
+  <td>159</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	{</pre></td>
 </tr><tr class="source-covered">
+  <td>160</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		const float Duration = PaperFlipbook-&gt;GetTotalDuration();</pre></td>
+</tr><tr class="source-covered">
   <td>161</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		int32 spriterIndex = PaperFlipbook-&gt;GetKeyFrameIndexAtTime(currentDuration);</pre></td>
-</tr><tr class="source-covered">
-  <td>162</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		if (CurrentSpriteIndex != spriterIndex)</pre></td>
+  <td><pre>		if (FMath::IsFinite(Duration) &amp;&amp; Duration &gt; 0.0f)</pre></td>
 </tr><tr class="source-neutral">
-  <td>163</td>
+  <td>162</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>		{</pre></td>
-</tr><tr class="source-neutral">
-  <td>164</td>
-  <td class="blame-cell no-blame"></td>
+</tr><tr class="source-covered">
+  <td>163</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			CurrentSpriteIndex = spriterIndex;</pre></td>
+  <td><pre>			CurrentDuration = FMath::Clamp(InDuration, 0.0f, Duration);</pre></td>
+</tr><tr class="source-covered">
+  <td>164</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			bPendingStart = CurrentDuration == 0.0;</pre></td>
 </tr><tr class="source-covered">
   <td>165</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			UPaperSprite* pSprite = PaperFlipbook-&gt;GetSpriteAtTime(currentDuration);</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>			SetCurrentImage(static_cast&lt;float&gt;(CurrentDuration));</pre></td>
+</tr><tr class="source-neutral">
   <td>166</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			if (pSprite) </pre></td>
-</tr><tr class="source-neutral">
-  <td>167</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-covered">
-  <td>168</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				FSlateAtlasData&amp;&amp; atlasData = pSprite-&gt;GetSlateAtlasData();</pre></td>
-</tr><tr class="source-covered">
-  <td>169</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				SetBrushFromTexture(Cast&lt;UTexture2D&gt;(atlasData.AtlasTexture));</pre></td>
-</tr><tr class="source-covered">
-  <td>170</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				FBox2D UVCoordinates(atlasData.StartUV, atlasData.StartUV + atlasData.SizeUV);</pre></td>
-</tr><tr class="source-neutral">
-  <td>171</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				UVCoordinates.bIsValid = true;</pre></td>
-</tr><tr class="source-neutral">
-  <td>172</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#if UE_VERSION_OLDER_THAN(5,2,0)</pre></td>
-</tr><tr class="source-neutral">
-  <td>173</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				Brush.SetUVRegion(UVCoordinates);</pre></td>
-</tr><tr class="source-neutral">
-  <td>174</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#else</pre></td>
-</tr><tr class="source-covered">
-  <td>175</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				FSlateBrush&amp; slateBrush = const_cast&lt;FSlateBrush&amp;&gt;(GetBrush());</pre></td>
-</tr><tr class="source-covered">
-  <td>176</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>				slateBrush.SetUVRegion(UVCoordinates);</pre></td>
-</tr><tr class="source-neutral">
-  <td>177</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>#endif</pre></td>
-</tr><tr class="source-neutral">
-  <td>178</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>179</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>		}</pre></td>
 </tr><tr class="source-neutral">
-  <td>180</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		</pre></td>
-</tr><tr class="source-neutral">
-  <td>181</td>
+  <td>167</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
-  <td>182</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	</pre></td>
 </tr><tr class="source-covered">
-  <td>183</td>
+  <td>168</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
-  <td>184</td>
+  <td>169</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
 </tr><tr class="source-neutral">
-  <td>185</td>
+  <td>170</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#endif // Functions</pre></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>171</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonFlipbookWidget::SetCurrentImage(float currentDuration) </pre></td>
+</tr><tr class="source-covered">
+  <td>172</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
+  <td>173</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	DECLARE_HORIZONUI_QUICK_SCOPE_CYCLE_COUNTER(UHorizonFlipbookWidget, SetCurrentImage)</pre></td>
+</tr><tr class="source-covered">
+  <td>174</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	if (PaperFlipbook) </pre></td>
+</tr><tr class="source-neutral">
+  <td>175</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
+  <td>176</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		int32 spriterIndex = PaperFlipbook-&gt;GetKeyFrameIndexAtTime(currentDuration, true);</pre></td>
+</tr><tr class="source-covered">
+  <td>177</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		if (CurrentSpriteIndex != spriterIndex)</pre></td>
+</tr><tr class="source-neutral">
+  <td>178</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>179</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			CurrentSpriteIndex = spriterIndex;</pre></td>
+</tr><tr class="source-covered">
+  <td>180</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			UPaperSprite* pSprite = PaperFlipbook-&gt;GetSpriteAtTime(currentDuration, true);</pre></td>
+</tr><tr class="source-covered">
+  <td>181</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			if (pSprite) </pre></td>
+</tr><tr class="source-neutral">
+  <td>182</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-covered">
+  <td>183</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				FSlateAtlasData&amp;&amp; atlasData = pSprite-&gt;GetSlateAtlasData();</pre></td>
+</tr><tr class="source-covered">
+  <td>184</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				SetBrushFromTexture(Cast&lt;UTexture2D&gt;(atlasData.AtlasTexture));</pre></td>
+</tr><tr class="source-covered">
+  <td>185</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>				FBox2D UVCoordinates(atlasData.StartUV, atlasData.StartUV + atlasData.SizeUV);</pre></td>
 </tr><tr class="source-neutral">
   <td>186</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>				UVCoordinates.bIsValid = true;</pre></td>
 </tr><tr class="source-neutral">
   <td>187</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>#if UE_VERSION_OLDER_THAN(5,2,0)</pre></td>
 </tr><tr class="source-neutral">
   <td>188</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>				Brush.SetUVRegion(UVCoordinates);</pre></td>
 </tr><tr class="source-neutral">
   <td>189</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>#else</pre></td>
+</tr><tr class="source-covered">
   <td>190</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>				FSlateBrush FrameBrush = GetBrush();</pre></td>
+</tr><tr class="source-covered">
   <td>191</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>				FrameBrush.SetUVRegion(UVCoordinates);</pre></td>
+</tr><tr class="source-covered">
   <td>192</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>				SetBrush(FrameBrush);</pre></td>
 </tr><tr class="source-neutral">
   <td>193</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>#endif</pre></td>
+</tr><tr class="source-covered">
   <td>194</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>			}</pre></td>
 </tr><tr class="source-neutral">
   <td>195</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		}</pre></td>
 </tr><tr class="source-neutral">
   <td>196</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		</pre></td>
 </tr><tr class="source-neutral">
   <td>197</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>198</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	</pre></td>
+</tr><tr class="source-covered">
+  <td>199</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>200</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>201</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#endif // Functions</pre></td>
+</tr><tr class="source-neutral">
+  <td>202</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>203</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>204</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>205</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>206</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>207</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>208</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>209</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>210</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>211</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>212</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>213</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>

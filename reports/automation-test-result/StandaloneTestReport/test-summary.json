@@ -1,7 +1,7 @@
 {
   "schemaName": "kano.test.summary",
   "schemaVersion": 1,
-  "overall": "UNSTABLE",
+  "overall": "FAIL",
   "coverage": {
     "status": "VALID",
     "reason": "Coverage report contains valid line data"
@@ -47,13 +47,13 @@
       "id": "status-log",
       "title": "Status / Log",
       "status": "PASS",
-      "tests": 7,
-      "passed": 7,
+      "tests": 9,
+      "passed": 9,
       "failed": 0,
       "errors": 0,
       "skipped": 0,
       "syntheticCollapsed": 0,
-      "displayedCases": 7,
+      "displayedCases": 9,
       "rawReports": [
         "ResultStatic/HorizonUIPluginDemoTest/tests.xml",
         "Coverage/HorizonUIPluginDemoTest/cobertura.xml",
@@ -119,13 +119,13 @@
       "id": "export-package",
       "title": "Export / Package",
       "status": "PASS",
-      "tests": 4,
-      "passed": 4,
+      "tests": 5,
+      "passed": 5,
       "failed": 0,
       "errors": 0,
       "skipped": 0,
       "syntheticCollapsed": 0,
-      "displayedCases": 4,
+      "displayedCases": 5,
       "rawReports": [
         "ResultStatic/HorizonUIPluginDemoTest/tests.xml",
         "Coverage/HorizonUIPluginDemoTest/cobertura.xml",
@@ -208,14 +208,14 @@
     {
       "id": "external-optional",
       "title": "External Optional",
-      "status": "SKIPPED",
-      "tests": 0,
-      "passed": 0,
+      "status": "PASS",
+      "tests": 2,
+      "passed": 2,
       "failed": 0,
       "errors": 0,
       "skipped": 0,
       "syntheticCollapsed": 0,
-      "displayedCases": 0,
+      "displayedCases": 2,
       "rawReports": [
         "ResultStatic/HorizonUIPluginDemoTest/tests.xml",
         "Coverage/HorizonUIPluginDemoTest/cobertura.xml",
@@ -226,14 +226,14 @@
     {
       "id": "uncategorized",
       "title": "Uncategorized",
-      "status": "WARN",
-      "tests": 37,
-      "passed": 37,
-      "failed": 0,
+      "status": "FAIL",
+      "tests": 41,
+      "passed": 36,
+      "failed": 5,
       "errors": 0,
       "skipped": 0,
       "syntheticCollapsed": 0,
-      "displayedCases": 37,
+      "displayedCases": 41,
       "rawReports": [
         "ResultStatic/HorizonUIPluginDemoTest/tests.xml",
         "Coverage/HorizonUIPluginDemoTest/cobertura.xml",
@@ -242,12 +242,48 @@
       ]
     }
   ],
-  "topFailures": [],
+  "topFailures": [
+    {
+      "suiteId": "uncategorized",
+      "suiteTitle": "Uncategorized",
+      "cases": [
+        {
+          "name": "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_AutoPageLine",
+          "status": "FAIL",
+          "message": "Unreal test status: failed"
+        },
+        {
+          "name": "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_AutopagePadding",
+          "status": "FAIL",
+          "message": "Unreal test status: failed"
+        },
+        {
+          "name": "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto08_HyperText",
+          "status": "FAIL",
+          "message": "Unreal test status: failed"
+        },
+        {
+          "name": "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto10_StyleInfo",
+          "status": "FAIL",
+          "message": "Unreal test status: failed"
+        },
+        {
+          "name": "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto11_AutoPage",
+          "status": "FAIL",
+          "message": "Unreal test status: failed"
+        }
+      ]
+    }
+  ],
   "uncategorized": {
-    "count": 37,
+    "count": 41,
     "samples": [
+      "Plugin.UnitTests.HorizonUI.Demo.Plugin.UnitTests.HorizonUI.Demo.ReadmeMarkup",
+      "Plugin.UnitTests.HorizonUI.Runtime.Plugin.UnitTests.HorizonUI.Runtime.ButtonLifecycle",
+      "Plugin.UnitTests.HorizonUI.Runtime.Plugin.UnitTests.HorizonUI.Runtime.FlipbookTiming",
       "Plugin.UnitTests.HorizonUI.Runtime.Plugin.UnitTests.HorizonUI.Runtime.MultiToggleState",
       "Plugin.UnitTests.HorizonUI.Runtime.Plugin.UnitTests.HorizonUI.Runtime.StringSearch",
+      "Plugin.UnitTests.HorizonUI.Runtime.Plugin.UnitTests.HorizonUI.Runtime.TileViewSelection",
       "Plugin.UnitTests.HorizonUI.Runtime.Plugin.UnitTests.HorizonUI.Runtime.WrapClassification",
       "Plugin.UnitTests.HorizonUI.Plugin.UnitTests.HorizonUI.BlinkingCursor",
       "Plugin.UnitTests.HorizonUI.Plugin.UnitTests.HorizonUI.TextOverflow",
@@ -261,11 +297,7 @@
       "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_EdgeCaseTest",
       "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment",
       "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto01_Simple",
-      "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto02_RichTextSimple",
-      "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto03_RichTextFont",
-      "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto04_RichTextPadding",
-      "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter",
-      "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto06_EventTrigger"
+      "Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto02_RichTextSimple"
     ]
   },
   "rawArtifacts": [

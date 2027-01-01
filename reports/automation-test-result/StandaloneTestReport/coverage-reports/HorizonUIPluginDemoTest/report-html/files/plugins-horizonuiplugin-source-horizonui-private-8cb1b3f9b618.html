@@ -304,7 +304,7 @@ tbody tr:hover td {
         <h1>UHorizonTileView</h1>
         <p>Plugins/HorizonUIPlugin/Source/HorizonUI/Private/Widget/Components/HorizonTileView.cpp · Per-file coverage drilldown with source embedded at report generation time when resolvable.</p>
       </div>
-      <div class="chip-row"><span class="chip">Line: 44.26%</span></div>
+      <div class="chip-row"><span class="chip">Line: 60.50%</span></div>
     </header>
     
 <nav class="breadcrumbs"><a href="../index.html">Coverage</a><span class="sep">/</span><a href="../modules/plugins-horizonuiplugin-source-horizonui-private-fcd2b2eca7a5.html">Plugins/HorizonUIPlugin/Source/HorizonUI/Private</a><span class="sep">/</span><span>UHorizonTileView</span></nav>
@@ -313,7 +313,7 @@ tbody tr:hover td {
   <h2>File overview</h2>
   <div class="card-grid">
     <div class="card"><span class="label">Module</span><div class="value compact">Plugins/HorizonUIPlugin/Source/HorizonUI/Private</div></div>
-    <div class="card"><span class="label">Line coverage</span><div class="value metric-bad">44.26%</div></div>
+    <div class="card"><span class="label">Line coverage</span><div class="value metric-bad">60.50%</div></div>
     
   </div>
 </section>
@@ -427,16 +427,16 @@ tbody tr:hover td {
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>	Super::SynchronizeProperties();</pre></td>
-</tr><tr class="source-covered">
+</tr><tr class="source-neutral">
   <td>22</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	RequestRefresh();</pre></td>
+  <td><pre>	// Appearance synchronization must not override a user scroll or pending navigation.</pre></td>
 </tr><tr class="source-covered">
   <td>23</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	ScrollToBottom();</pre></td>
+  <td><pre>	RequestRefresh();</pre></td>
 </tr><tr class="source-covered">
   <td>24</td>
   <td class="blame-cell no-blame">1</td>
@@ -492,19 +492,19 @@ tbody tr:hover td {
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>bool UHorizonTileView::IsTickableInEditor() const</pre></td>
-</tr><tr class="source-uncovered">
+</tr><tr class="source-covered">
   <td>35</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
+</tr><tr class="source-covered">
   <td>36</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>	return RequestedItemSelectionIndex &gt;= 0;</pre></td>
-</tr><tr class="source-uncovered">
+</tr><tr class="source-covered">
   <td>37</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
@@ -526,232 +526,232 @@ tbody tr:hover td {
   <td>41</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if(RequestedItemSelectionIndex &gt;= 0)</pre></td>
+  <td><pre>	if (RequestedItemSelectionIndex == INDEX_NONE)</pre></td>
 </tr><tr class="source-neutral">
   <td>42</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	{</pre></td>
-</tr><tr class="source-covered">
-  <td>43</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		auto pEntryWidget = GetEntryWidgetFromItem&lt;UUserWidget&gt;(GetItemAt(RequestedItemSelectionIndex));</pre></td>
-</tr><tr class="source-covered">
-  <td>44</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		if(pEntryWidget)</pre></td>
 </tr><tr class="source-neutral">
-  <td>45</td>
+  <td>43</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		{ </pre></td>
+  <td><pre>		return;</pre></td>
+</tr><tr class="source-neutral">
+  <td>44</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-covered">
-  <td>46</td>
+  <td>45</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			SetSelectedIndex(RequestedItemSelectionIndex);</pre></td>
+  <td><pre>	UObject* Target = RequestedItem.Get();</pre></td>
+</tr><tr class="source-neutral">
+  <td>46</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	const int32 Index = RequestedItemSelectionIndex;</pre></td>
 </tr><tr class="source-covered">
   <td>47</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			RequestedItemSelectionIndex = -1;</pre></td>
+  <td><pre>	if (Target &amp;&amp; Index &lt; GetNumItems() &amp;&amp; GetItemAt(Index) == Target)</pre></td>
 </tr><tr class="source-neutral">
   <td>48</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
   <td>49</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre>		if (!GetEntryWidgetFromItem&lt;UUserWidget&gt;(Target))</pre></td>
 </tr><tr class="source-neutral">
   <td>50</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
   <td>51</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>			return; // A valid offscreen item still needs to be generated.</pre></td>
 </tr><tr class="source-neutral">
   <td>52</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		}</pre></td>
 </tr><tr class="source-neutral">
   <td>53</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTileView::OnWidgetRebuilt()</pre></td>
+  <td><pre>		// Clear before dispatching selection callbacks. They may request a different item.</pre></td>
 </tr><tr class="source-covered">
   <td>54</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
+  <td><pre>		RequestedItemSelectionIndex = INDEX_NONE;</pre></td>
 </tr><tr class="source-covered">
   <td>55</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::OnWidgetRebuilt();</pre></td>
+  <td><pre>		RequestedItem.Reset();</pre></td>
 </tr><tr class="source-covered">
   <td>56</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>    SetTickableTickType(ETickableTickType::Conditional);</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>		SetSelectedIndex(Index);</pre></td>
+</tr><tr class="source-neutral">
   <td>57</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	InitListItem();</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>		return;</pre></td>
+</tr><tr class="source-neutral">
   <td>58</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	switch (RefreshBehavior)</pre></td>
-</tr><tr class="source-neutral">
-  <td>59</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
-  <td>60</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	case EHorizonTileViewRefreshBehavior::ScrollToTop:</pre></td>
-</tr><tr class="source-uncovered">
-  <td>61</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		ScrollToTop();</pre></td>
-</tr><tr class="source-neutral">
-  <td>62</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>63</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	case EHorizonTileViewRefreshBehavior::ScrollToBottom:</pre></td>
-</tr><tr class="source-covered">
-  <td>64</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		ScrollToBottom();</pre></td>
-</tr><tr class="source-neutral">
-  <td>65</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>66</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	default:</pre></td>
-</tr><tr class="source-neutral">
-  <td>67</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>68</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
-  <td>69</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
 </tr><tr class="source-covered">
-  <td>70</td>
+  <td>59</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	RequestedItemSelectionIndex = INDEX_NONE;</pre></td>
+</tr><tr class="source-covered">
+  <td>60</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	RequestedItem.Reset();</pre></td>
+</tr><tr class="source-covered">
+  <td>61</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
-  <td>71</td>
+  <td>62</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
 </tr><tr class="source-neutral">
-  <td>72</td>
+  <td>63</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>73</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>74</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTileView::OnSelectionChangedInternal(UObject* InFirstSelectedItem)</pre></td>
+  <td><pre>void UHorizonTileView::OnWidgetRebuilt()</pre></td>
 </tr><tr class="source-covered">
-  <td>75</td>
+  <td>64</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>{</pre></td>
 </tr><tr class="source-covered">
-  <td>76</td>
+  <td>65</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::OnSelectionChangedInternal(InFirstSelectedItem);</pre></td>
+  <td><pre>	Super::OnWidgetRebuilt();</pre></td>
+</tr><tr class="source-covered">
+  <td>66</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>    SetTickableTickType(ETickableTickType::Conditional);</pre></td>
+</tr><tr class="source-covered">
+  <td>67</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	InitListItem();</pre></td>
+</tr><tr class="source-covered">
+  <td>68</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	switch (RefreshBehavior)</pre></td>
+</tr><tr class="source-neutral">
+  <td>69</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
+  <td>70</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTileViewRefreshBehavior::ScrollToTop:</pre></td>
+</tr><tr class="source-covered">
+  <td>71</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		ScrollToTop();</pre></td>
+</tr><tr class="source-neutral">
+  <td>72</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>73</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	case EHorizonTileViewRefreshBehavior::ScrollToBottom:</pre></td>
+</tr><tr class="source-covered">
+  <td>74</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		ScrollToBottom();</pre></td>
+</tr><tr class="source-neutral">
+  <td>75</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>76</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	default:</pre></td>
 </tr><tr class="source-neutral">
   <td>77</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-covered">
+  <td><pre>		break;</pre></td>
+</tr><tr class="source-neutral">
   <td>78</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (PreviousSelectedItem.IsValid())</pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>79</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
   <td>80</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		if (PreviousSelectedItem != InFirstSelectedItem)</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>81</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>82</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			RerouteItemUnhovered(PreviousSelectedItem.Get());</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>83</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>84</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre>void UHorizonTileView::OnSelectionChangedInternal(UObject* InFirstSelectedItem)</pre></td>
 </tr><tr class="source-covered">
   <td>85</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	RerouteItemHovered(InFirstSelectedItem);</pre></td>
+  <td><pre>{</pre></td>
 </tr><tr class="source-covered">
   <td>86</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	PreviousSelectedItem = InFirstSelectedItem;</pre></td>
+  <td><pre>	Super::OnSelectionChangedInternal(InFirstSelectedItem);</pre></td>
 </tr><tr class="source-neutral">
   <td>87</td>
   <td class="blame-cell no-blame"></td>
@@ -761,57 +761,57 @@ tbody tr:hover td {
   <td>88</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>	if (PreviousSelectedItem.IsValid())</pre></td>
 </tr><tr class="source-neutral">
   <td>89</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
   <td>90</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		if (PreviousSelectedItem != InFirstSelectedItem)</pre></td>
 </tr><tr class="source-neutral">
   <td>91</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		{</pre></td>
+</tr><tr class="source-covered">
   <td>92</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>			RerouteItemUnhovered(PreviousSelectedItem.Get());</pre></td>
+</tr><tr class="source-neutral">
+  <td>93</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTileView::HandleListEntryHovered(UUserWidget&amp; EntryWidget)</pre></td>
-</tr><tr class="source-uncovered">
-  <td>93</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
   <td>94</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::HandleListEntryHovered(EntryWidget);</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
   <td>95</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	EntryWidget.SetFocus();</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	RerouteItemHovered(InFirstSelectedItem);</pre></td>
+</tr><tr class="source-covered">
   <td>96</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>	PreviousSelectedItem = InFirstSelectedItem;</pre></td>
 </tr><tr class="source-neutral">
   <td>97</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
-</tr><tr class="source-neutral">
+</tr><tr class="source-covered">
   <td>98</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>99</td>
   <td class="blame-cell no-blame"></td>
@@ -821,155 +821,155 @@ tbody tr:hover td {
   <td>100</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTileView::NavigateToAndSelectIndex(int32 InIndex)</pre></td>
-</tr><tr class="source-covered">
-  <td>101</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-covered">
-  <td>102</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	ScrollIndexIntoView(InIndex);</pre></td>
-</tr><tr class="source-covered">
-  <td>103</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	NavigateToIndex(InIndex);</pre></td>
-</tr><tr class="source-covered">
-  <td>104</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	RequestedItemSelectionIndex = InIndex;</pre></td>
-</tr><tr class="source-covered">
-  <td>105</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if(RequestedItemSelectionIndex &lt; 0)</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
-  <td>106</td>
+  <td>101</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>102</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonTileView::HandleListEntryHovered(UUserWidget&amp; EntryWidget)</pre></td>
+</tr><tr class="source-uncovered">
+  <td>103</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>104</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	Super::HandleListEntryHovered(EntryWidget);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>105</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	EntryWidget.SetFocus();</pre></td>
+</tr><tr class="source-uncovered">
+  <td>106</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>107</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		// Remove PreviousSelectedItem from selection</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>108</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		SetItemSelection(PreviousSelectedItem.Get(), false);</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>109</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>110</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-covered">
+  <td><pre>void UHorizonTileView::NavigateToAndSelectIndex(int32 InIndex)</pre></td>
+</tr><tr class="source-neutral">
   <td>111</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>{</pre></td>
 </tr><tr class="source-neutral">
   <td>112</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	RequestedItemSelectionIndex = INDEX_NONE;</pre></td>
 </tr><tr class="source-neutral">
   <td>113</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	RequestedItem.Reset();</pre></td>
 </tr><tr class="source-neutral">
   <td>114</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	if (InIndex &lt; 0)</pre></td>
 </tr><tr class="source-neutral">
   <td>115</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>116</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>bool UHorizonTileView::IsFocusable()</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>		if (PreviousSelectedItem.IsValid())</pre></td>
+</tr><tr class="source-neutral">
   <td>117</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
   <td>118</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	return bIsFocusable;</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>			SetItemSelection(PreviousSelectedItem.Get(), false);</pre></td>
+</tr><tr class="source-neutral">
   <td>119</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>		}</pre></td>
 </tr><tr class="source-neutral">
   <td>120</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		return;</pre></td>
 </tr><tr class="source-neutral">
   <td>121</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>bool UHorizonTileView::IsPendingRefresh()</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
   <td>122</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
+  <td><pre>	if (InIndex &gt;= GetNumItems() || !IsValid(GetItemAt(InIndex)))</pre></td>
 </tr><tr class="source-neutral">
   <td>123</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	bool bResult = false;</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-neutral">
   <td>124</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	TSharedPtr&lt;STileView&lt;UObject*&gt;&gt; listViewPtr = StaticCastSharedPtr&lt;STileView&lt;UObject*&gt;&gt;(GetCachedWidget());</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>		return;</pre></td>
+</tr><tr class="source-neutral">
   <td>125</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if(listViewPtr.IsValid())</pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>126</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	RequestedItem = GetItemAt(InIndex);</pre></td>
+</tr><tr class="source-neutral">
   <td>127</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		bResult = listViewPtr-&gt;IsPendingRefresh();</pre></td>
+  <td><pre>	RequestedItemSelectionIndex = InIndex;</pre></td>
 </tr><tr class="source-neutral">
   <td>128</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	ScrollIndexIntoView(InIndex);</pre></td>
+</tr><tr class="source-neutral">
   <td>129</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	return bResult;</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	NavigateToIndex(InIndex);</pre></td>
+</tr><tr class="source-neutral">
   <td>130</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
@@ -981,647 +981,647 @@ tbody tr:hover td {
   <td>132</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>int32 UHorizonTileView::GetNumGeneratedChildren()</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>bool UHorizonTileView::IsFocusable()</pre></td>
+</tr><tr class="source-covered">
   <td>133</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
+</tr><tr class="source-covered">
   <td>134</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	TSharedPtr&lt;SListView&lt;UObject*&gt;&gt; listViewPtr = StaticCastSharedPtr&lt;SListView&lt;UObject*&gt;&gt;(GetCachedWidget());</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	return bIsFocusable;</pre></td>
+</tr><tr class="source-covered">
   <td>135</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	return listViewPtr-&gt;GetNumGeneratedChildren();</pre></td>
-</tr><tr class="source-uncovered">
-  <td>136</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>136</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>137</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>bool UHorizonTileView::IsPendingRefresh()</pre></td>
+</tr><tr class="source-uncovered">
   <td>138</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>{</pre></td>
 </tr><tr class="source-neutral">
   <td>139</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	bool bResult = false;</pre></td>
+</tr><tr class="source-uncovered">
   <td>140</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTileView::OnItemClickedInternal(UObject* InItem)</pre></td>
+  <td><pre>	TSharedPtr&lt;STileView&lt;UObject*&gt;&gt; listViewPtr = StaticCastSharedPtr&lt;STileView&lt;UObject*&gt;&gt;(GetCachedWidget());</pre></td>
 </tr><tr class="source-uncovered">
   <td>141</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	if(listViewPtr.IsValid())</pre></td>
+</tr><tr class="source-neutral">
   <td>142</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	SetSelectedItem(InItem);</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-uncovered">
   <td>143</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::OnItemClickedInternal(InItem);</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>		bResult = listViewPtr-&gt;IsPendingRefresh();</pre></td>
+</tr><tr class="source-neutral">
   <td>144</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-uncovered">
+  <td>145</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	return bResult;</pre></td>
+</tr><tr class="source-uncovered">
+  <td>146</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>145</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>146</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>UUserWidget&amp; UHorizonTileView::OnGenerateEntryWidgetInternal(UObject* InItem,</pre></td>
 </tr><tr class="source-neutral">
   <td>147</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	TSubclassOf&lt;UUserWidget&gt; InDesiredEntryClass,</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>148</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	const TSharedRef&lt;STableViewBase&gt;&amp; InOwnerTable)</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>int32 UHorizonTileView::GetNumGeneratedChildren()</pre></td>
+</tr><tr class="source-uncovered">
   <td>149</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
   <td><pre>{</pre></td>
-</tr><tr class="source-covered">
+</tr><tr class="source-uncovered">
   <td>150</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto&amp; entryWidget = Super::OnGenerateEntryWidgetInternal(InItem, InDesiredEntryClass, InOwnerTable);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	TSharedPtr&lt;SListView&lt;UObject*&gt;&gt; listViewPtr = StaticCastSharedPtr&lt;SListView&lt;UObject*&gt;&gt;(GetCachedWidget());</pre></td>
+</tr><tr class="source-uncovered">
   <td>151</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	return listViewPtr-&gt;GetNumGeneratedChildren();</pre></td>
+</tr><tr class="source-uncovered">
   <td>152</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#if WITH_EDITOR</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>153</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (IsDesignTime())</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>154</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>155</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		UHorizonListViewItemWidget* pItemWidget = Cast&lt;UHorizonListViewItemWidget&gt;(&amp;entryWidget);</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>156</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		if (pItemWidget)</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>void UHorizonTileView::OnItemClickedInternal(UObject* InItem)</pre></td>
+</tr><tr class="source-uncovered">
   <td>157</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
   <td>158</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			pItemWidget-&gt;NativeOnListItemObjectSet(InItem);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	SetSelectedItem(InItem);</pre></td>
+</tr><tr class="source-uncovered">
   <td>159</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	Super::OnItemClickedInternal(InItem);</pre></td>
+</tr><tr class="source-uncovered">
   <td>160</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>161</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#endif</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>162</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	return entryWidget;</pre></td>
+  <td><pre>UUserWidget&amp; UHorizonTileView::OnGenerateEntryWidgetInternal(UObject* InItem,</pre></td>
 </tr><tr class="source-neutral">
   <td>163</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>	TSubclassOf&lt;UUserWidget&gt; InDesiredEntryClass,</pre></td>
 </tr><tr class="source-neutral">
   <td>164</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	const TSharedRef&lt;STableViewBase&gt;&amp; InOwnerTable)</pre></td>
+</tr><tr class="source-covered">
   <td>165</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
   <td>166</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	auto&amp; entryWidget = Super::OnGenerateEntryWidgetInternal(InItem, InDesiredEntryClass, InOwnerTable);</pre></td>
 </tr><tr class="source-neutral">
   <td>167</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTileView::RerouteItemPressed(UObject* InItem)</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>168</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>#if WITH_EDITOR</pre></td>
+</tr><tr class="source-neutral">
   <td>169</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto pItemWidget = GetEntryWidgetFromItem&lt;UHorizonListViewItemWidget&gt;(InItem);</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	if (IsDesignTime())</pre></td>
+</tr><tr class="source-neutral">
   <td>170</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (pItemWidget)</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>171</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>		UHorizonListViewItemWidget* pItemWidget = Cast&lt;UHorizonListViewItemWidget&gt;(&amp;entryWidget);</pre></td>
+</tr><tr class="source-neutral">
   <td>172</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		pItemWidget-&gt;OnListItemObjectPressed();</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>		if (pItemWidget)</pre></td>
+</tr><tr class="source-neutral">
   <td>173</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		OnItemPressedEvent.Broadcast(InItem);</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
   <td>174</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		OnItemPressedEventNative.Broadcast(InItem);</pre></td>
+  <td><pre>			pItemWidget-&gt;NativeOnListItemObjectSet(InItem);</pre></td>
 </tr><tr class="source-neutral">
   <td>175</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
   <td>176</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>177</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>#endif</pre></td>
 </tr><tr class="source-neutral">
   <td>178</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	return entryWidget;</pre></td>
 </tr><tr class="source-neutral">
   <td>179</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTileView::RerouteItemReleased(UObject* InItem)</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
   <td>180</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>181</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto pItemWidget = GetEntryWidgetFromItem&lt;UHorizonListViewItemWidget&gt;(InItem);</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>182</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (pItemWidget)</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>183</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
+  <td><pre>void UHorizonTileView::RerouteItemPressed(UObject* InItem)</pre></td>
 </tr><tr class="source-uncovered">
   <td>184</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		pItemWidget-&gt;OnListItemObjectReleased();</pre></td>
+  <td><pre>{</pre></td>
 </tr><tr class="source-uncovered">
   <td>185</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		OnItemReleasedEvent.Broadcast(InItem);</pre></td>
+  <td><pre>	auto pItemWidget = GetEntryWidgetFromItem&lt;UHorizonListViewItemWidget&gt;(InItem);</pre></td>
 </tr><tr class="source-uncovered">
   <td>186</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		OnItemReleasedEventNative.Broadcast(InItem);</pre></td>
+  <td><pre>	if (pItemWidget)</pre></td>
 </tr><tr class="source-neutral">
   <td>187</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-uncovered">
   <td>188</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
+  <td><pre>		pItemWidget-&gt;OnListItemObjectPressed();</pre></td>
+</tr><tr class="source-uncovered">
+  <td>189</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		OnItemPressedEvent.Broadcast(InItem);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>190</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		OnItemPressedEventNative.Broadcast(InItem);</pre></td>
+</tr><tr class="source-neutral">
+  <td>191</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-uncovered">
+  <td>192</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
-  <td>189</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>190</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTileView::RerouteItemHovered(UObject* InItem)</pre></td>
-</tr><tr class="source-covered">
-  <td>191</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
-  <td>192</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-covered">
   <td>193</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto pItemWidget = GetEntryWidgetFromItem&lt;UHorizonListViewItemWidget&gt;(InItem);</pre></td>
-</tr><tr class="source-covered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>194</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (pItemWidget)</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>195</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>void UHorizonTileView::RerouteItemReleased(UObject* InItem)</pre></td>
+</tr><tr class="source-uncovered">
   <td>196</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		pItemWidget-&gt;SetFocus();</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
   <td>197</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		pItemWidget-&gt;OnListItemObjectHovered();</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>	auto pItemWidget = GetEntryWidgetFromItem&lt;UHorizonListViewItemWidget&gt;(InItem);</pre></td>
+</tr><tr class="source-uncovered">
   <td>198</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		OnItemHoveredEvent.Broadcast(InItem);</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>	if (pItemWidget)</pre></td>
+</tr><tr class="source-neutral">
   <td>199</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		OnItemHoveredEventNative.Broadcast(InItem);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-uncovered">
   <td>200</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>		pItemWidget-&gt;OnListItemObjectReleased();</pre></td>
+</tr><tr class="source-uncovered">
   <td>201</td>
-  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		OnItemReleasedEvent.Broadcast(InItem);</pre></td>
+</tr><tr class="source-uncovered">
   <td>202</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>		OnItemReleasedEventNative.Broadcast(InItem);</pre></td>
 </tr><tr class="source-neutral">
   <td>203</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTileView::RerouteItemUnhovered(UObject* InItem)</pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-uncovered">
   <td>204</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
-  <td>205</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	auto pItemWidget = GetEntryWidgetFromItem&lt;UHorizonListViewItemWidget&gt;(InItem);</pre></td>
-</tr><tr class="source-uncovered">
-  <td>206</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if (pItemWidget)</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
-  <td>207</td>
+  <td>205</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>206</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonTileView::RerouteItemHovered(UObject* InItem)</pre></td>
+</tr><tr class="source-covered">
+  <td>207</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
   <td>208</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		pItemWidget-&gt;OnListItemObjectUnhovered();</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
   <td>209</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		OnItemUnhoveredEvent.Broadcast(InItem);</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>	auto pItemWidget = GetEntryWidgetFromItem&lt;UHorizonListViewItemWidget&gt;(InItem);</pre></td>
+</tr><tr class="source-covered">
   <td>210</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		OnItemUnhoveredEventNative.Broadcast(InItem);</pre></td>
+  <td><pre>	if (pItemWidget)</pre></td>
 </tr><tr class="source-neutral">
   <td>211</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
   <td>212</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		pItemWidget-&gt;SetFocus();</pre></td>
+</tr><tr class="source-covered">
+  <td>213</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		pItemWidget-&gt;OnListItemObjectHovered();</pre></td>
+</tr><tr class="source-covered">
+  <td>214</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		OnItemHoveredEvent.Broadcast(InItem);</pre></td>
+</tr><tr class="source-covered">
+  <td>215</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		OnItemHoveredEventNative.Broadcast(InItem);</pre></td>
+</tr><tr class="source-neutral">
+  <td>216</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-uncovered">
-  <td>213</td>
-  <td class="blame-cell no-blame">0</td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
+  <td>217</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
-  <td>214</td>
+  <td>218</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
 </tr><tr class="source-neutral">
-  <td>215</td>
+  <td>219</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTileView::RerouteItemClicked(UObject* InItem)</pre></td>
-</tr><tr class="source-uncovered">
-  <td>216</td>
-  <td class="blame-cell no-blame">0</td>
+  <td><pre>void UHorizonTileView::RerouteItemUnhovered(UObject* InItem)</pre></td>
+</tr><tr class="source-covered">
+  <td>220</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
-  <td>217</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	OnItemClickedInternal(InItem);</pre></td>
-</tr><tr class="source-uncovered">
-  <td>218</td>
-  <td class="blame-cell no-blame">0</td>
+</tr><tr class="source-covered">
+  <td>221</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>	auto pItemWidget = GetEntryWidgetFromItem&lt;UHorizonListViewItemWidget&gt;(InItem);</pre></td>
-</tr><tr class="source-uncovered">
-  <td>219</td>
-  <td class="blame-cell no-blame">0</td>
+</tr><tr class="source-covered">
+  <td>222</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
   <td><pre>	if (pItemWidget)</pre></td>
 </tr><tr class="source-neutral">
-  <td>220</td>
+  <td>223</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	{</pre></td>
-</tr><tr class="source-uncovered">
-  <td>221</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		pItemWidget-&gt;SetFocus();</pre></td>
-</tr><tr class="source-uncovered">
-  <td>222</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		pItemWidget-&gt;OnListItemObjectClicked();</pre></td>
-</tr><tr class="source-uncovered">
-  <td>223</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>		OnItemClickedEvent.Broadcast(InItem);</pre></td>
-</tr><tr class="source-uncovered">
+</tr><tr class="source-covered">
   <td>224</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		OnItemClickedEventNative.Broadcast(InItem);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>		pItemWidget-&gt;OnListItemObjectUnhovered();</pre></td>
+</tr><tr class="source-covered">
   <td>225</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre>		OnItemUnhoveredEvent.Broadcast(InItem);</pre></td>
+</tr><tr class="source-covered">
   <td>226</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>		OnItemUnhoveredEventNative.Broadcast(InItem);</pre></td>
 </tr><tr class="source-neutral">
   <td>227</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>228</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre></pre></td>
-</tr><tr class="source-neutral">
+</tr><tr class="source-covered">
   <td>229</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>230</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTileView::RequestListRefresh()</pre></td>
-</tr><tr class="source-uncovered">
-  <td>230</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>231</td>
-  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	InitListItem();</pre></td>
+  <td><pre>void UHorizonTileView::RerouteItemClicked(UObject* InItem)</pre></td>
 </tr><tr class="source-uncovered">
   <td>232</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	RequestRefresh();</pre></td>
+  <td><pre>{</pre></td>
 </tr><tr class="source-uncovered">
   <td>233</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	OnItemClickedInternal(InItem);</pre></td>
+</tr><tr class="source-uncovered">
   <td>234</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	auto pItemWidget = GetEntryWidgetFromItem&lt;UHorizonListViewItemWidget&gt;(InItem);</pre></td>
+</tr><tr class="source-uncovered">
   <td>235</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTileView::InitListItem()</pre></td>
-</tr><tr class="source-covered">
+  <td><pre>	if (pItemWidget)</pre></td>
+</tr><tr class="source-neutral">
   <td>236</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-covered">
-  <td>237</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	OnInitListItemEvent.Broadcast(this);</pre></td>
-</tr><tr class="source-covered">
-  <td>238</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	OnInitListItemEventNative.Broadcast(this);</pre></td>
-</tr><tr class="source-covered">
-  <td>239</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>240</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>241</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>UHorizonListViewItemWidget* UHorizonTileView::BP_GetEntryWidgetFromItem(UObject* InItem)</pre></td>
-</tr><tr class="source-uncovered">
-  <td>242</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
-  <td>243</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	return GetEntryWidgetFromItem&lt;UHorizonListViewItemWidget&gt;(InItem);</pre></td>
-</tr><tr class="source-neutral">
-  <td>244</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>245</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>246</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>247</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTileView::RemoveItemAndKeepSelectedIndex(UObject* InItem)</pre></td>
-</tr><tr class="source-uncovered">
-  <td>248</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-uncovered">
-  <td>249</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	int32 currentSelectedIndex = GetIndexForItem(GetSelectedItem());</pre></td>
-</tr><tr class="source-uncovered">
-  <td>250</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	RemoveItem(InItem);</pre></td>
-</tr><tr class="source-uncovered">
-  <td>251</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	if (currentSelectedIndex &gt;= GetNumItems())</pre></td>
-</tr><tr class="source-neutral">
-  <td>252</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	{</pre></td>
 </tr><tr class="source-uncovered">
-  <td>253</td>
+  <td>237</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		currentSelectedIndex = GetNumItems() - 1;</pre></td>
+  <td><pre>		pItemWidget-&gt;SetFocus();</pre></td>
+</tr><tr class="source-uncovered">
+  <td>238</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		pItemWidget-&gt;OnListItemObjectClicked();</pre></td>
+</tr><tr class="source-uncovered">
+  <td>239</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		OnItemClickedEvent.Broadcast(InItem);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>240</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		OnItemClickedEventNative.Broadcast(InItem);</pre></td>
 </tr><tr class="source-neutral">
-  <td>254</td>
+  <td>241</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	}</pre></td>
 </tr><tr class="source-uncovered">
-  <td>255</td>
-  <td class="blame-cell no-blame">0</td>
-  <td class="blame-cell blame">—</td>
-  <td><pre>	SetSelectedIndex(currentSelectedIndex);</pre></td>
-</tr><tr class="source-uncovered">
-  <td>256</td>
+  <td>242</td>
   <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
   <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
+  <td>243</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>244</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>245</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonTileView::RequestListRefresh()</pre></td>
+</tr><tr class="source-uncovered">
+  <td>246</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>247</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	InitListItem();</pre></td>
+</tr><tr class="source-uncovered">
+  <td>248</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	RequestRefresh();</pre></td>
+</tr><tr class="source-uncovered">
+  <td>249</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>250</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>251</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonTileView::InitListItem()</pre></td>
+</tr><tr class="source-covered">
+  <td>252</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
+  <td>253</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	OnInitListItemEvent.Broadcast(this);</pre></td>
+</tr><tr class="source-covered">
+  <td>254</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	OnInitListItemEventNative.Broadcast(this);</pre></td>
+</tr><tr class="source-covered">
+  <td>255</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>256</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>257</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>UHorizonListViewItemWidget* UHorizonTileView::BP_GetEntryWidgetFromItem(UObject* InItem)</pre></td>
+</tr><tr class="source-uncovered">
   <td>258</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-uncovered">
   <td>259</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">0</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#if WITH_EDITOR</pre></td>
+  <td><pre>	return GetEntryWidgetFromItem&lt;UHorizonListViewItemWidget&gt;(InItem);</pre></td>
 </tr><tr class="source-neutral">
   <td>260</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>261</td>
   <td class="blame-cell no-blame"></td>
@@ -1631,72 +1631,72 @@ tbody tr:hover td {
   <td>262</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTileView::PostEditChangeProperty(FPropertyChangedEvent&amp; PropertyChangedEvent)</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>263</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>void UHorizonTileView::RemoveItemAndKeepSelectedIndex(UObject* InItem)</pre></td>
+</tr><tr class="source-covered">
   <td>264</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::PostEditChangeProperty(PropertyChangedEvent);</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>{</pre></td>
+</tr><tr class="source-covered">
   <td>265</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	FName PropertyName = (PropertyChangedEvent.Property != nullptr) ? PropertyChangedEvent.Property-&gt;GetFName() : NAME_None;</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	int32 currentSelectedIndex = GetIndexForItem(GetSelectedItem());</pre></td>
+</tr><tr class="source-covered">
   <td>266</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	//if ((PropertyName == GET_MEMBER_NAME_CHECKED(UListViewBase, EntryWidgetClass)))</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	RemoveItem(InItem);</pre></td>
+</tr><tr class="source-covered">
   <td>267</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (PropertyName == TEXT(&quot;EntryWidgetClass&quot;))</pre></td>
+  <td><pre>	if (currentSelectedIndex &gt;= GetNumItems())</pre></td>
 </tr><tr class="source-neutral">
   <td>268</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
+</tr><tr class="source-covered">
   <td>269</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		CalculateItemSize();</pre></td>
+  <td><pre>		currentSelectedIndex = GetNumItems() - 1;</pre></td>
 </tr><tr class="source-neutral">
   <td>270</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>	}</pre></td>
-</tr><tr class="source-neutral">
+</tr><tr class="source-covered">
   <td>271</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>	if (currentSelectedIndex &gt;= 0)</pre></td>
 </tr><tr class="source-neutral">
   <td>272</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
   <td>273</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTileView::PostEditChangeChainProperty(struct FPropertyChangedChainEvent&amp; PropertyChangedEvent)</pre></td>
+  <td><pre>		SetSelectedIndex(currentSelectedIndex);</pre></td>
 </tr><tr class="source-neutral">
   <td>274</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-neutral">
+  <td><pre>	}</pre></td>
+</tr><tr class="source-covered">
   <td>275</td>
-  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	Super::PostEditChangeChainProperty(PropertyChangedEvent);</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>276</td>
   <td class="blame-cell no-blame"></td>
@@ -1706,92 +1706,92 @@ tbody tr:hover td {
   <td>277</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>278</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>#if WITH_EDITOR</pre></td>
 </tr><tr class="source-neutral">
   <td>279</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTileView::CalculateItemSize()</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>280</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>281</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	auto entryWidgetClass = GetEntryWidgetClass();</pre></td>
+  <td><pre>void UHorizonTileView::PostEditChangeProperty(FPropertyChangedEvent&amp; PropertyChangedEvent)</pre></td>
 </tr><tr class="source-neutral">
   <td>282</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	if (entryWidgetClass)</pre></td>
+  <td><pre>{</pre></td>
 </tr><tr class="source-neutral">
   <td>283</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	{</pre></td>
+  <td><pre>	Super::PostEditChangeProperty(PropertyChangedEvent);</pre></td>
 </tr><tr class="source-neutral">
   <td>284</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		auto defaultItem = Cast&lt;UUserWidget&gt;(entryWidgetClass-&gt;GetDefaultObject());</pre></td>
+  <td><pre>	FName PropertyName = (PropertyChangedEvent.Property != nullptr) ? PropertyChangedEvent.Property-&gt;GetFName() : NAME_None;</pre></td>
 </tr><tr class="source-neutral">
   <td>285</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		if (defaultItem)</pre></td>
+  <td><pre>	//if ((PropertyName == GET_MEMBER_NAME_CHECKED(UListViewBase, EntryWidgetClass)))</pre></td>
 </tr><tr class="source-neutral">
   <td>286</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		{</pre></td>
+  <td><pre>	if (PropertyName == TEXT(&quot;EntryWidgetClass&quot;))</pre></td>
 </tr><tr class="source-neutral">
   <td>287</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			SetEntryWidth(defaultItem-&gt;DesignTimeSize.X);</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>288</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>			SetEntryHeight(defaultItem-&gt;DesignTimeSize.Y);</pre></td>
+  <td><pre>		CalculateItemSize();</pre></td>
 </tr><tr class="source-neutral">
   <td>289</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>290</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		}</pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>291</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	}</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>292</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>void UHorizonTileView::PostEditChangeChainProperty(struct FPropertyChangedChainEvent&amp; PropertyChangedEvent)</pre></td>
 </tr><tr class="source-neutral">
   <td>293</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>{</pre></td>
 </tr><tr class="source-neutral">
   <td>294</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre>	Super::PostEditChangeChainProperty(PropertyChangedEvent);</pre></td>
 </tr><tr class="source-neutral">
   <td>295</td>
   <td class="blame-cell no-blame"></td>
@@ -1801,77 +1801,77 @@ tbody tr:hover td {
   <td>296</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>297</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>void UHorizonTileView::OnRefreshDesignerItems()</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>298</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>{</pre></td>
+  <td><pre>void UHorizonTileView::CalculateItemSize()</pre></td>
 </tr><tr class="source-neutral">
   <td>299</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#if UE_VERSION_OLDER_THAN(5,4,0)</pre></td>
+  <td><pre>{</pre></td>
 </tr><tr class="source-neutral">
   <td>300</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	RefreshDesignerItems&lt;UObject*&gt;(ListItems, [this]() {</pre></td>
+  <td><pre>	auto entryWidgetClass = GetEntryWidgetClass();</pre></td>
 </tr><tr class="source-neutral">
   <td>301</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		UObject* pObj = NewObject&lt;UHorizonListViewItemObject&gt;(this);</pre></td>
+  <td><pre>	if (entryWidgetClass)</pre></td>
 </tr><tr class="source-neutral">
   <td>302</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		return pObj;</pre></td>
+  <td><pre>	{</pre></td>
 </tr><tr class="source-neutral">
   <td>303</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	});</pre></td>
+  <td><pre>		auto defaultItem = Cast&lt;UUserWidget&gt;(entryWidgetClass-&gt;GetDefaultObject());</pre></td>
 </tr><tr class="source-neutral">
   <td>304</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#else</pre></td>
+  <td><pre>		if (defaultItem)</pre></td>
 </tr><tr class="source-neutral">
   <td>305</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	RefreshDesignerItems&lt;TObjectPtr&lt;UObject&gt;&gt;(ListItems, [this]() {</pre></td>
+  <td><pre>		{</pre></td>
 </tr><tr class="source-neutral">
   <td>306</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		UObject* pObj = NewObject&lt;UHorizonListViewItemObject&gt;(this);</pre></td>
+  <td><pre>			SetEntryWidth(defaultItem-&gt;DesignTimeSize.X);</pre></td>
 </tr><tr class="source-neutral">
   <td>307</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>		return pObj;</pre></td>
+  <td><pre>			SetEntryHeight(defaultItem-&gt;DesignTimeSize.Y);</pre></td>
 </tr><tr class="source-neutral">
   <td>308</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>	});</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>309</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>#endif</pre></td>
+  <td><pre>		}</pre></td>
 </tr><tr class="source-neutral">
   <td>310</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>	}</pre></td>
 </tr><tr class="source-neutral">
   <td>311</td>
   <td class="blame-cell no-blame"></td>
@@ -1881,14 +1881,109 @@ tbody tr:hover td {
   <td>312</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre>}</pre></td>
+  <td><pre></pre></td>
 </tr><tr class="source-neutral">
   <td>313</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
-  <td><pre></pre></td>
+  <td><pre>}</pre></td>
 </tr><tr class="source-neutral">
   <td>314</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>315</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>316</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>void UHorizonTileView::OnRefreshDesignerItems()</pre></td>
+</tr><tr class="source-neutral">
+  <td>317</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>318</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#if UE_VERSION_OLDER_THAN(5,4,0)</pre></td>
+</tr><tr class="source-neutral">
+  <td>319</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	RefreshDesignerItems&lt;UObject*&gt;(ListItems, [this]() {</pre></td>
+</tr><tr class="source-neutral">
+  <td>320</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UObject* pObj = NewObject&lt;UHorizonListViewItemObject&gt;(this);</pre></td>
+</tr><tr class="source-neutral">
+  <td>321</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		return pObj;</pre></td>
+</tr><tr class="source-neutral">
+  <td>322</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	});</pre></td>
+</tr><tr class="source-neutral">
+  <td>323</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#else</pre></td>
+</tr><tr class="source-neutral">
+  <td>324</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	RefreshDesignerItems&lt;TObjectPtr&lt;UObject&gt;&gt;(ListItems, [this]() {</pre></td>
+</tr><tr class="source-neutral">
+  <td>325</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		UObject* pObj = NewObject&lt;UHorizonListViewItemObject&gt;(this);</pre></td>
+</tr><tr class="source-neutral">
+  <td>326</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>		return pObj;</pre></td>
+</tr><tr class="source-neutral">
+  <td>327</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>	});</pre></td>
+</tr><tr class="source-neutral">
+  <td>328</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>#endif</pre></td>
+</tr><tr class="source-neutral">
+  <td>329</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>330</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>331</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>332</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame">—</td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>333</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame">—</td>
   <td><pre>#endif</pre></td>

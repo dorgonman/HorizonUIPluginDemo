@@ -1,110 +1,617 @@
 <?xml version='1.0' encoding='utf-8'?>
-<testsuite name="Unreal Automation" tests="49" failures="0" errors="0" skipped="0" time="18.455535">
-  <testcase classname="Plugin.SmokeTest.HorizonUI" name="Plugin.SmokeTest.HorizonUI.EnumValidation" time="0.002041" />
-  <testcase classname="Plugin.SmokeTest.HorizonUI" name="Plugin.SmokeTest.HorizonUI.ModuleLoad" time="0.002234" />
-  <testcase classname="Plugin.SmokeTest.HorizonUI" name="Plugin.SmokeTest.HorizonUI.StructInstantiation" time="0.002114" />
-  <testcase classname="Plugin.SmokeTest.HorizonUI" name="Plugin.SmokeTest.HorizonUI.Success" time="0.001396" />
-  <testcase classname="Plugin.UnitTests.HorizonUI.Runtime" name="Plugin.UnitTests.HorizonUI.Runtime.BlueprintClassPath" time="0.001480" />
-  <testcase classname="Plugin.UnitTests.HorizonUI.Runtime" name="Plugin.UnitTests.HorizonUI.Runtime.DialogueSpaceDecorator" time="0.002420" />
-  <testcase classname="Plugin.UnitTests.HorizonUI.Runtime" name="Plugin.UnitTests.HorizonUI.Runtime.DialogueTagQuery" time="0.001441" />
-  <testcase classname="Plugin.UnitTests.HorizonUI.Runtime" name="Plugin.UnitTests.HorizonUI.Runtime.MultiToggleState" time="0.001888" />
-  <testcase classname="Plugin.UnitTests.HorizonUI.Runtime" name="Plugin.UnitTests.HorizonUI.Runtime.StringSearch" time="0.001398" />
-  <testcase classname="Plugin.UnitTests.HorizonUI.Runtime" name="Plugin.UnitTests.HorizonUI.Runtime.WrapClassification" time="0.001423" />
-  <testcase classname="Plugin.UnitTests.HorizonUI" name="Plugin.UnitTests.HorizonUI.BlinkingCursor" time="0.001863" />
-  <testcase classname="Plugin.UnitTests.HorizonUI" name="Plugin.UnitTests.HorizonUI.DialogueBlock" time="0.001432" />
-  <testcase classname="Plugin.UnitTests.HorizonUI" name="Plugin.UnitTests.HorizonUI.DialogueLine" time="0.001407" />
-  <testcase classname="Plugin.UnitTests.HorizonUI" name="Plugin.UnitTests.HorizonUI.DialoguePage" time="0.001410" />
-  <testcase classname="Plugin.UnitTests.HorizonUI" name="Plugin.UnitTests.HorizonUI.DialogueSegment" time="0.001482" />
-  <testcase classname="Plugin.UnitTests.HorizonUI" name="Plugin.UnitTests.HorizonUI.TextOverflow" time="0.001562" />
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow" time="0.710223">
+<testsuite name="Unreal Automation" tests="58" failures="5" errors="0" skipped="0" time="37.346313">
+  <testcase classname="Plugin.Integration.HorizonUI" name="Plugin.Integration.HorizonUI.ArkQuickStart" time="0.004062">
+    <system-out>[Info] Skipped. Run /Game/Showcase/ArkTerminal -ArkView=dialogue for the first choice.</system-out>
+  </testcase>
+  <testcase classname="Plugin.Integration.HorizonUI" name="Plugin.Integration.HorizonUI.FlipbookSeek" time="0.005569">
+    <system-out>[Info] Paused seek frame=1 time=0.5000 UV min=(0.0625,0.0833) to (0.3958,0.0781)</system-out>
+  </testcase>
+  <testcase classname="Plugin.Integration.HorizonUI" name="Plugin.Integration.HorizonUI.TileViewNavigation" time="0.028652">
+    <system-out>[Info] phase=rebuild policy=1 offset=0.000 requested=-1 selected=-1 focus=0 tick=0 visible=6
+[Info] phase=middle policy=1 offset=30.000 requested=-1 selected=-1 focus=0 tick=0 visible=6
+[Info] phase=appearance policy=1 offset=30.000 requested=-1 selected=-1 focus=0 tick=0 visible=6
+[Info] phase=navigate policy=1 offset=75.625 requested=79 selected=79 focus=1 tick=0 visible=6
+[Info] phase=navigate policy=1 offset=0.000 requested=1 selected=1 focus=1 tick=0 visible=6
+[Info] phase=navigate policy=1 offset=75.625 requested=79 selected=79 focus=1 tick=0 visible=6
+[Info] phase=invalid policy=1 offset=75.625 requested=1000 selected=79 focus=1 tick=0 visible=6
+[Info] phase=delete-last policy=1 offset=75.625 requested=79 selected=78 focus=1 tick=0 visible=5
+[Info] phase=clear policy=1 offset=0.000 requested=2 selected=-1 focus=0 tick=0 visible=5
+[Info] phase=rebuild policy=2 offset=74.438 requested=-1 selected=-1 focus=0 tick=0 visible=6
+[Info] phase=middle policy=2 offset=30.000 requested=-1 selected=-1 focus=0 tick=0 visible=6
+[Info] phase=appearance policy=2 offset=30.000 requested=-1 selected=-1 focus=0 tick=0 visible=6
+[Info] phase=navigate policy=2 offset=75.625 requested=79 selected=79 focus=1 tick=0 visible=6
+[Info] phase=navigate policy=2 offset=0.000 requested=1 selected=1 focus=1 tick=0 visible=6
+[Info] phase=navigate policy=2 offset=75.625 requested=79 selected=79 focus=1 tick=0 visible=6
+[Info] phase=invalid policy=2 offset=75.625 requested=1000 selected=79 focus=1 tick=0 visible=6
+[Info] phase=delete-last policy=2 offset=75.625 requested=79 selected=78 focus=1 tick=0 visible=5
+[Info] phase=clear policy=2 offset=0.000 requested=2 selected=-1 focus=0 tick=0 visible=5</system-out>
+  </testcase>
+  <testcase classname="Plugin.SmokeTest.HorizonUI" name="Plugin.SmokeTest.HorizonUI.EnumValidation" time="0.003095" />
+  <testcase classname="Plugin.SmokeTest.HorizonUI" name="Plugin.SmokeTest.HorizonUI.ModuleLoad" time="0.002487" />
+  <testcase classname="Plugin.SmokeTest.HorizonUI" name="Plugin.SmokeTest.HorizonUI.StructInstantiation" time="0.002434" />
+  <testcase classname="Plugin.SmokeTest.HorizonUI" name="Plugin.SmokeTest.HorizonUI.Success" time="0.002692" />
+  <testcase classname="Plugin.UnitTests.HorizonUI.Demo" name="Plugin.UnitTests.HorizonUI.Demo.ReadmeMarkup" time="0.006592" />
+  <testcase classname="Plugin.UnitTests.HorizonUI.Runtime" name="Plugin.UnitTests.HorizonUI.Runtime.BlueprintClassPath" time="0.002979" />
+  <testcase classname="Plugin.UnitTests.HorizonUI.Runtime" name="Plugin.UnitTests.HorizonUI.Runtime.ButtonLifecycle" time="0.005555">
+    <system-out>[Info] cycle=1 pressed=1 released=1 clicked=1 hovered=1 unhovered=1
+[Info] cycle=2 pressed=2 released=2 clicked=2 hovered=2 unhovered=2
+[Info] cycle=3 pressed=3 released=3 clicked=3 hovered=3 unhovered=3
+[Info] cycle=4 pressed=4 released=4 clicked=4 hovered=4 unhovered=4
+[Info] cycle=5 pressed=5 released=5 clicked=5 hovered=5 unhovered=5
+[Info] cycle=6 pressed=6 released=6 clicked=6 hovered=6 unhovered=6
+[Info] cycle=7 pressed=7 released=7 clicked=7 hovered=7 unhovered=7
+[Info] cycle=8 pressed=8 released=8 clicked=8 hovered=8 unhovered=8
+[Info] cycle=9 pressed=9 released=9 clicked=9 hovered=9 unhovered=9
+[Info] cycle=10 pressed=10 released=10 clicked=10 hovered=10 unhovered=10
+[Info] key=Enter activations=1
+[Info] key=Gamepad_FaceButton_Bottom activations=1</system-out>
+  </testcase>
+  <testcase classname="Plugin.UnitTests.HorizonUI.Runtime" name="Plugin.UnitTests.HorizonUI.Runtime.DialogueSegmentSpacing" time="0.059913">
+    <system-out>[Info] case=0 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=0.000 '']
+[Info] case=0 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=367.000 'Oh, I'm so sorry I've been '] [2:0 x=30.000 w=125.000 'missing.'] [2:1 x=155.000 w=0.000 '']
+[Info] case=0 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=367.000 'Oh, I'm so sorry I've been '] [2:0 x=30.000 w=125.000 'missing.'] [2:1 x=155.000 w=0.000 '']
+[Info] case=0 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=0.000 '']
+[Info] case=1 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=100.000 'Oh, I'm'] [0:2 x=585.000 w=384.000 'so sorry I've been missing.'] [0:3 x=969.000 w=0.000 '']
+[Info] case=1 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=259.000 'so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=0.000 '']
+[Info] case=1 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=259.000 'so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=0.000 '']
+[Info] case=1 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=100.000 'Oh, I'm'] [0:2 x=585.000 w=384.000 'so sorry I've been missing.'] [0:3 x=969.000 w=0.000 '']
+[Info] case=2 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=384.000 'so sorry I've been missing.'] [0:3 x=977.000 w=0.000 '']
+[Info] case=2 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=259.000 'so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=0.000 '']
+[Info] case=2 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=259.000 'so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=0.000 '']
+[Info] case=2 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=384.000 'so sorry I've been missing.'] [0:3 x=977.000 w=0.000 '']
+[Info] case=3 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=100.000 'Oh, I'm'] [0:3 x=585.000 w=384.000 'so sorry I've been missing.'] [0:4 x=969.000 w=0.000 '']
+[Info] case=3 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']
+[Info] case=3 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']
+[Info] case=3 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=100.000 'Oh, I'm'] [0:3 x=585.000 w=384.000 'so sorry I've been missing.'] [0:4 x=969.000 w=0.000 '']
+[Info] case=4 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']
+[Info] case=4 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']
+[Info] case=4 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']
+[Info] case=4 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']
+[Info] case=5 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']
+[Info] case=5 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']
+[Info] case=5 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']
+[Info] case=5 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']
+[Info] case=0 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=8.000 ' ']
+[Info] case=0 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=367.000 'Oh, I'm so sorry I've been '] [2:0 x=30.000 w=125.000 'missing.'] [2:1 x=155.000 w=8.000 ' ']
+[Info] case=0 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=367.000 'Oh, I'm so sorry I've been '] [2:0 x=30.000 w=125.000 'missing.'] [2:1 x=155.000 w=8.000 ' ']
+[Info] case=0 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=8.000 ' ']
+[Info] case=1 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=985.000 w=8.000 ' ']
+[Info] case=1 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=267.000 ' so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=8.000 ' ']
+[Info] case=1 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=267.000 ' so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=8.000 ' ']
+[Info] case=1 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=985.000 w=8.000 ' ']
+[Info] case=2 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=116.000 '  Oh, I'm'] [0:2 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:3 x=30.000 w=0.000 '']
+[Info] case=2 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=108.000 ' Oh, I'm'] [1:2 x=138.000 w=267.000 ' so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=8.000 ' ']
+[Info] case=2 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=108.000 ' Oh, I'm'] [1:2 x=138.000 w=267.000 ' so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=8.000 ' ']
+[Info] case=2 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=116.000 '  Oh, I'm'] [0:2 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:3 x=30.000 w=0.000 '']
+[Info] case=3 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=985.000 w=8.000 ' ']
+[Info] case=3 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']
+[Info] case=3 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']
+[Info] case=3 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=985.000 w=8.000 ' ']
+[Info] case=4 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:4 x=30.000 w=0.000 '']
+[Info] case=4 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']
+[Info] case=4 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']
+[Info] case=4 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:4 x=30.000 w=0.000 '']
+[Info] case=5 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:4 x=30.000 w=0.000 '']
+[Info] case=5 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']
+[Info] case=5 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']
+[Info] case=5 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:4 x=30.000 w=0.000 '']
+[Info] case=0 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=0.000 '']
+[Info] case=0 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=455.000 ' Oh, I'm so sorry I've been missi'] [2:0 x=30.000 w=45.000 'ng.'] [2:1 x=75.000 w=0.000 '']
+[Info] case=0 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=455.000 ' Oh, I'm so sorry I've been missi'] [2:0 x=30.000 w=45.000 'ng.'] [2:1 x=75.000 w=0.000 '']
+[Info] case=0 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=0.000 '']
+[Info] case=1 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=100.000 'Oh, I'm'] [0:2 x=585.000 w=384.000 'so sorry I've been missing.'] [0:3 x=969.000 w=0.000 '']
+[Info] case=1 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=22.000 'O'] [1:1 x=30.000 w=78.000 'h, I'm'] [1:2 x=108.000 w=375.000 'so sorry I've been missing'] [2:2 x=30.000 w=9.000 '.'] [2:3 x=39.000 w=0.000 '']
+[Info] case=1 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=22.000 'O'] [1:1 x=30.000 w=78.000 'h, I'm'] [1:2 x=108.000 w=375.000 'so sorry I've been missing'] [2:2 x=30.000 w=9.000 '.'] [2:3 x=39.000 w=0.000 '']
+[Info] case=1 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=100.000 'Oh, I'm'] [0:2 x=585.000 w=384.000 'so sorry I've been missing.'] [0:3 x=969.000 w=0.000 '']
+[Info] case=2 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=384.000 'so sorry I've been missing.'] [0:3 x=977.000 w=0.000 '']
+[Info] case=2 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=357.000 'so sorry I've been missin'] [2:2 x=30.000 w=27.000 'g.'] [2:3 x=57.000 w=0.000 '']
+[Info] case=2 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=357.000 'so sorry I've been missin'] [2:2 x=30.000 w=27.000 'g.'] [2:3 x=57.000 w=0.000 '']
+[Info] case=2 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=384.000 'so sorry I've been missing.'] [0:3 x=977.000 w=0.000 '']
+[Info] case=3 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=100.000 'Oh, I'm'] [0:3 x=585.000 w=384.000 'so sorry I've been missing.'] [0:4 x=969.000 w=0.000 '']
+[Info] case=3 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=22.000 'O'] [1:2 x=30.000 w=78.000 'h, I'm'] [1:3 x=108.000 w=375.000 'so sorry I've been missing'] [2:3 x=30.000 w=9.000 '.'] [2:4 x=39.000 w=0.000 '']
+[Info] case=3 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=22.000 'O'] [1:2 x=30.000 w=78.000 'h, I'm'] [1:3 x=108.000 w=375.000 'so sorry I've been missing'] [2:3 x=30.000 w=9.000 '.'] [2:4 x=39.000 w=0.000 '']
+[Info] case=3 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=100.000 'Oh, I'm'] [0:3 x=585.000 w=384.000 'so sorry I've been missing.'] [0:4 x=969.000 w=0.000 '']
+[Info] case=4 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']
+[Info] case=4 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=357.000 'so sorry I've been missin'] [2:3 x=30.000 w=27.000 'g.'] [2:4 x=57.000 w=0.000 '']
+[Info] case=4 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=357.000 'so sorry I've been missin'] [2:3 x=30.000 w=27.000 'g.'] [2:4 x=57.000 w=0.000 '']
+[Info] case=4 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']
+[Info] case=5 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']
+[Info] case=5 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=357.000 'so sorry I've been missin'] [2:3 x=30.000 w=27.000 'g.'] [2:4 x=57.000 w=0.000 '']
+[Info] case=5 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=357.000 'so sorry I've been missin'] [2:3 x=30.000 w=27.000 'g.'] [2:4 x=57.000 w=0.000 '']
+[Info] case=5 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']
+[Info] case=0 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=8.000 ' ']
+[Info] case=0 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=455.000 ' Oh, I'm so sorry I've been missi'] [2:0 x=30.000 w=45.000 'ng.'] [2:1 x=75.000 w=8.000 ' ']
+[Info] case=0 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=455.000 ' Oh, I'm so sorry I've been missi'] [2:0 x=30.000 w=45.000 'ng.'] [2:1 x=75.000 w=8.000 ' ']
+[Info] case=0 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=8.000 ' ']
+[Info] case=1 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=985.000 w=8.000 ' ']
+[Info] case=1 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=347.000 ' so sorry I've been missi'] [2:2 x=30.000 w=45.000 'ng.'] [2:3 x=75.000 w=8.000 ' ']
+[Info] case=1 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=347.000 ' so sorry I've been missi'] [2:2 x=30.000 w=45.000 'ng.'] [2:3 x=75.000 w=8.000 ' ']
+[Info] case=1 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=985.000 w=8.000 ' ']
+[Info] case=2 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=116.000 '  Oh, I'm'] [0:2 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=993.000 w=8.000 ' '] [1:3 x=30.000 w=0.000 '']
+[Info] case=2 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=108.000 ' Oh, I'm'] [1:2 x=138.000 w=347.000 ' so sorry I've been missi'] [2:2 x=30.000 w=45.000 'ng.'] [2:3 x=75.000 w=8.000 ' ']
+[Info] case=2 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=108.000 ' Oh, I'm'] [1:2 x=138.000 w=347.000 ' so sorry I've been missi'] [2:2 x=30.000 w=45.000 'ng.'] [2:3 x=75.000 w=8.000 ' ']
+[Info] case=2 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=116.000 '  Oh, I'm'] [0:2 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=993.000 w=8.000 ' '] [1:3 x=30.000 w=0.000 '']
+[Info] case=3 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=985.000 w=8.000 ' ']
+[Info] case=3 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']
+[Info] case=3 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']
+[Info] case=3 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=985.000 w=8.000 ' ']
+[Info] case=4 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=993.000 w=8.000 ' '] [1:4 x=30.000 w=0.000 '']
+[Info] case=4 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']
+[Info] case=4 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']
+[Info] case=4 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=993.000 w=8.000 ' '] [1:4 x=30.000 w=0.000 '']
+[Info] case=5 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=993.000 w=8.000 ' '] [1:4 x=30.000 w=0.000 '']
+[Info] case=5 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']
+[Info] case=5 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']
+[Info] case=5 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=993.000 w=8.000 ' '] [1:4 x=30.000 w=0.000 '']
+[Info] layout=SizeBox dpi=0.75 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293]
+[Info] layout=Canvas dpi=0.75 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293]
+[Info] layout=ScaleBox dpi=0.75 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293] [x=744.750 y=7.500 leading=6 width=6]
+[Info] layout=SizeBox dpi=1.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392]
+[Info] layout=Canvas dpi=1.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392]
+[Info] layout=ScaleBox dpi=1.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392] [x=993.000 y=10.000 leading=8 width=8]
+[Info] layout=SizeBox dpi=1.25 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493]
+[Info] layout=Canvas dpi=1.25 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493]
+[Info] layout=ScaleBox dpi=1.25 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493] [x=1241.250 y=12.500 leading=10 width=10]
+[Info] layout=SizeBox dpi=1.50 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587]
+[Info] layout=Canvas dpi=1.50 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587]
+[Info] layout=ScaleBox dpi=1.50 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587] [x=1489.500 y=15.000 leading=12 width=12]
+[Info] layout=SizeBox dpi=2.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781]
+[Info] layout=Canvas dpi=2.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781]
+[Info] layout=ScaleBox dpi=2.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781] [x=1986.000 y=20.000 leading=16 width=16]
+[Info] layout=SizeBox dpi=0.75 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293] [x=744.750 y=7.500 leading=6 width=6]
+[Info] layout=Canvas dpi=0.75 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293] [x=744.750 y=7.500 leading=6 width=6]
+[Info] layout=ScaleBox dpi=0.75 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293] [x=744.750 y=7.500 leading=6 width=6]
+[Info] layout=SizeBox dpi=1.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392] [x=993.000 y=10.000 leading=8 width=8]
+[Info] layout=Canvas dpi=1.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392] [x=993.000 y=10.000 leading=8 width=8]
+[Info] layout=ScaleBox dpi=1.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392] [x=993.000 y=10.000 leading=8 width=8]
+[Info] layout=SizeBox dpi=1.25 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493] [x=1241.250 y=12.500 leading=10 width=10]
+[Info] layout=Canvas dpi=1.25 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493] [x=1241.250 y=12.500 leading=10 width=10]
+[Info] layout=ScaleBox dpi=1.25 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493] [x=1241.250 y=12.500 leading=10 width=10]
+[Info] layout=SizeBox dpi=1.50 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587] [x=1489.500 y=15.000 leading=12 width=12]
+[Info] layout=Canvas dpi=1.50 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587] [x=1489.500 y=15.000 leading=12 width=12]
+[Info] layout=ScaleBox dpi=1.50 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587] [x=1489.500 y=15.000 leading=12 width=12]
+[Info] layout=SizeBox dpi=2.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781] [x=1986.000 y=20.000 leading=16 width=16]
+[Info] layout=Canvas dpi=2.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781] [x=1986.000 y=20.000 leading=16 width=16]
+[Info] layout=ScaleBox dpi=2.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781] [x=1986.000 y=20.000 leading=16 width=16]</system-out>
+  </testcase>
+  <testcase classname="Plugin.UnitTests.HorizonUI.Runtime" name="Plugin.UnitTests.HorizonUI.Runtime.DialogueSpaceDecorator" time="0.003928" />
+  <testcase classname="Plugin.UnitTests.HorizonUI.Runtime" name="Plugin.UnitTests.HorizonUI.Runtime.DialogueTagQuery" time="0.002800" />
+  <testcase classname="Plugin.UnitTests.HorizonUI.Runtime" name="Plugin.UnitTests.HorizonUI.Runtime.DialogueTiming" time="0.019431">
+    <system-out>[Info] FPS=30 seconds=10 index=370 events=300
+[Info] FPS=60 seconds=10 index=370 events=370
+[Info] FPS=75 seconds=10 index=370 events=370
+[Info] FPS=120 seconds=10 index=370 events=370
+[Info] FPS=144 seconds=10 index=370 events=370</system-out>
+  </testcase>
+  <testcase classname="Plugin.UnitTests.HorizonUI.Runtime" name="Plugin.UnitTests.HorizonUI.Runtime.FlipbookTiming" time="0.002684">
+    <system-out>[Info] FPS=30 time=0.250000 loop=3 frame=0 starts=4 finishes=0
+[Info] FPS=60 time=0.250000 loop=3 frame=0 starts=4 finishes=0
+[Info] FPS=120 time=0.250000 loop=3 frame=0 starts=4 finishes=0</system-out>
+  </testcase>
+  <testcase classname="Plugin.UnitTests.HorizonUI.Runtime" name="Plugin.UnitTests.HorizonUI.Runtime.MultiToggleState" time="0.003903" />
+  <testcase classname="Plugin.UnitTests.HorizonUI.Runtime" name="Plugin.UnitTests.HorizonUI.Runtime.StringSearch" time="0.001884" />
+  <testcase classname="Plugin.UnitTests.HorizonUI.Runtime" name="Plugin.UnitTests.HorizonUI.Runtime.TileViewSelection" time="0.002515" />
+  <testcase classname="Plugin.UnitTests.HorizonUI.Runtime" name="Plugin.UnitTests.HorizonUI.Runtime.WrapClassification" time="0.002674" />
+  <testcase classname="Plugin.UnitTests.HorizonUI" name="Plugin.UnitTests.HorizonUI.BlinkingCursor" time="0.002714" />
+  <testcase classname="Plugin.UnitTests.HorizonUI" name="Plugin.UnitTests.HorizonUI.DialogueBlock" time="0.002596" />
+  <testcase classname="Plugin.UnitTests.HorizonUI" name="Plugin.UnitTests.HorizonUI.DialogueLine" time="0.005724" />
+  <testcase classname="Plugin.UnitTests.HorizonUI" name="Plugin.UnitTests.HorizonUI.DialoguePage" time="0.002625" />
+  <testcase classname="Plugin.UnitTests.HorizonUI" name="Plugin.UnitTests.HorizonUI.DialogueSegment" time="0.004084" />
+  <testcase classname="Plugin.UnitTests.HorizonUI" name="Plugin.UnitTests.HorizonUI.TextOverflow" time="0.002927" />
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow" time="1.319279">
     <system-out>[Info] Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_DynamicSizeBox" time="0.479442">
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_DynamicSizeBox" time="1.118229">
     <system-out>[Info] Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_DynamicSizeBox' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent" time="0.966208">
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent" time="1.802076">
     <system-out>[Info] Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD" time="0.384854">
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD" time="0.683381">
     <system-out>[Info] Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot" time="0.397905">
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot" time="0.698666">
     <system-out>[Info] Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_WBP_RadioButtonMain" time="0.411227">
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_WBP_RadioButtonMain" time="0.797629">
     <system-out>[Info] Screenshot 'UIScreenshotTestMap/BP_FunctionalUIScreenshotTest_WBP_RadioButtonMain' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_AutoPageLine" time="0.673227">
-    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_AutoPageLine' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</system-out>
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_AutoPageLine" time="1.546123">
+    <failure message="Unreal test status: failed">[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Error] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_AutoPageLine' test failed, Screenshots were different!  Global Difference = 0.001048, Max Local Difference = 0.077787
+[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log</failure>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_AutopagePadding" time="0.564589">
-    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_AutopagePadding' was similar!  Global Difference = 0.001184, Max Local Difference = 0.056086</system-out>
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_AutopagePadding" time="1.506138">
+    <failure message="Unreal test status: failed">[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Error] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_AutopagePadding' test failed, Screenshots were different!  Global Difference = 0.007457, Max Local Difference = 0.101852
+[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log</failure>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_EdgeCaseTest" time="0.518001">
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_EdgeCaseTest" time="1.075717">
     <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_EdgeCaseTest' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment" time="0.273209">
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment" time="0.532175">
     <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto01_Simple" time="0.386337">
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto01_Simple" time="0.714218">
     <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto01_Simple' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto02_RichTextSimple" time="0.523251">
-    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple' was similar!  Global Difference = 0.005676, Max Local Difference = 0.127942</system-out>
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto02_RichTextSimple" time="0.929226">
+    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple' was similar!  Global Difference = 0.001890, Max Local Difference = 0.094522</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto03_RichTextFont" time="0.524738">
-    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto03_RichTextFont' was similar!  Global Difference = 0.000081, Max Local Difference = 0.008054</system-out>
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto03_RichTextFont" time="0.969730">
+    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto03_RichTextFont' was similar!  Global Difference = 0.001617, Max Local Difference = 0.059172</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto04_RichTextPadding" time="0.271562">
-    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding' was similar!  Global Difference = 0.000594, Max Local Difference = 0.059365</system-out>
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto04_RichTextPadding" time="0.507092">
+    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding' was similar!  Global Difference = 0.000623, Max Local Difference = 0.062307</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter" time="0.277633">
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter" time="0.503910">
     <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto06_EventTrigger" time="1.206956">
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto06_EventTrigger" time="2.440176">
     <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto06_EventTrigger' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto07_OverflowWarp" time="0.290270">
-    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp' was similar!  Global Difference = 0.005639, Max Local Difference = 0.111834</system-out>
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto07_OverflowWarp" time="0.621803">
+    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp' was similar!  Global Difference = 0.005994, Max Local Difference = 0.112172</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto08_HyperText" time="0.537525">
-    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText' was similar!  Global Difference = 0.000201, Max Local Difference = 0.020062</system-out>
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto08_HyperText" time="1.031576">
+    <failure message="Unreal test status: failed">[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Error] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText' test failed, Screenshots were different!  Global Difference = 0.009236, Max Local Difference = 0.262153
+[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log</failure>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto09_Sound" time="1.662532">
-    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound' was similar!  Global Difference = 0.000554, Max Local Difference = 0.042872</system-out>
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto09_Sound" time="4.092914">
+    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound' was similar!  Global Difference = 0.000520, Max Local Difference = 0.039931</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto10_StyleInfo" time="0.688263">
-    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto10_StyleInfo' was similar!  Global Difference = 0.005338, Max Local Difference = 0.196422</system-out>
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto10_StyleInfo" time="1.230117">
+    <failure message="Unreal test status: failed">[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogStreaming: FlushAsyncLoading(96): 1 QueuedPackages, 0 AsyncPackages | Context: log
+[Info] LogSlate: Synchronously lazy loading font file '../../../Engine/Content/EngineFonts/Faces/DroidSansMono.ufont' with subface index 0 in Game thread. | Context: log
+[Info] LogSlate: Took 0.001179 seconds to synchronously load lazily loaded font '../../../Engine/Content/EngineFonts/Faces/DroidSansMono.ufont' (77K) on Game thread. | Context: log
+[Info] LogSlate: Freetype font face in memory successfully created with synchronously loaded cooked font file '../../../Engine/Content/EngineFonts/Faces/DroidSansMono.ufont' subface 0 in Game thread. | Context: log
+[Info] LogSlate: Font face '../../../Engine/Content/EngineFonts/Faces/DroidSansMono.ufont' subface index 0 successfully added to font face map in Game thread. | Context: log
+[Error] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto10_StyleInfo' test failed, Screenshots were different!  Global Difference = 0.026502, Max Local Difference = 0.362944
+[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log</failure>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto11_AutoPage" time="1.383837">
-    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto11_AutoPage' was similar!  Global Difference = 0.001731, Max Local Difference = 0.112799</system-out>
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto11_AutoPage" time="2.471920">
+    <failure message="Unreal test status: failed">[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Error] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto11_AutoPage' test failed, Screenshots were different!  Global Difference = 0.052076, Max Local Difference = 0.371287
+[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log</failure>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto12_AutoPage_Long" time="1.027917">
-    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto12_AutoPage_Long' was similar!  Global Difference = 0.001707, Max Local Difference = 0.170621</system-out>
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto12_AutoPage_Long" time="1.967164">
+    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto12_AutoPage_Long' was similar!  Global Difference = 0.003620, Max Local Difference = 0.319878</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto13_Justification" time="0.535307">
-    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto13_Justification' was similar!  Global Difference = 0.001032, Max Local Difference = 0.034385</system-out>
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto13_Justification" time="0.895368">
+    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto13_Justification' was similar!  Global Difference = 0.008297, Max Local Difference = 0.104745</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto14_SpriteSheet" time="0.558058">
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto14_SpriteSheet" time="1.068300">
     <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto14_SpriteSheet' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox" time="0.386646">
-    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox' was similar!  Global Difference = 0.000095, Max Local Difference = 0.009549</system-out>
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox" time="0.615973">
+    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox' was similar!  Global Difference = 0.003412, Max Local Difference = 0.115548</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto16_RubyText" time="0.536842">
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto16_RubyText" time="0.755534">
     <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto16_RubyText' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto17_Decorator" time="0.982485">
-    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</system-out>
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto17_Decorator" time="1.449745">
+    <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator' was similar!  Global Difference = 0.002031, Max Local Difference = 0.066985</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto18_NewPageTag" time="0.515700">
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto18_NewPageTag" time="0.843242">
     <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto18_NewPageTag' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto20_Binlker" time="0.554487">
+  <testcase classname="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap" name="Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto20_Binlker" time="0.946283">
     <system-out>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto20_Binlker' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</system-out>
   </testcase>
-  <testcase classname="Project.Functional Tests.Tests.Rendering.GPUSort" name="Project.Functional Tests.Tests.Rendering.GPUSort.Empty" time="0.001165" />
-  <testcase classname="Project.Functional Tests.Tests.Rendering.GPUSort" name="Project.Functional Tests.Tests.Rendering.GPUSort.IndirectDispatch" time="0.098775" />
-  <testcase classname="Project.Functional Tests.Tests.Rendering.GPUSort" name="Project.Functional Tests.Tests.Rendering.GPUSort.Large" time="0.093954" />
-  <testcase classname="Project.Functional Tests.Tests.Rendering.GPUSort" name="Project.Functional Tests.Tests.Rendering.GPUSort.Small" time="0.005417" />
+  <testcase classname="Project.Functional Tests.Tests.Rendering.GPUSort" name="Project.Functional Tests.Tests.Rendering.GPUSort.Empty" time="0.002018" />
+  <testcase classname="Project.Functional Tests.Tests.Rendering.GPUSort" name="Project.Functional Tests.Tests.Rendering.GPUSort.IndirectDispatch" time="0.936532" />
+  <testcase classname="Project.Functional Tests.Tests.Rendering.GPUSort" name="Project.Functional Tests.Tests.Rendering.GPUSort.Large" time="1.074658" />
+  <testcase classname="Project.Functional Tests.Tests.Rendering.GPUSort" name="Project.Functional Tests.Tests.Rendering.GPUSort.Small" time="0.014881" />
 </testsuite>

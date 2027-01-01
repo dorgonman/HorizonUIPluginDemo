@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>UDemoDialogueMsgReplaceDecorator Coverage</title>
+  <title>UDemoDialogueInputIconDecorator Coverage</title>
   <style>
 :root {
   color-scheme: light dark;
@@ -310,19 +310,19 @@ tbody tr:hover td {
     <header class="hero">
       <div>
         <p class="eyebrow">Kano C++ Test Reports</p>
-        <h1>UDemoDialogueMsgReplaceDecorator</h1>
-        <p>Source/HorizonUIPluginDemo/Private/Decorator/DemoDialogueMsgReplaceDecorator.cpp · Per-file coverage drilldown with source embedded at report generation time when resolvable.</p>
+        <h1>UDemoDialogueInputIconDecorator</h1>
+        <p>Source/HorizonUIPluginDemo/Private/Decorator/DemoDialogueInputIconDecorator.cpp · Per-file coverage drilldown with source embedded at report generation time when resolvable.</p>
       </div>
-      <div class="chip-row"><span class="chip">Line: 100.00%</span></div>
+      <div class="chip-row"><span class="chip">Line: 58.33%</span></div>
     </header>
     
-<nav class="breadcrumbs"><a href="../index.html">Coverage</a><span class="sep">/</span><a href="../modules/source-horizonuiplugindemo-private-2344703870aa.html">Source/HorizonUIPluginDemo/Private</a><span class="sep">/</span><span>UDemoDialogueMsgReplaceDecorator</span></nav>
-<div class="last-mod"><span>Last modified by <strong>dorgon.chang</strong> on 2022-04-16 · <a href="http[redacted-path]" target="_blank" rel="noopener">14381f7</a></span><span class="last-mod-summary"> — [Demo] Implement SpaceDecorator and MsgReplace using CurveTable</span></div>
+<nav class="breadcrumbs"><a href="../index.html">Coverage</a><span class="sep">/</span><a href="../modules/source-horizonuiplugindemo-private-2344703870aa.html">Source/HorizonUIPluginDemo/Private</a><span class="sep">/</span><span>UDemoDialogueInputIconDecorator</span></nav>
+<div class="last-mod"><span>Last modified by <strong>dorgon chang</strong> on 2023-05-11 · <a href="http[redacted-path]" target="_blank" rel="noopener">aa1093a</a></span><span class="last-mod-summary"> — Merged PR 225: Upgrade to 5.2</span></div>
 <section class="section">
   <h2>File overview</h2>
   <div class="card-grid">
     <div class="card"><span class="label">Module</span><div class="value compact">Source/HorizonUIPluginDemo/Private</div></div>
-    <div class="card"><span class="label">Line coverage</span><div class="value metric-good">100.00%</div></div>
+    <div class="card"><span class="label">Line coverage</span><div class="value metric-bad">58.33%</div></div>
     
   </div>
 </section>
@@ -350,304 +350,324 @@ tbody tr:hover td {
   <td>4</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
-  <td><pre>#include &quot;Decorator/DemoDialogueMsgReplaceDecorator.h&quot;</pre></td>
+  <td><pre>#include &quot;Decorator/DemoDialogueInputIconDecorator.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>5</td>
   <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>#include &quot;Engine/CurveTable.h&quot;</pre></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>#include &quot;Framework/Application/SlateApplication.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>6</td>
   <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>#include &quot;Kismet/KismetStringLibrary.h&quot;</pre></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>#include &quot;MyWidgetFunctionLibrary.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>7</td>
   <td class="blame-cell no-blame"></td>
   <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
-  <td><pre></pre></td>
+  <td><pre>#include &quot;Widget/Components/HorizonDialogueMsgTextBlock.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>8</td>
   <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre></pre></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>#include &quot;Components/Image.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>9</td>
   <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>bool UDemoDialogueMsgReplaceDecorator::BuildSegment_Implementation(UHorizonDialogueMsgTextBlock* InMsgTextBlock,</pre></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>#include &quot;PaperSprite.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>10</td>
   <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>	int32 InCurrentSegInfoIndex, FHorizonDialogueSegmentInfo&amp; InCurrentSegInfo,</pre></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>#include &quot;Components/CanvasPanelSlot.h&quot;</pre></td>
 </tr><tr class="source-neutral">
   <td>11</td>
   <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>	const TArray&lt;FHorizonDialogueSegmentInfo&gt;&amp; SegInfos)</pre></td>
-</tr><tr class="source-covered">
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
   <td>12</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>{</pre></td>
-</tr><tr class="source-covered">
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>bool UDemoDialogueInputIconDecorator::Run_Implementation(UHorizonDialogueMsgTextBlock* InMsgTextBlock,</pre></td>
+</tr><tr class="source-neutral">
   <td>13</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>	bool bResult = false;</pre></td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>	FHorizonDialogueBlockInfo&amp; InDialogueBlockInfo,</pre></td>
 </tr><tr class="source-neutral">
   <td>14</td>
   <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>	FHorizonDialogueSegmentInfo&amp; InSegInfo)</pre></td>
+</tr><tr class="source-covered">
   <td>15</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>	do </pre></td>
-</tr><tr class="source-neutral">
-  <td>16</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-neutral">
-  <td>17</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre></pre></td>
-</tr><tr class="source-covered">
-  <td>18</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>		if (InCurrentSegInfo.EventPayload.IsEmpty()) break;</pre></td>
-</tr><tr class="source-covered">
-  <td>19</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>		if (SearchText.IsEmpty()) break;</pre></td>
-</tr><tr class="source-covered">
-  <td>20</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>		if (CurveTable)</pre></td>
-</tr><tr class="source-neutral">
-  <td>21</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-covered">
-  <td>22</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>			TArray&lt;FString&gt; parameterStrings;</pre></td>
-</tr><tr class="source-covered">
-  <td>23</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>			InCurrentSegInfo.EventPayload.ParseIntoArray(parameterStrings, TEXT(&quot;,&quot;), true);</pre></td>
-</tr><tr class="source-covered">
-  <td>24</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>			if(parameterStrings.Num() &lt; 2) break;</pre></td>
-</tr><tr class="source-neutral">
-  <td>25</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre></pre></td>
-</tr><tr class="source-covered">
-  <td>26</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>			const FName rowName(parameterStrings[0]);</pre></td>
-</tr><tr class="source-covered">
-  <td>27</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>			const float level = FCString::Atof(*parameterStrings[1]);</pre></td>
-</tr><tr class="source-covered">
-  <td>28</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>			float value = 0.0f;</pre></td>
-</tr><tr class="source-covered">
-  <td>29</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>			if (TryFindCurveValue(rowName, level, value))</pre></td>
-</tr><tr class="source-neutral">
-  <td>30</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>			{</pre></td>
-</tr><tr class="source-covered">
-  <td>31</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>				InCurrentSegInfo.Text.ReplaceInline(*SearchText, *FString::SanitizeFloat(value));</pre></td>
-</tr><tr class="source-covered">
-  <td>32</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>				bResult = true;</pre></td>
-</tr><tr class="source-neutral">
-  <td>33</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>			}</pre></td>
-</tr><tr class="source-neutral">
-  <td>34</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>		</pre></td>
-</tr><tr class="source-covered">
-  <td>35</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>36</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>		else</pre></td>
-</tr><tr class="source-neutral">
-  <td>37</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>		{</pre></td>
-</tr><tr class="source-covered">
-  <td>38</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>			InCurrentSegInfo.Text.ReplaceInline(*SearchText, *InCurrentSegInfo.EventPayload);</pre></td>
-</tr><tr class="source-covered">
-  <td>39</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>			bResult = true;</pre></td>
-</tr><tr class="source-neutral">
-  <td>40</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>		}</pre></td>
-</tr><tr class="source-neutral">
-  <td>41</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>	</pre></td>
-</tr><tr class="source-neutral">
-  <td>42</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>43</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>44</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>	} while (0);</pre></td>
-</tr><tr class="source-neutral">
-  <td>45</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre></pre></td>
-</tr><tr class="source-covered">
-  <td>46</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>	return bResult;</pre></td>
-</tr><tr class="source-covered">
-  <td>47</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>}</pre></td>
-</tr><tr class="source-neutral">
-  <td>48</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre></pre></td>
-</tr><tr class="source-neutral">
-  <td>49</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>bool UDemoDialogueMsgReplaceDecorator::TryFindCurveValue(const FName&amp; InRowName, const float InLevel, float&amp; OutValue) const</pre></td>
-</tr><tr class="source-covered">
-  <td>50</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
   <td><pre>{</pre></td>
 </tr><tr class="source-neutral">
-  <td>51</td>
+  <td>16</td>
   <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
   <td><pre>	bool bResult = false;</pre></td>
 </tr><tr class="source-neutral">
-  <td>52</td>
+  <td>17</td>
   <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
   <td><pre></pre></td>
+</tr><tr class="source-covered">
+  <td>18</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>	auto pImage = Cast&lt;UImage&gt;(InDialogueBlockInfo.WidgetWeakPtr.Get());</pre></td>
+</tr><tr class="source-covered">
+  <td>19</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>	if (pImage &amp;&amp; InMsgTextBlock)</pre></td>
 </tr><tr class="source-neutral">
-  <td>53</td>
+  <td>20</td>
   <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>	do </pre></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>	{</pre></td>
+</tr><tr class="source-covered">
+  <td>21</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>		InputIconDataTableRowHandle.RowName = *InSegInfo.EventPayload;</pre></td>
+</tr><tr class="source-covered">
+  <td>22</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>		auto pInputIcon = InputIconDataTableRowHandle.GetRow&lt;FDemoInputImageTableRow&gt;(&quot;&quot;);</pre></td>
+</tr><tr class="source-covered">
+  <td>23</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>		if (pInputIcon)</pre></td>
+</tr><tr class="source-neutral">
+  <td>24</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-neutral">
+  <td>25</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>#if PLATFORM_WINDOWS</pre></td>
+</tr><tr class="source-covered">
+  <td>26</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>			auto genericApplication = FSlateApplication::Get().GetPlatformApplication();</pre></td>
+</tr><tr class="source-covered">
+  <td>27</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>			if (genericApplication.Get() != nullptr &amp;&amp; genericApplication-&gt;IsGamepadAttached())</pre></td>
+</tr><tr class="source-neutral">
+  <td>28</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-covered">
+  <td>29</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>				UMyWidgetFunctionLibrary::SetImage(pImage, pInputIcon-&gt;XBoxController);</pre></td>
+</tr><tr class="source-neutral">
+  <td>30</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>			}</pre></td>
+</tr><tr class="source-neutral">
+  <td>31</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>			else</pre></td>
+</tr><tr class="source-neutral">
+  <td>32</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-covered">
+  <td>33</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>				UMyWidgetFunctionLibrary::SetImage(pImage, pInputIcon-&gt;KeyboardAndMouse);</pre></td>
+</tr><tr class="source-neutral">
+  <td>34</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>			}</pre></td>
+</tr><tr class="source-neutral">
+  <td>35</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-11-16</span><span class="blame-summary">[Game] Fix compile error</span></td>
+  <td><pre>// #elif PLATFORM_XBOXONE</pre></td>
+</tr><tr class="source-neutral">
+  <td>36</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-11-16</span><span class="blame-summary">[Game] Fix compile error</span></td>
+  <td><pre>// 			UMyWidgetFunctionLibrary::SetImage(pImage, pInputIcon-&gt;XBoxController);</pre></td>
+</tr><tr class="source-neutral">
+  <td>37</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>#endif</pre></td>
+</tr><tr class="source-covered">
+  <td>38</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>			if (!InSegInfo.ImageSize.IsSet())</pre></td>
+</tr><tr class="source-neutral">
+  <td>39</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-neutral">
+  <td>40</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon chang</span><span>2023-05-12</span><span class="blame-summary">Merged PR 225: Upgrade to 5.2</span></td>
+  <td><pre>				</pre></td>
+</tr><tr class="source-neutral">
+  <td>41</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon chang</span><span>2023-05-12</span><span class="blame-summary">Merged PR 225: Upgrade to 5.2</span></td>
+  <td><pre>#if UE_VERSION_OLDER_THAN(5,2,0)</pre></td>
+</tr><tr class="source-neutral">
+  <td>42</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>				auto pPaperSprite = Cast&lt;UPaperSprite&gt;(pImage-&gt;Brush.GetResourceObject());</pre></td>
+</tr><tr class="source-neutral">
+  <td>43</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon chang</span><span>2023-05-12</span><span class="blame-summary">Merged PR 225: Upgrade to 5.2</span></td>
+  <td><pre>#else</pre></td>
+</tr><tr class="source-uncovered">
+  <td>44</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon chang</span><span>2023-05-12</span><span class="blame-summary">Merged PR 225: Upgrade to 5.2</span></td>
+  <td><pre>				auto pPaperSprite = Cast&lt;UPaperSprite&gt;(pImage-&gt;GetBrush().GetResourceObject());</pre></td>
+</tr><tr class="source-neutral">
+  <td>45</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon chang</span><span>2023-05-12</span><span class="blame-summary">Merged PR 225: Upgrade to 5.2</span></td>
+  <td><pre>#endif</pre></td>
+</tr><tr class="source-uncovered">
+  <td>46</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>				if (pPaperSprite)</pre></td>
+</tr><tr class="source-neutral">
+  <td>47</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>				{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>48</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>					FSlateAtlasData&amp;&amp; atlasData = pPaperSprite-&gt;GetSlateAtlasData();</pre></td>
+</tr><tr class="source-uncovered">
+  <td>49</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>					UCanvasPanelSlot* canvasPanelSlot = Cast&lt;UCanvasPanelSlot&gt;(pImage-&gt;Slot);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>50</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>					canvasPanelSlot-&gt;SetSize(atlasData.GetSourceDimensions() * IconSizeScale);</pre></td>
+</tr><tr class="source-uncovered">
+  <td>51</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>					auto currentPos = canvasPanelSlot-&gt;GetPosition();</pre></td>
+</tr><tr class="source-uncovered">
+  <td>52</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>					currentPos.Y += IconOffset;</pre></td>
+</tr><tr class="source-uncovered">
+  <td>53</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>					canvasPanelSlot-&gt;SetPosition(currentPos);</pre></td>
 </tr><tr class="source-neutral">
   <td>54</td>
   <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>	{</pre></td>
-</tr><tr class="source-covered">
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>				}</pre></td>
+</tr><tr class="source-neutral">
   <td>55</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>		if(!CurveTable) break;</pre></td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>			}</pre></td>
 </tr><tr class="source-covered">
   <td>56</td>
   <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>		FRealCurve* pRealCurve = CurveTable-&gt;FindCurve(InRowName, FString(TEXT(&quot;&quot;)));</pre></td>
-</tr><tr class="source-covered">
-  <td>57</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>		if (!pRealCurve) break;</pre></td>
-</tr><tr class="source-covered">
-  <td>58</td>
-  <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>		OutValue = pRealCurve-&gt;Eval(InLevel);</pre></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>		}</pre></td>
 </tr><tr class="source-neutral">
-  <td>59</td>
+  <td>57</td>
   <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>		bResult = true;</pre></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>		else</pre></td>
+</tr><tr class="source-neutral">
+  <td>58</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>		{</pre></td>
+</tr><tr class="source-uncovered">
+  <td>59</td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>			if (!InputIconDataTableRowHandle.RowName.IsNone())</pre></td>
 </tr><tr class="source-neutral">
   <td>60</td>
   <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>	} while (0);</pre></td>
-</tr><tr class="source-neutral">
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>			{</pre></td>
+</tr><tr class="source-uncovered">
   <td>61</td>
-  <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
-  <td><pre>	</pre></td>
+  <td class="blame-cell no-blame">0</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>				ensureMsgf(false, TEXT(&quot;oops! Can&#x27;t find inputIcon %s&quot;), *InputIconDataTableRowHandle.RowName.ToString());</pre></td>
 </tr><tr class="source-neutral">
   <td>62</td>
   <td class="blame-cell no-blame"></td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>			}</pre></td>
+</tr><tr class="source-neutral">
+  <td>63</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>		}</pre></td>
+</tr><tr class="source-neutral">
+  <td>64</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>		bResult = true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>65</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
+  <td><pre>	}</pre></td>
+</tr><tr class="source-neutral">
+  <td>66</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
   <td><pre></pre></td>
 </tr><tr class="source-covered">
-  <td>63</td>
+  <td>67</td>
   <td class="blame-cell no-blame">1</td>
-  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2022-04-16</span><span class="blame-summary">[Demo] Implement SpaceDecorator and MsgR</span></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
   <td><pre>	return bResult;</pre></td>
 </tr><tr class="source-covered">
-  <td>64</td>
+  <td>68</td>
   <td class="blame-cell no-blame">1</td>
   <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2020-08-17</span><span class="blame-summary">[New] Implement Decorator Demo for Input</span></td>
   <td><pre>}</pre></td>
@@ -658,8 +678,8 @@ tbody tr:hover td {
 <section class="section">
   <h2>Source lookup</h2>
   <p>Status: <strong>embedded</strong></p>
-  <p>Resolved path hint: <code>E:\jenkins_ws\HorizonPlugin\HorizonUIPluginDemo\Package\Source\HorizonUIPluginDemo\Private\Decorator\DemoDialogueMsgReplaceDecorator.cpp</code></p>
-  <details><summary>Tried paths</summary><ul><li><code>E:\jenkins_ws\HorizonPlugin\HorizonUIPluginDemo\Package\Source\HorizonUIPluginDemo\Private\Decorator\DemoDialogueMsgReplaceDecorator.cpp</code></li></ul></details>
+  <p>Resolved path hint: <code>E:\jenkins_ws\HorizonPlugin\HorizonUIPluginDemo\Package\Source\HorizonUIPluginDemo\Private\Decorator\DemoDialogueInputIconDecorator.cpp</code></p>
+  <details><summary>Tried paths</summary><ul><li><code>E:\jenkins_ws\HorizonPlugin\HorizonUIPluginDemo\Package\Source\HorizonUIPluginDemo\Private\Decorator\DemoDialogueInputIconDecorator.cpp</code></li></ul></details>
 </section>
 <p class="footer"><a href="../index.html">Back to coverage index</a> · <a href="../modules/source-horizonuiplugindemo-private-2344703870aa.html">Back to module</a></p>
 

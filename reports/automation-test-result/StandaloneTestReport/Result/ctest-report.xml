@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<Site BuildName="Windows" BuildStamp="0001.01.01-00.00.00" Generator="UE4_Automation_System" CompilerName="" CompilerVersion="" OSName="Windows" Hostname="PC-TiffanyHo" OSRelease="10" OSVersion="10.0.19045" OSPlatform="Windows" Is64Bits="1" VendorString="Intel64 Family 6 Model 158 Stepping 9, GenuineIntel" VendorID="Intel64 Family 6 Model 158 Stepping 9, GenuineIntel" FamilyID="" ModelID="" ProcessorCacheSize="" NumberOfLogicalCPU="8" NumberOfPhysicalCPU="" TotalVirtualMemory="" TotalPhysicalMemory="" LogicalProcessorsPerPhysical="" ProcessorClockFrequency="">
+<Site BuildName="Windows" BuildStamp="0001.01.01-00.00.00" Generator="UE4_Automation_System" CompilerName="" CompilerVersion="" OSName="Windows" Hostname="dorgon-pc" OSRelease="11" OSVersion="10.0.26300" OSPlatform="Windows" Is64Bits="1" VendorString="AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD" VendorID="AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD" FamilyID="" ModelID="" ProcessorCacheSize="" NumberOfLogicalCPU="32" NumberOfPhysicalCPU="" TotalVirtualMemory="" TotalPhysicalMemory="" LogicalProcessorsPerPhysical="" ProcessorClockFrequency="">
   <Testing>
     <StartDateTime>0001.01.01-00.00.00</StartDateTime>
     <StartTestTime>0</StartTestTime>
@@ -7,15 +7,24 @@
     <EndTestTime>0</EndTestTime>
     <ElapsedMinutes>0.00</ElapsedMinutes>
     <TestList>
+      <Test>Plugin.Integration.HorizonUI.ArkQuickStart</Test>
+      <Test>Plugin.Integration.HorizonUI.FlipbookSeek</Test>
+      <Test>Plugin.Integration.HorizonUI.TileViewNavigation</Test>
       <Test>Plugin.SmokeTest.HorizonUI.EnumValidation</Test>
       <Test>Plugin.SmokeTest.HorizonUI.ModuleLoad</Test>
       <Test>Plugin.SmokeTest.HorizonUI.StructInstantiation</Test>
       <Test>Plugin.SmokeTest.HorizonUI.Success</Test>
+      <Test>Plugin.UnitTests.HorizonUI.Demo.ReadmeMarkup</Test>
       <Test>Plugin.UnitTests.HorizonUI.Runtime.BlueprintClassPath</Test>
+      <Test>Plugin.UnitTests.HorizonUI.Runtime.ButtonLifecycle</Test>
+      <Test>Plugin.UnitTests.HorizonUI.Runtime.DialogueSegmentSpacing</Test>
       <Test>Plugin.UnitTests.HorizonUI.Runtime.DialogueSpaceDecorator</Test>
       <Test>Plugin.UnitTests.HorizonUI.Runtime.DialogueTagQuery</Test>
+      <Test>Plugin.UnitTests.HorizonUI.Runtime.DialogueTiming</Test>
+      <Test>Plugin.UnitTests.HorizonUI.Runtime.FlipbookTiming</Test>
       <Test>Plugin.UnitTests.HorizonUI.Runtime.MultiToggleState</Test>
       <Test>Plugin.UnitTests.HorizonUI.Runtime.StringSearch</Test>
+      <Test>Plugin.UnitTests.HorizonUI.Runtime.TileViewSelection</Test>
       <Test>Plugin.UnitTests.HorizonUI.Runtime.WrapClassification</Test>
       <Test>Plugin.UnitTests.HorizonUI.BlinkingCursor</Test>
       <Test>Plugin.UnitTests.HorizonUI.DialogueBlock</Test>
@@ -58,12 +67,116 @@
       <Test>Project.Functional Tests.Tests.Rendering.GPUSort.Small</Test>
     </TestList>
     <Test Status="passed">
+      <Name>Plugin.Integration.HorizonUI.ArkQuickStart</Name>
+      <Path>ArkQuickStart</Path>
+      <FullName>Plugin.Integration.HorizonUI.ArkQuickStart</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>0.004062402993440628</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value>[Info] Skipped. Run /Game/Showcase/ArkTerminal -ArkView=dialogue for the first choice.</Value>
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>0.004062402993440628</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.Integration.HorizonUI.FlipbookSeek</Name>
+      <Path>FlipbookSeek</Path>
+      <FullName>Plugin.Integration.HorizonUI.FlipbookSeek</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>0.005568999797105789</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value>[Info] Paused seek frame=1 time=0.5000 UV min=(0.0625,0.0833) to (0.3958,0.0781)</Value>
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>0.005568999797105789</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.Integration.HorizonUI.TileViewNavigation</Name>
+      <Path>TileViewNavigation</Path>
+      <FullName>Plugin.Integration.HorizonUI.TileViewNavigation</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>0.02865159884095192</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value>[Info] phase=rebuild policy=1 offset=0.000 requested=-1 selected=-1 focus=0 tick=0 visible=6
+[Info] phase=middle policy=1 offset=30.000 requested=-1 selected=-1 focus=0 tick=0 visible=6
+[Info] phase=appearance policy=1 offset=30.000 requested=-1 selected=-1 focus=0 tick=0 visible=6
+[Info] phase=navigate policy=1 offset=75.625 requested=79 selected=79 focus=1 tick=0 visible=6
+[Info] phase=navigate policy=1 offset=0.000 requested=1 selected=1 focus=1 tick=0 visible=6
+[Info] phase=navigate policy=1 offset=75.625 requested=79 selected=79 focus=1 tick=0 visible=6
+[Info] phase=invalid policy=1 offset=75.625 requested=1000 selected=79 focus=1 tick=0 visible=6
+[Info] phase=delete-last policy=1 offset=75.625 requested=79 selected=78 focus=1 tick=0 visible=5
+[Info] phase=clear policy=1 offset=0.000 requested=2 selected=-1 focus=0 tick=0 visible=5
+[Info] phase=rebuild policy=2 offset=74.438 requested=-1 selected=-1 focus=0 tick=0 visible=6
+[Info] phase=middle policy=2 offset=30.000 requested=-1 selected=-1 focus=0 tick=0 visible=6
+[Info] phase=appearance policy=2 offset=30.000 requested=-1 selected=-1 focus=0 tick=0 visible=6
+[Info] phase=navigate policy=2 offset=75.625 requested=79 selected=79 focus=1 tick=0 visible=6
+[Info] phase=navigate policy=2 offset=0.000 requested=1 selected=1 focus=1 tick=0 visible=6
+[Info] phase=navigate policy=2 offset=75.625 requested=79 selected=79 focus=1 tick=0 visible=6
+[Info] phase=invalid policy=2 offset=75.625 requested=1000 selected=79 focus=1 tick=0 visible=6
+[Info] phase=delete-last policy=2 offset=75.625 requested=79 selected=78 focus=1 tick=0 visible=5
+[Info] phase=clear policy=2 offset=0.000 requested=2 selected=-1 focus=0 tick=0 visible=5</Value>
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>0.02865159884095192</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
+    </Test>
+    <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonUI.EnumValidation</Name>
       <Path>EnumValidation</Path>
       <FullName>Plugin.SmokeTest.HorizonUI.EnumValidation</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.002040598541498184</Value>
+          <Value>0.003095097839832306</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -81,10 +194,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.002040598541498184</ExecutionTime>
+      <ExecutionTime>0.003095097839832306</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonUI.ModuleLoad</Name>
@@ -92,7 +205,7 @@
       <FullName>Plugin.SmokeTest.HorizonUI.ModuleLoad</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.002233598381280899</Value>
+          <Value>0.00248660147190094</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -110,10 +223,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.002233598381280899</ExecutionTime>
+      <ExecutionTime>0.00248660147190094</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonUI.StructInstantiation</Name>
@@ -121,7 +234,7 @@
       <FullName>Plugin.SmokeTest.HorizonUI.StructInstantiation</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0021141022443771362</Value>
+          <Value>0.0024337023496627808</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -139,10 +252,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0021141022443771362</ExecutionTime>
+      <ExecutionTime>0.0024337023496627808</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.SmokeTest.HorizonUI.Success</Name>
@@ -150,7 +263,7 @@
       <FullName>Plugin.SmokeTest.HorizonUI.Success</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0013961978256702423</Value>
+          <Value>0.0026918984949588776</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -168,10 +281,39 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0013961978256702423</ExecutionTime>
+      <ExecutionTime>0.0026918984949588776</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.UnitTests.HorizonUI.Demo.ReadmeMarkup</Name>
+      <Path>ReadmeMarkup</Path>
+      <FullName>Plugin.UnitTests.HorizonUI.Demo.ReadmeMarkup</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>0.0065918006002902985</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value />
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>0.0065918006002902985</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.Runtime.BlueprintClassPath</Name>
@@ -179,7 +321,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.Runtime.BlueprintClassPath</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0014802031219005585</Value>
+          <Value>0.0029792971909046173</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -197,10 +339,204 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0014802031219005585</ExecutionTime>
+      <ExecutionTime>0.0029792971909046173</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.UnitTests.HorizonUI.Runtime.ButtonLifecycle</Name>
+      <Path>ButtonLifecycle</Path>
+      <FullName>Plugin.UnitTests.HorizonUI.Runtime.ButtonLifecycle</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>0.005554899573326111</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value>[Info] cycle=1 pressed=1 released=1 clicked=1 hovered=1 unhovered=1
+[Info] cycle=2 pressed=2 released=2 clicked=2 hovered=2 unhovered=2
+[Info] cycle=3 pressed=3 released=3 clicked=3 hovered=3 unhovered=3
+[Info] cycle=4 pressed=4 released=4 clicked=4 hovered=4 unhovered=4
+[Info] cycle=5 pressed=5 released=5 clicked=5 hovered=5 unhovered=5
+[Info] cycle=6 pressed=6 released=6 clicked=6 hovered=6 unhovered=6
+[Info] cycle=7 pressed=7 released=7 clicked=7 hovered=7 unhovered=7
+[Info] cycle=8 pressed=8 released=8 clicked=8 hovered=8 unhovered=8
+[Info] cycle=9 pressed=9 released=9 clicked=9 hovered=9 unhovered=9
+[Info] cycle=10 pressed=10 released=10 clicked=10 hovered=10 unhovered=10
+[Info] key=Enter activations=1
+[Info] key=Gamepad_FaceButton_Bottom activations=1</Value>
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>0.005554899573326111</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.UnitTests.HorizonUI.Runtime.DialogueSegmentSpacing</Name>
+      <Path>DialogueSegmentSpacing</Path>
+      <FullName>Plugin.UnitTests.HorizonUI.Runtime.DialogueSegmentSpacing</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>0.05991340056061745</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value>[Info] case=0 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=0.000 '']
+[Info] case=0 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=367.000 'Oh, I'm so sorry I've been '] [2:0 x=30.000 w=125.000 'missing.'] [2:1 x=155.000 w=0.000 '']
+[Info] case=0 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=367.000 'Oh, I'm so sorry I've been '] [2:0 x=30.000 w=125.000 'missing.'] [2:1 x=155.000 w=0.000 '']
+[Info] case=0 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=0.000 '']
+[Info] case=1 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=100.000 'Oh, I'm'] [0:2 x=585.000 w=384.000 'so sorry I've been missing.'] [0:3 x=969.000 w=0.000 '']
+[Info] case=1 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=259.000 'so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=0.000 '']
+[Info] case=1 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=259.000 'so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=0.000 '']
+[Info] case=1 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=100.000 'Oh, I'm'] [0:2 x=585.000 w=384.000 'so sorry I've been missing.'] [0:3 x=969.000 w=0.000 '']
+[Info] case=2 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=384.000 'so sorry I've been missing.'] [0:3 x=977.000 w=0.000 '']
+[Info] case=2 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=259.000 'so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=0.000 '']
+[Info] case=2 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=259.000 'so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=0.000 '']
+[Info] case=2 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=384.000 'so sorry I've been missing.'] [0:3 x=977.000 w=0.000 '']
+[Info] case=3 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=100.000 'Oh, I'm'] [0:3 x=585.000 w=384.000 'so sorry I've been missing.'] [0:4 x=969.000 w=0.000 '']
+[Info] case=3 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']
+[Info] case=3 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']
+[Info] case=3 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=100.000 'Oh, I'm'] [0:3 x=585.000 w=384.000 'so sorry I've been missing.'] [0:4 x=969.000 w=0.000 '']
+[Info] case=4 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']
+[Info] case=4 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']
+[Info] case=4 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']
+[Info] case=4 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']
+[Info] case=5 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']
+[Info] case=5 width=520.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']
+[Info] case=5 width=519.5 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=259.000 'so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=0.000 '']
+[Info] case=5 width=1024.0 wrap=0 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']
+[Info] case=0 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=8.000 ' ']
+[Info] case=0 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=367.000 'Oh, I'm so sorry I've been '] [2:0 x=30.000 w=125.000 'missing.'] [2:1 x=155.000 w=8.000 ' ']
+[Info] case=0 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=367.000 'Oh, I'm so sorry I've been '] [2:0 x=30.000 w=125.000 'missing.'] [2:1 x=155.000 w=8.000 ' ']
+[Info] case=0 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=8.000 ' ']
+[Info] case=1 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=985.000 w=8.000 ' ']
+[Info] case=1 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=267.000 ' so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=8.000 ' ']
+[Info] case=1 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=267.000 ' so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=8.000 ' ']
+[Info] case=1 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=985.000 w=8.000 ' ']
+[Info] case=2 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=116.000 '  Oh, I'm'] [0:2 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:3 x=30.000 w=0.000 '']
+[Info] case=2 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=108.000 ' Oh, I'm'] [1:2 x=138.000 w=267.000 ' so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=8.000 ' ']
+[Info] case=2 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:1 x=30.000 w=108.000 ' Oh, I'm'] [1:2 x=138.000 w=267.000 ' so sorry I've been '] [2:2 x=30.000 w=125.000 'missing.'] [2:3 x=155.000 w=8.000 ' ']
+[Info] case=2 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=116.000 '  Oh, I'm'] [0:2 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:3 x=30.000 w=0.000 '']
+[Info] case=3 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=985.000 w=8.000 ' ']
+[Info] case=3 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']
+[Info] case=3 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']
+[Info] case=3 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=985.000 w=8.000 ' ']
+[Info] case=4 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:4 x=30.000 w=0.000 '']
+[Info] case=4 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']
+[Info] case=4 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']
+[Info] case=4 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:4 x=30.000 w=0.000 '']
+[Info] case=5 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:4 x=30.000 w=0.000 '']
+[Info] case=5 width=520.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']
+[Info] case=5 width=519.5 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=267.000 ' so sorry I've been '] [2:3 x=30.000 w=125.000 'missing.'] [2:4 x=155.000 w=8.000 ' ']
+[Info] case=5 width=1024.0 wrap=0 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [1:4 x=30.000 w=0.000 '']
+[Info] case=0 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=0.000 '']
+[Info] case=0 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=455.000 ' Oh, I'm so sorry I've been missi'] [2:0 x=30.000 w=45.000 'ng.'] [2:1 x=75.000 w=0.000 '']
+[Info] case=0 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=455.000 ' Oh, I'm so sorry I've been missi'] [2:0 x=30.000 w=45.000 'ng.'] [2:1 x=75.000 w=0.000 '']
+[Info] case=0 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=0.000 '']
+[Info] case=1 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=100.000 'Oh, I'm'] [0:2 x=585.000 w=384.000 'so sorry I've been missing.'] [0:3 x=969.000 w=0.000 '']
+[Info] case=1 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=22.000 'O'] [1:1 x=30.000 w=78.000 'h, I'm'] [1:2 x=108.000 w=375.000 'so sorry I've been missing'] [2:2 x=30.000 w=9.000 '.'] [2:3 x=39.000 w=0.000 '']
+[Info] case=1 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=22.000 'O'] [1:1 x=30.000 w=78.000 'h, I'm'] [1:2 x=108.000 w=375.000 'so sorry I've been missing'] [2:2 x=30.000 w=9.000 '.'] [2:3 x=39.000 w=0.000 '']
+[Info] case=1 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=100.000 'Oh, I'm'] [0:2 x=585.000 w=384.000 'so sorry I've been missing.'] [0:3 x=969.000 w=0.000 '']
+[Info] case=2 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=384.000 'so sorry I've been missing.'] [0:3 x=977.000 w=0.000 '']
+[Info] case=2 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=357.000 'so sorry I've been missin'] [2:2 x=30.000 w=27.000 'g.'] [2:3 x=57.000 w=0.000 '']
+[Info] case=2 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=357.000 'so sorry I've been missin'] [2:2 x=30.000 w=27.000 'g.'] [2:3 x=57.000 w=0.000 '']
+[Info] case=2 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=384.000 'so sorry I've been missing.'] [0:3 x=977.000 w=0.000 '']
+[Info] case=3 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=100.000 'Oh, I'm'] [0:3 x=585.000 w=384.000 'so sorry I've been missing.'] [0:4 x=969.000 w=0.000 '']
+[Info] case=3 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=22.000 'O'] [1:2 x=30.000 w=78.000 'h, I'm'] [1:3 x=108.000 w=375.000 'so sorry I've been missing'] [2:3 x=30.000 w=9.000 '.'] [2:4 x=39.000 w=0.000 '']
+[Info] case=3 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=22.000 'O'] [1:2 x=30.000 w=78.000 'h, I'm'] [1:3 x=108.000 w=375.000 'so sorry I've been missing'] [2:3 x=30.000 w=9.000 '.'] [2:4 x=39.000 w=0.000 '']
+[Info] case=3 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=100.000 'Oh, I'm'] [0:3 x=585.000 w=384.000 'so sorry I've been missing.'] [0:4 x=969.000 w=0.000 '']
+[Info] case=4 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']
+[Info] case=4 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=357.000 'so sorry I've been missin'] [2:3 x=30.000 w=27.000 'g.'] [2:4 x=57.000 w=0.000 '']
+[Info] case=4 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=357.000 'so sorry I've been missin'] [2:3 x=30.000 w=27.000 'g.'] [2:4 x=57.000 w=0.000 '']
+[Info] case=4 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']
+[Info] case=5 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']
+[Info] case=5 width=520.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=357.000 'so sorry I've been missin'] [2:3 x=30.000 w=27.000 'g.'] [2:4 x=57.000 w=0.000 '']
+[Info] case=5 width=519.5 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=357.000 'so sorry I've been missin'] [2:3 x=30.000 w=27.000 'g.'] [2:4 x=57.000 w=0.000 '']
+[Info] case=5 width=1024.0 wrap=1 space=0 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=384.000 'so sorry I've been missing.'] [0:4 x=977.000 w=0.000 '']
+[Info] case=0 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=8.000 ' ']
+[Info] case=0 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=455.000 ' Oh, I'm so sorry I've been missi'] [2:0 x=30.000 w=45.000 'ng.'] [2:1 x=75.000 w=8.000 ' ']
+[Info] case=0 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [1:0 x=30.000 w=455.000 ' Oh, I'm so sorry I've been missi'] [2:0 x=30.000 w=45.000 'ng.'] [2:1 x=75.000 w=8.000 ' ']
+[Info] case=0 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=955.000 'Thank you thank you thank you! Oh, I'm so sorry I've been missing.'] [0:1 x=985.000 w=8.000 ' ']
+[Info] case=1 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=985.000 w=8.000 ' ']
+[Info] case=1 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=347.000 ' so sorry I've been missi'] [2:2 x=30.000 w=45.000 'ng.'] [2:3 x=75.000 w=8.000 ' ']
+[Info] case=1 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=100.000 'Oh, I'm'] [1:2 x=130.000 w=347.000 ' so sorry I've been missi'] [2:2 x=30.000 w=45.000 'ng.'] [2:3 x=75.000 w=8.000 ' ']
+[Info] case=1 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=108.000 ' Oh, I'm'] [0:2 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=985.000 w=8.000 ' ']
+[Info] case=2 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=116.000 '  Oh, I'm'] [0:2 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=993.000 w=8.000 ' '] [1:3 x=30.000 w=0.000 '']
+[Info] case=2 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=108.000 ' Oh, I'm'] [1:2 x=138.000 w=347.000 ' so sorry I've been missi'] [2:2 x=30.000 w=45.000 'ng.'] [2:3 x=75.000 w=8.000 ' ']
+[Info] case=2 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=8.000 ' '] [1:1 x=30.000 w=108.000 ' Oh, I'm'] [1:2 x=138.000 w=347.000 ' so sorry I've been missi'] [2:2 x=30.000 w=45.000 'ng.'] [2:3 x=75.000 w=8.000 ' ']
+[Info] case=2 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=116.000 '  Oh, I'm'] [0:2 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:3 x=993.000 w=8.000 ' '] [1:3 x=30.000 w=0.000 '']
+[Info] case=3 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=985.000 w=8.000 ' ']
+[Info] case=3 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']
+[Info] case=3 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=100.000 'Oh, I'm'] [1:3 x=130.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']
+[Info] case=3 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=108.000 ' Oh, I'm'] [0:3 x=593.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=985.000 w=8.000 ' ']
+[Info] case=4 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=993.000 w=8.000 ' '] [1:4 x=30.000 w=0.000 '']
+[Info] case=4 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']
+[Info] case=4 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']
+[Info] case=4 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=993.000 w=8.000 ' '] [1:4 x=30.000 w=0.000 '']
+[Info] case=5 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=993.000 w=8.000 ' '] [1:4 x=30.000 w=0.000 '']
+[Info] case=5 width=520.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']
+[Info] case=5 width=519.5 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=8.000 ' '] [1:2 x=30.000 w=108.000 ' Oh, I'm'] [1:3 x=138.000 w=347.000 ' so sorry I've been missi'] [2:3 x=30.000 w=45.000 'ng.'] [2:4 x=75.000 w=8.000 ' ']
+[Info] case=5 width=1024.0 wrap=1 space=1 [0:0 x=30.000 w=455.000 'Thank you thank you thank you!'] [0:1 x=485.000 w=0.000 ''] [0:2 x=485.000 w=116.000 '  Oh, I'm'] [0:3 x=601.000 w=392.000 ' so sorry I've been missing.'] [0:4 x=993.000 w=8.000 ' '] [1:4 x=30.000 w=0.000 '']
+[Info] layout=SizeBox dpi=0.75 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293]
+[Info] layout=Canvas dpi=0.75 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293]
+[Info] layout=ScaleBox dpi=0.75 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293] [x=744.750 y=7.500 leading=6 width=6]
+[Info] layout=SizeBox dpi=1.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392]
+[Info] layout=Canvas dpi=1.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392]
+[Info] layout=ScaleBox dpi=1.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392] [x=993.000 y=10.000 leading=8 width=8]
+[Info] layout=SizeBox dpi=1.25 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493]
+[Info] layout=Canvas dpi=1.25 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493]
+[Info] layout=ScaleBox dpi=1.25 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493] [x=1241.250 y=12.500 leading=10 width=10]
+[Info] layout=SizeBox dpi=1.50 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587]
+[Info] layout=Canvas dpi=1.50 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587]
+[Info] layout=ScaleBox dpi=1.50 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587] [x=1489.500 y=15.000 leading=12 width=12]
+[Info] layout=SizeBox dpi=2.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781]
+[Info] layout=Canvas dpi=2.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 0.000 0.000 0.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781]
+[Info] layout=ScaleBox dpi=2.00 wrap=0 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781] [x=1986.000 y=20.000 leading=16 width=16]
+[Info] layout=SizeBox dpi=0.75 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293] [x=744.750 y=7.500 leading=6 width=6]
+[Info] layout=Canvas dpi=0.75 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293] [x=744.750 y=7.500 leading=6 width=6]
+[Info] layout=ScaleBox dpi=0.75 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=22.500 y=7.500 leading=0 width=349] [x=363.750 y=7.500 leading=12 width=88] [x=450.750 y=7.500 leading=6 width=293] [x=744.750 y=7.500 leading=6 width=6]
+[Info] layout=SizeBox dpi=1.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392] [x=993.000 y=10.000 leading=8 width=8]
+[Info] layout=Canvas dpi=1.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392] [x=993.000 y=10.000 leading=8 width=8]
+[Info] layout=ScaleBox dpi=1.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=30.000 y=10.000 leading=0 width=455] [x=485.000 y=10.000 leading=16 width=116] [x=601.000 y=10.000 leading=8 width=392] [x=993.000 y=10.000 leading=8 width=8]
+[Info] layout=SizeBox dpi=1.25 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493] [x=1241.250 y=12.500 leading=10 width=10]
+[Info] layout=Canvas dpi=1.25 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493] [x=1241.250 y=12.500 leading=10 width=10]
+[Info] layout=ScaleBox dpi=1.25 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=37.500 y=12.500 leading=0 width=574] [x=606.250 y=12.500 leading=20 width=147] [x=751.250 y=12.500 leading=10 width=493] [x=1241.250 y=12.500 leading=10 width=10]
+[Info] layout=SizeBox dpi=1.50 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587] [x=1489.500 y=15.000 leading=12 width=12]
+[Info] layout=Canvas dpi=1.50 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587] [x=1489.500 y=15.000 leading=12 width=12]
+[Info] layout=ScaleBox dpi=1.50 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=45.000 y=15.000 leading=0 width=690] [x=727.500 y=15.000 leading=24 width=174] [x=901.500 y=15.000 leading=12 width=587] [x=1489.500 y=15.000 leading=12 width=12]
+[Info] layout=SizeBox dpi=2.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781] [x=1986.000 y=20.000 leading=16 width=16]
+[Info] layout=Canvas dpi=2.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] [4 0.000 0.000 0.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781] [x=1986.000 y=20.000 leading=16 width=16]
+[Info] layout=ScaleBox dpi=2.00 wrap=1 events=4 pause=1 local= [0 30.000 10.000 455.000] [1 0.000 0.000 0.000] [2 485.000 10.000 116.000] [3 601.000 10.000 392.000] [4 993.000 10.000 8.000] glyphs= [x=60.000 y=20.000 leading=0 width=913] [x=970.000 y=20.000 leading=32 width=232] [x=1202.000 y=20.000 leading=16 width=781] [x=1986.000 y=20.000 leading=16 width=16]</Value>
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>0.05991340056061745</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.Runtime.DialogueSpaceDecorator</Name>
@@ -208,7 +544,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.Runtime.DialogueSpaceDecorator</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0024204999208450317</Value>
+          <Value>0.003928199410438538</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -226,10 +562,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0024204999208450317</ExecutionTime>
+      <ExecutionTime>0.003928199410438538</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.Runtime.DialogueTagQuery</Name>
@@ -237,7 +573,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.Runtime.DialogueTagQuery</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0014410018920898438</Value>
+          <Value>0.00279950350522995</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -255,10 +591,74 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0014410018920898438</ExecutionTime>
+      <ExecutionTime>0.00279950350522995</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.UnitTests.HorizonUI.Runtime.DialogueTiming</Name>
+      <Path>DialogueTiming</Path>
+      <FullName>Plugin.UnitTests.HorizonUI.Runtime.DialogueTiming</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>0.01943109929561615</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value>[Info] FPS=30 seconds=10 index=370 events=300
+[Info] FPS=60 seconds=10 index=370 events=370
+[Info] FPS=75 seconds=10 index=370 events=370
+[Info] FPS=120 seconds=10 index=370 events=370
+[Info] FPS=144 seconds=10 index=370 events=370</Value>
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>0.01943109929561615</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.UnitTests.HorizonUI.Runtime.FlipbookTiming</Name>
+      <Path>FlipbookTiming</Path>
+      <FullName>Plugin.UnitTests.HorizonUI.Runtime.FlipbookTiming</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>0.0026842020452022552</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value>[Info] FPS=30 time=0.250000 loop=3 frame=0 starts=4 finishes=0
+[Info] FPS=60 time=0.250000 loop=3 frame=0 starts=4 finishes=0
+[Info] FPS=120 time=0.250000 loop=3 frame=0 starts=4 finishes=0</Value>
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>0.0026842020452022552</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.Runtime.MultiToggleState</Name>
@@ -266,7 +666,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.Runtime.MultiToggleState</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0018876977264881134</Value>
+          <Value>0.003903299570083618</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -284,10 +684,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0018876977264881134</ExecutionTime>
+      <ExecutionTime>0.003903299570083618</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.Runtime.StringSearch</Name>
@@ -295,7 +695,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.Runtime.StringSearch</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.001397799700498581</Value>
+          <Value>0.0018840022385120392</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -313,10 +713,39 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.001397799700498581</ExecutionTime>
+      <ExecutionTime>0.0018840022385120392</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
+    </Test>
+    <Test Status="passed">
+      <Name>Plugin.UnitTests.HorizonUI.Runtime.TileViewSelection</Name>
+      <Path>TileViewSelection</Path>
+      <FullName>Plugin.UnitTests.HorizonUI.Runtime.TileViewSelection</FullName>
+      <Results>
+        <NamedMeasurement type="numeric/double" name="Execution Time">
+          <Value>0.002514500170946121</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="text/string" name="Completion Status">
+          <Value>passed</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Warnings">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <NamedMeasurement type="numeric/int" name="Errors">
+          <Value>0</Value>
+        </NamedMeasurement>
+        <Measurement>
+          <Value />
+        </Measurement>
+      </Results>
+      <Labels />
+      <Status>passed</Status>
+      <CompletionStatus>passed</CompletionStatus>
+      <ExecutionTime>0.002514500170946121</ExecutionTime>
+      <Command>Unreal Automation</Command>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.Runtime.WrapClassification</Name>
@@ -324,7 +753,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.Runtime.WrapClassification</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0014226026833057404</Value>
+          <Value>0.0026743002235889435</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -342,10 +771,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0014226026833057404</ExecutionTime>
+      <ExecutionTime>0.0026743002235889435</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.BlinkingCursor</Name>
@@ -353,7 +782,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.BlinkingCursor</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.001862999051809311</Value>
+          <Value>0.002714298665523529</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -371,10 +800,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.001862999051809311</ExecutionTime>
+      <ExecutionTime>0.002714298665523529</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.DialogueBlock</Name>
@@ -382,7 +811,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.DialogueBlock</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0014322996139526367</Value>
+          <Value>0.002595897763967514</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -400,10 +829,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0014322996139526367</ExecutionTime>
+      <ExecutionTime>0.002595897763967514</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.DialogueLine</Name>
@@ -411,7 +840,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.DialogueLine</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0014073997735977173</Value>
+          <Value>0.0057238005101680756</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -429,10 +858,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0014073997735977173</ExecutionTime>
+      <ExecutionTime>0.0057238005101680756</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.DialoguePage</Name>
@@ -440,7 +869,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.DialoguePage</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0014104992151260376</Value>
+          <Value>0.002624601125717163</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -458,10 +887,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0014104992151260376</ExecutionTime>
+      <ExecutionTime>0.002624601125717163</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.DialogueSegment</Name>
@@ -469,7 +898,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.DialogueSegment</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0014815032482147217</Value>
+          <Value>0.004084300249814987</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -487,10 +916,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0014815032482147217</ExecutionTime>
+      <ExecutionTime>0.004084300249814987</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Plugin.UnitTests.HorizonUI.TextOverflow</Name>
@@ -498,7 +927,7 @@
       <FullName>Plugin.UnitTests.HorizonUI.TextOverflow</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.0015618987381458282</Value>
+          <Value>0.0029266998171806335</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -516,10 +945,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.0015618987381458282</ExecutionTime>
+      <ExecutionTime>0.0029266998171806335</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow</Name>
@@ -527,7 +956,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_DialogueWindow</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.710223376750946</Value>
+          <Value>1.3192793130874634</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -545,10 +974,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.710223376750946</ExecutionTime>
+      <ExecutionTime>1.3192793130874634</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_DynamicSizeBox</Name>
@@ -556,7 +985,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_DynamicSizeBox</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.4794415831565857</Value>
+          <Value>1.1182289123535156</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -574,10 +1003,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.4794415831565857</ExecutionTime>
+      <ExecutionTime>1.1182289123535156</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent</Name>
@@ -585,7 +1014,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_SizeToContent</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.9662079811096191</Value>
+          <Value>1.8020755052566528</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -603,10 +1032,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.9662079811096191</ExecutionTime>
+      <ExecutionTime>1.8020755052566528</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD</Name>
@@ -614,7 +1043,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_TileViewTestHUD</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.38485419750213623</Value>
+          <Value>0.6833814978599548</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -632,10 +1061,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.38485419750213623</ExecutionTime>
+      <ExecutionTime>0.6833814978599548</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot</Name>
@@ -643,7 +1072,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_BugReport_WBP_VerticalSlot</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.39790499210357666</Value>
+          <Value>0.6986656188964844</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -661,10 +1090,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.39790499210357666</ExecutionTime>
+      <ExecutionTime>0.6986656188964844</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_WBP_RadioButtonMain</Name>
@@ -672,7 +1101,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.BP_FunctionalUIScreenshotTest_WBP_RadioButtonMain</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.41122740507125854</Value>
+          <Value>0.7976287007331848</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -690,68 +1119,196 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.41122740507125854</ExecutionTime>
+      <ExecutionTime>0.7976287007331848</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
-    <Test Status="passed">
+    <Test Status="failed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_AutoPageLine</Name>
       <Path>FunctionalUIScreenshotTest_AutoPageLine</Path>
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_AutoPageLine</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.6732268929481506</Value>
+          <Value>1.5461225509643555</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
-          <Value>passed</Value>
+          <Value>failed</Value>
         </NamedMeasurement>
         <NamedMeasurement type="numeric/int" name="Warnings">
           <Value>0</Value>
         </NamedMeasurement>
         <NamedMeasurement type="numeric/int" name="Errors">
-          <Value>0</Value>
+          <Value>1</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_AutoPageLine' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</Value>
+          <Value>[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Error] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_AutoPageLine' test failed, Screenshots were different!  Global Difference = 0.001048, Max Local Difference = 0.077787
+[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log</Value>
         </Measurement>
       </Results>
       <Labels />
-      <Status>passed</Status>
-      <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.6732268929481506</ExecutionTime>
+      <Status>failed</Status>
+      <CompletionStatus>failed</CompletionStatus>
+      <ExecutionTime>1.5461225509643555</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
-    <Test Status="passed">
+    <Test Status="failed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_AutopagePadding</Name>
       <Path>FunctionalUIScreenshotTest_AutopagePadding</Path>
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_AutopagePadding</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.5645887851715088</Value>
+          <Value>1.5061383247375488</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
-          <Value>passed</Value>
+          <Value>failed</Value>
         </NamedMeasurement>
         <NamedMeasurement type="numeric/int" name="Warnings">
           <Value>0</Value>
         </NamedMeasurement>
         <NamedMeasurement type="numeric/int" name="Errors">
-          <Value>0</Value>
+          <Value>1</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_AutopagePadding' was similar!  Global Difference = 0.001184, Max Local Difference = 0.056086</Value>
+          <Value>[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Error] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_AutopagePadding' test failed, Screenshots were different!  Global Difference = 0.007457, Max Local Difference = 0.101852
+[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log</Value>
         </Measurement>
       </Results>
       <Labels />
-      <Status>passed</Status>
-      <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.5645887851715088</ExecutionTime>
+      <Status>failed</Status>
+      <CompletionStatus>failed</CompletionStatus>
+      <ExecutionTime>1.5061383247375488</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_EdgeCaseTest</Name>
@@ -759,7 +1316,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_EdgeCaseTest</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.51800137758255</Value>
+          <Value>1.0757169723510742</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -777,10 +1334,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.51800137758255</ExecutionTime>
+      <ExecutionTime>1.0757169723510742</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment</Name>
@@ -788,7 +1345,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_TextOverflowWarpNormal_WithTextSegment</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.2732085883617401</Value>
+          <Value>0.5321754813194275</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -806,10 +1363,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.2732085883617401</ExecutionTime>
+      <ExecutionTime>0.5321754813194275</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto01_Simple</Name>
@@ -817,7 +1374,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto01_Simple</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.38633719086647034</Value>
+          <Value>0.7142181992530823</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -835,10 +1392,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.38633719086647034</ExecutionTime>
+      <ExecutionTime>0.7142181992530823</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto02_RichTextSimple</Name>
@@ -846,7 +1403,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto02_RichTextSimple</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.5232511162757874</Value>
+          <Value>0.929226279258728</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -858,16 +1415,16 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple' was similar!  Global Difference = 0.005676, Max Local Difference = 0.127942</Value>
+          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto02_RichTextSimple' was similar!  Global Difference = 0.001890, Max Local Difference = 0.094522</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.5232511162757874</ExecutionTime>
+      <ExecutionTime>0.929226279258728</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto03_RichTextFont</Name>
@@ -875,7 +1432,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto03_RichTextFont</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.5247377753257751</Value>
+          <Value>0.9697303771972656</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -887,16 +1444,16 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto03_RichTextFont' was similar!  Global Difference = 0.000081, Max Local Difference = 0.008054</Value>
+          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto03_RichTextFont' was similar!  Global Difference = 0.001617, Max Local Difference = 0.059172</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.5247377753257751</ExecutionTime>
+      <ExecutionTime>0.9697303771972656</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto04_RichTextPadding</Name>
@@ -904,7 +1461,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto04_RichTextPadding</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.27156201004981995</Value>
+          <Value>0.5070924162864685</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -916,16 +1473,16 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding' was similar!  Global Difference = 0.000594, Max Local Difference = 0.059365</Value>
+          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto04_RichTextPadding' was similar!  Global Difference = 0.000623, Max Local Difference = 0.062307</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.27156201004981995</ExecutionTime>
+      <ExecutionTime>0.5070924162864685</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter</Name>
@@ -933,7 +1490,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto05_RichTextSpecialCharacter</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.27763259410858154</Value>
+          <Value>0.5039101839065552</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -951,10 +1508,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.27763259410858154</ExecutionTime>
+      <ExecutionTime>0.5039101839065552</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto06_EventTrigger</Name>
@@ -962,7 +1519,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto06_EventTrigger</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.206956386566162</Value>
+          <Value>2.440175771713257</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -980,10 +1537,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.206956386566162</ExecutionTime>
+      <ExecutionTime>2.440175771713257</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto07_OverflowWarp</Name>
@@ -991,7 +1548,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto07_OverflowWarp</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.2902703881263733</Value>
+          <Value>0.6218029260635376</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1003,45 +1560,109 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp' was similar!  Global Difference = 0.005639, Max Local Difference = 0.111834</Value>
+          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto07_OverflowWarp' was similar!  Global Difference = 0.005994, Max Local Difference = 0.112172</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.2902703881263733</ExecutionTime>
+      <ExecutionTime>0.6218029260635376</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
-    <Test Status="passed">
+    <Test Status="failed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto08_HyperText</Name>
       <Path>FunctionalUIScreenshotTest_Tuto08_HyperText</Path>
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto08_HyperText</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.5375252962112427</Value>
+          <Value>1.031576156616211</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
-          <Value>passed</Value>
+          <Value>failed</Value>
         </NamedMeasurement>
         <NamedMeasurement type="numeric/int" name="Warnings">
           <Value>0</Value>
         </NamedMeasurement>
         <NamedMeasurement type="numeric/int" name="Errors">
-          <Value>0</Value>
+          <Value>1</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText' was similar!  Global Difference = 0.000201, Max Local Difference = 0.020062</Value>
+          <Value>[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Error] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto08_HyperText' test failed, Screenshots were different!  Global Difference = 0.009236, Max Local Difference = 0.262153
+[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log</Value>
         </Measurement>
       </Results>
       <Labels />
-      <Status>passed</Status>
-      <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.5375252962112427</ExecutionTime>
+      <Status>failed</Status>
+      <CompletionStatus>failed</CompletionStatus>
+      <ExecutionTime>1.031576156616211</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto09_Sound</Name>
@@ -1049,7 +1670,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto09_Sound</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.6625319719314575</Value>
+          <Value>4.09291410446167</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1061,74 +1682,207 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound' was similar!  Global Difference = 0.000554, Max Local Difference = 0.042872</Value>
+          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto09_Sound' was similar!  Global Difference = 0.000520, Max Local Difference = 0.039931</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.6625319719314575</ExecutionTime>
+      <ExecutionTime>4.09291410446167</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
-    <Test Status="passed">
+    <Test Status="failed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto10_StyleInfo</Name>
       <Path>FunctionalUIScreenshotTest_Tuto10_StyleInfo</Path>
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto10_StyleInfo</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.6882625222206116</Value>
+          <Value>1.230116844177246</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
-          <Value>passed</Value>
+          <Value>failed</Value>
         </NamedMeasurement>
         <NamedMeasurement type="numeric/int" name="Warnings">
           <Value>0</Value>
         </NamedMeasurement>
         <NamedMeasurement type="numeric/int" name="Errors">
-          <Value>0</Value>
+          <Value>1</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto10_StyleInfo' was similar!  Global Difference = 0.005338, Max Local Difference = 0.196422</Value>
+          <Value>[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogStreaming: FlushAsyncLoading(96): 1 QueuedPackages, 0 AsyncPackages | Context: log
+[Info] LogSlate: Synchronously lazy loading font file '../../../Engine/Content/EngineFonts/Faces/DroidSansMono.ufont' with subface index 0 in Game thread. | Context: log
+[Info] LogSlate: Took 0.001179 seconds to synchronously load lazily loaded font '../../../Engine/Content/EngineFonts/Faces/DroidSansMono.ufont' (77K) on Game thread. | Context: log
+[Info] LogSlate: Freetype font face in memory successfully created with synchronously loaded cooked font file '../../../Engine/Content/EngineFonts/Faces/DroidSansMono.ufont' subface 0 in Game thread. | Context: log
+[Info] LogSlate: Font face '../../../Engine/Content/EngineFonts/Faces/DroidSansMono.ufont' subface index 0 successfully added to font face map in Game thread. | Context: log
+[Error] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto10_StyleInfo' test failed, Screenshots were different!  Global Difference = 0.026502, Max Local Difference = 0.362944
+[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log</Value>
         </Measurement>
       </Results>
       <Labels />
-      <Status>passed</Status>
-      <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.6882625222206116</ExecutionTime>
+      <Status>failed</Status>
+      <CompletionStatus>failed</CompletionStatus>
+      <ExecutionTime>1.230116844177246</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
-    <Test Status="passed">
+    <Test Status="failed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto11_AutoPage</Name>
       <Path>FunctionalUIScreenshotTest_Tuto11_AutoPage</Path>
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto11_AutoPage</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.3838372230529785</Value>
+          <Value>2.471919536590576</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
-          <Value>passed</Value>
+          <Value>failed</Value>
         </NamedMeasurement>
         <NamedMeasurement type="numeric/int" name="Warnings">
           <Value>0</Value>
         </NamedMeasurement>
         <NamedMeasurement type="numeric/int" name="Errors">
-          <Value>0</Value>
+          <Value>1</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto11_AutoPage' was similar!  Global Difference = 0.001731, Max Local Difference = 0.112799</Value>
+          <Value>[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Error] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto11_AutoPage' test failed, Screenshots were different!  Global Difference = 0.052076, Max Local Difference = 0.371287
+[Info] LogConsoleManager: Trying to Replace Cvar=r.AntiAliasingMethod Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ContactShadows Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.TonemapperGamma Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.ScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.OperationMode Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.DynamicRes.TestScreenPercentage Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.SecondaryScreenPercentage.GameViewport Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log
+[Info] LogConsoleManager: Trying to Replace Cvar=r.RayTracing.NonBlockingPipelineCreation Set By Constructor Value implicitly by calling SetWithCurrentPriority or ReplaceCurrentPriorityAndTag.
+This is not allowed, possible solutions:
+1. Use SetWithCurrentPriority or ReplaceCurrentPriorityAndTag with explicit MinPriority and MaxPriority values, with MinPriority &gt;= ECVF_SetByScalability.
+2. Use explicit Set, Cvar-&gt;Set(&lt;Value&gt;, &lt;SetByPriority&gt;) | Context: log</Value>
         </Measurement>
       </Results>
       <Labels />
-      <Status>passed</Status>
-      <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.3838372230529785</ExecutionTime>
+      <Status>failed</Status>
+      <CompletionStatus>failed</CompletionStatus>
+      <ExecutionTime>2.471919536590576</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto12_AutoPage_Long</Name>
@@ -1136,7 +1890,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto12_AutoPage_Long</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>1.0279171466827393</Value>
+          <Value>1.967164158821106</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1148,16 +1902,16 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto12_AutoPage_Long' was similar!  Global Difference = 0.001707, Max Local Difference = 0.170621</Value>
+          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto12_AutoPage_Long' was similar!  Global Difference = 0.003620, Max Local Difference = 0.319878</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>1.0279171466827393</ExecutionTime>
+      <ExecutionTime>1.967164158821106</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto13_Justification</Name>
@@ -1165,7 +1919,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto13_Justification</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.5353074073791504</Value>
+          <Value>0.8953682780265808</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1177,16 +1931,16 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto13_Justification' was similar!  Global Difference = 0.001032, Max Local Difference = 0.034385</Value>
+          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto13_Justification' was similar!  Global Difference = 0.008297, Max Local Difference = 0.104745</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.5353074073791504</ExecutionTime>
+      <ExecutionTime>0.8953682780265808</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto14_SpriteSheet</Name>
@@ -1194,7 +1948,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto14_SpriteSheet</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.5580577254295349</Value>
+          <Value>1.0682995319366455</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1212,10 +1966,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.5580577254295349</ExecutionTime>
+      <ExecutionTime>1.0682995319366455</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox</Name>
@@ -1223,7 +1977,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.3866460919380188</Value>
+          <Value>0.6159732937812805</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1235,16 +1989,16 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox' was similar!  Global Difference = 0.000095, Max Local Difference = 0.009549</Value>
+          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto15_NoCanvasPanelAndSizeBox' was similar!  Global Difference = 0.003412, Max Local Difference = 0.115548</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.3866460919380188</ExecutionTime>
+      <ExecutionTime>0.6159732937812805</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto16_RubyText</Name>
@@ -1252,7 +2006,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto16_RubyText</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.5368419885635376</Value>
+          <Value>0.7555339932441711</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1270,10 +2024,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.5368419885635376</ExecutionTime>
+      <ExecutionTime>0.7555339932441711</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto17_Decorator</Name>
@@ -1281,7 +2035,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto17_Decorator</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.9824851751327515</Value>
+          <Value>1.4497450590133667</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1293,16 +2047,16 @@
           <Value>0</Value>
         </NamedMeasurement>
         <Measurement>
-          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator' was similar!  Global Difference = 0.000000, Max Local Difference = 0.000000</Value>
+          <Value>[Info] Screenshot 'UIScreenshotTestMap/FunctionalUIScreenshotTest_Tuto17_Decorator' was similar!  Global Difference = 0.002031, Max Local Difference = 0.066985</Value>
         </Measurement>
       </Results>
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.9824851751327515</ExecutionTime>
+      <ExecutionTime>1.4497450590133667</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto18_NewPageTag</Name>
@@ -1310,7 +2064,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto18_NewPageTag</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.5157003998756409</Value>
+          <Value>0.8432424068450928</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1328,10 +2082,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.5157003998756409</ExecutionTime>
+      <ExecutionTime>0.8432424068450928</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto20_Binlker</Name>
@@ -1339,7 +2093,7 @@
       <FullName>Project.Functional Tests.TestMaps.Map.FunctionalTest.UIScreenshotTestMap.FunctionalUIScreenshotTest_Tuto20_Binlker</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.554487407207489</Value>
+          <Value>0.9462832808494568</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1357,10 +2111,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.554487407207489</ExecutionTime>
+      <ExecutionTime>0.9462832808494568</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.Tests.Rendering.GPUSort.Empty</Name>
@@ -1368,7 +2122,7 @@
       <FullName>Project.Functional Tests.Tests.Rendering.GPUSort.Empty</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.001164902001619339</Value>
+          <Value>0.002018403261899948</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1386,10 +2140,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.001164902001619339</ExecutionTime>
+      <ExecutionTime>0.002018403261899948</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.Tests.Rendering.GPUSort.IndirectDispatch</Name>
@@ -1397,7 +2151,7 @@
       <FullName>Project.Functional Tests.Tests.Rendering.GPUSort.IndirectDispatch</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.09877480566501617</Value>
+          <Value>0.9365316033363342</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1415,10 +2169,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.09877480566501617</ExecutionTime>
+      <ExecutionTime>0.9365316033363342</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.Tests.Rendering.GPUSort.Large</Name>
@@ -1426,7 +2180,7 @@
       <FullName>Project.Functional Tests.Tests.Rendering.GPUSort.Large</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.09395420551300049</Value>
+          <Value>1.0746577978134155</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1444,10 +2198,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.09395420551300049</ExecutionTime>
+      <ExecutionTime>1.0746577978134155</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
     <Test Status="passed">
       <Name>Project.Functional Tests.Tests.Rendering.GPUSort.Small</Name>
@@ -1455,7 +2209,7 @@
       <FullName>Project.Functional Tests.Tests.Rendering.GPUSort.Small</FullName>
       <Results>
         <NamedMeasurement type="numeric/double" name="Execution Time">
-          <Value>0.005417201668024063</Value>
+          <Value>0.014881301671266556</Value>
         </NamedMeasurement>
         <NamedMeasurement type="text/string" name="Completion Status">
           <Value>passed</Value>
@@ -1473,10 +2227,10 @@
       <Labels />
       <Status>passed</Status>
       <CompletionStatus>passed</CompletionStatus>
-      <ExecutionTime>0.005417201668024063</ExecutionTime>
+      <ExecutionTime>0.014881301671266556</ExecutionTime>
       <Command>Unreal Automation</Command>
-      <StartTime>2026-12-25T20:52:53Z</StartTime>
-      <EndTime>2026-12-25T20:52:53Z</EndTime>
+      <StartTime>2027-01-01T03:23:45Z</StartTime>
+      <EndTime>2027-01-01T03:23:45Z</EndTime>
     </Test>
   </Testing>
 </Site>

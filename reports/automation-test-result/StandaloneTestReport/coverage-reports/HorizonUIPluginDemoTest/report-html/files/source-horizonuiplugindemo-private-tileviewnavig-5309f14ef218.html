@@ -1,0 +1,1049 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>static void `anonymous namespace&#x27; Coverage</title>
+  <style>
+:root {
+  color-scheme: light dark;
+  --bg: #0b1020;
+  --panel: color-mix(in srgb, canvas 92%, #5b7fff 8%);
+  --panel-strong: color-mix(in srgb, canvas 84%, #5b7fff 16%);
+  --text: canvastext;
+  --muted: color-mix(in srgb, canvastext 68%, transparent);
+  --border: color-mix(in srgb, canvastext 12%, transparent);
+  --accent: #6a8cff;
+  --accent-soft: color-mix(in srgb, #6a8cff 20%, transparent);
+  --good: #1f8f4e;
+  --warn: #b98500;
+  --bad: #c13232;
+  --shadow: 0 18px 44px rgba(8, 12, 24, 0.14);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: Inter, Segoe UI, Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top, rgba(106, 140, 255, 0.12), transparent 32%),
+    linear-gradient(180deg, color-mix(in srgb, canvas 97%, #0b1020 3%), canvas 20%);
+}
+
+a { color: var(--accent); }
+code, pre { font-family: Consolas, SFMono-Regular, monospace; }
+code {
+  font-size: 0.95em;
+  word-break: break-all;
+  white-space: pre-wrap;
+}
+
+.page {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 32px 24px 48px;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.08;
+}
+
+.hero p {
+  margin: 12px 0 0;
+  max-width: 74ch;
+  color: var(--muted);
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, canvas 90%, #6a8cff 10%);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.section {
+  margin-top: 24px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  overflow-x: auto;
+}
+
+.section h2 {
+  margin: 0 0 14px;
+  font-size: 20px;
+}
+
+.muted { color: var(--muted); }
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: color-mix(in srgb, canvas 92%, #6a8cff 8%);
+}
+
+.card .label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.card .value {
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.card .value.compact {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.card .detail {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.link-list {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.link-card {
+  display: block;
+  padding: 16px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, canvas 88%, #6a8cff 12%);
+  transition: transform 120ms ease, border-color 120ms ease, background 120ms ease;
+}
+
+.link-card:hover {
+  transform: translateY(-1px);
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+  background: color-mix(in srgb, canvas 84%, #6a8cff 16%);
+}
+
+.link-card strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 16px;
+}
+
+.link-card span {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.coverage-report-table {
+  table-layout: fixed;
+}
+
+.coverage-report-table col.file-col { width: 62%; }
+.coverage-report-table col.name-col { width: 26%; }
+.coverage-report-table col.line-col { width: 6%; }
+.coverage-report-table col.branch-col { width: 6%; }
+
+.coverage-report-table td code {
+  display: block;
+  max-width: 100%;
+}
+
+th, td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+thead th {
+  background: color-mix(in srgb, canvas 82%, #6a8cff 18%);
+  font-size: 13px;
+}
+
+tbody tr:hover td {
+  background: color-mix(in srgb, canvas 92%, #6a8cff 8%);
+}
+
+.metric-good { color: var(--good); }
+.metric-warn { color: var(--warn); }
+.metric-bad { color: var(--bad); }
+.metric-na { color: var(--muted); }
+
+.report-card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.report-card {
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: color-mix(in srgb, canvas 92%, #6a8cff 8%);
+}
+
+.report-card h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.report-card ul {
+  margin: 12px 0 0;
+  padding-left: 18px;
+}
+
+.footer {
+  margin-top: 24px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.breadcrumbs a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumbs .sep {
+  opacity: 0.65;
+}
+
+@media (max-width: 720px) {
+  .page { padding: 24px 16px 36px; }
+  .section { padding: 16px; }
+  th, td { padding: 9px 10px; }
+}
+.source-table td pre { margin: 0; white-space: pre-wrap; word-break: break-word; }
+               .source-covered td { background: rgba(31, 143, 78, 0.20); }
+               .source-uncovered td { background: rgba(193, 50, 50, 0.18); }
+               .source-covered td:nth-child(2) { color: #1f8f4e; font-weight: 700; }
+               .source-uncovered td:nth-child(2) { color: #c13232; font-weight: 700; }
+               .last-mod { font-size: 12px; color: var(--muted); margin: 0 0 12px; }
+               .last-mod-summary { color: var(--accent); }
+               
+    .blame-toggle { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+    .blame-toggle label { font-size: 13px; cursor: pointer; user-select: none; }
+    .source-table .blame { display: none; }
+    .source-table.blame-on .blame { display: table-cell; }
+    .source-table.blame-on .no-blame { display: none; }
+    .blame-cell { font-size: 11px; color: var(--muted); min-width: 140px; max-width: 200px; }
+    .blame-cell span { display: block; }
+    .blame-summary { color: var(--accent); font-size: 11px; }
+    </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Kano C++ Test Reports</p>
+        <h1>static void `anonymous namespace&#x27;</h1>
+        <p>Source/HorizonUIPluginDemo/Private/TileViewNavigationTests.cpp · Per-file coverage drilldown with source embedded at report generation time when resolvable.</p>
+      </div>
+      <div class="chip-row"><span class="chip">Line: 100.00%</span></div>
+    </header>
+    
+<nav class="breadcrumbs"><a href="../index.html">Coverage</a><span class="sep">/</span><a href="../modules/source-horizonuiplugindemo-private-2344703870aa.html">Source/HorizonUIPluginDemo/Private</a><span class="sep">/</span><span>static void `anonymous namespace&#x27;</span></nav>
+<div class="last-mod"><span>Last modified by <strong>dorgon.chang</strong> on 2026-12-27 · <a href="http[redacted-path]" target="_blank" rel="noopener">657c8ef</a></span><span class="last-mod-summary"> — [HorizonUIPluginDemo][Test] Exercise paused sprite seek and tile focus with the </span></div>
+<section class="section">
+  <h2>File overview</h2>
+  <div class="card-grid">
+    <div class="card"><span class="label">Module</span><div class="value compact">Source/HorizonUIPluginDemo/Private</div></div>
+    <div class="card"><span class="label">Line coverage</span><div class="value metric-good">100.00%</div></div>
+    
+  </div>
+</section>
+<section class="section">
+  <h2>Line hits</h2>
+  <div class="blame-toggle"><input type="checkbox" id="blame-toggle"><label for="blame-toggle">Show git blame</label></div>
+  <table class="source-table" id="source-table">
+    <thead><tr><th>Line</th><th class="no-blame">Hits</th><th class="blame">Blame</th><th>Code</th></tr></thead>
+    <tbody><tr class="source-neutral">
+  <td>1</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>#include &quot;Misc/AutomationTest.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>2</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>3</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>#if WITH_DEV_AUTOMATION_TESTS</pre></td>
+</tr><tr class="source-neutral">
+  <td>4</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>#include &quot;Blueprint/WidgetTree.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>5</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>#include &quot;Engine/Engine.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>6</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>#include &quot;Engine/World.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>7</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>#include &quot;Framework/Application/SlateApplication.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>8</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>#include &quot;GameFramework/PlayerController.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>9</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>#include &quot;Misc/ScopeExit.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>10</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>#include &quot;UObject/UnrealType.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>11</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>#include &quot;Widget/Blueprint/HorizonButtonUserWidget.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>12</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>#include &quot;Widget/Blueprint/HorizonListViewItemWidget.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>13</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>#include &quot;Widget/Components/HorizonTileView.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>14</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>#include &quot;Widgets/SNullWidget.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>15</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>#include &quot;Widgets/SVirtualWindow.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>16</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>#include &quot;Widgets/Views/STableViewBase.h&quot;</pre></td>
+</tr><tr class="source-neutral">
+  <td>17</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-covered">
+  <td>18</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>IMPLEMENT_SIMPLE_AUTOMATION_TEST(</pre></td>
+</tr><tr class="source-neutral">
+  <td>19</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    FHorizonUITileViewNavigationTest,</pre></td>
+</tr><tr class="source-neutral">
+  <td>20</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    &quot;Plugin.Integration.HorizonUI.TileViewNavigation&quot;,</pre></td>
+</tr><tr class="source-covered">
+  <td>21</td>
+  <td class="blame-cell no-blame">1</td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    EAutomationTestFlags::ClientContext | EAutomationTestFlags::ProductFilter)</pre></td>
+</tr><tr class="source-neutral">
+  <td>22</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre></pre></td>
+</tr><tr class="source-neutral">
+  <td>23</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>bool FHorizonUITileViewNavigationTest::RunTest(const FString&amp; Parameters)</pre></td>
+</tr><tr class="source-neutral">
+  <td>24</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>{</pre></td>
+</tr><tr class="source-neutral">
+  <td>25</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    APlayerController* Player = nullptr;</pre></td>
+</tr><tr class="source-neutral">
+  <td>26</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    for (const auto&amp; Context : GEngine-&gt;GetWorldContexts())</pre></td>
+</tr><tr class="source-neutral">
+  <td>27</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>28</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        if (Context.World() &amp;&amp; Context.World()-&gt;IsGameWorld())</pre></td>
+</tr><tr class="source-neutral">
+  <td>29</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        {</pre></td>
+</tr><tr class="source-neutral">
+  <td>30</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            Player = Context.World()-&gt;GetFirstPlayerController();</pre></td>
+</tr><tr class="source-neutral">
+  <td>31</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            if (Player &amp;&amp; Player-&gt;IsLocalController()) break;</pre></td>
+</tr><tr class="source-neutral">
+  <td>32</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        }</pre></td>
+</tr><tr class="source-neutral">
+  <td>33</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    }</pre></td>
+</tr><tr class="source-neutral">
+  <td>34</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    auto* RowClass = LoadClass&lt;UHorizonListViewItemWidget&gt;(nullptr,</pre></td>
+</tr><tr class="source-neutral">
+  <td>35</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        TEXT(&quot;/Game/UMG/TileView/WBP_ListViewItemWidget.WBP_ListViewItemWidget_C&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>36</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    auto* ItemClass = LoadClass&lt;UHorizonListViewItemObject&gt;(nullptr,</pre></td>
+</tr><tr class="source-neutral">
+  <td>37</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        TEXT(&quot;/Game/UMG/TileView/BP_ListViewItemObject.BP_ListViewItemObject_C&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>38</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    auto* EntryClass = FindFProperty&lt;FClassProperty&gt;(UListViewBase::StaticClass(), TEXT(&quot;EntryWidgetClass&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>39</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    if (!Player || !Player-&gt;IsLocalController() || !RowClass || !ItemClass || !EntryClass)</pre></td>
+</tr><tr class="source-neutral">
+  <td>40</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>41</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        AddError(TEXT(&quot;The demo TileView fixtures and a local player are required&quot;));</pre></td>
+</tr><tr class="source-neutral">
+  <td>42</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        return false;</pre></td>
+</tr><tr class="source-neutral">
+  <td>43</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    }</pre></td>
+</tr><tr class="source-neutral">
+  <td>44</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    const FVector2D Size(400.0f, 280.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>45</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    auto&amp; App = FSlateApplication::Get();</pre></td>
+</tr><tr class="source-neutral">
+  <td>46</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    const auto Window = SNew(SVirtualWindow).Size(Size);</pre></td>
+</tr><tr class="source-neutral">
+  <td>47</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    Window-&gt;SetIsFocusable(true);</pre></td>
+</tr><tr class="source-neutral">
+  <td>48</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    App.RegisterVirtualWindow(Window);</pre></td>
+</tr><tr class="source-neutral">
+  <td>49</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    const auto PreviousFocus = App.GetKeyboardFocusedWidget();</pre></td>
+</tr><tr class="source-neutral">
+  <td>50</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    ON_SCOPE_EXIT</pre></td>
+</tr><tr class="source-neutral">
+  <td>51</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>52</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        App.UnregisterVirtualWindow(Window);</pre></td>
+</tr><tr class="source-neutral">
+  <td>53</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        if (PreviousFocus.IsValid()) App.SetKeyboardFocus(PreviousFocus);</pre></td>
+</tr><tr class="source-neutral">
+  <td>54</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        else App.ClearKeyboardFocus(EFocusCause::Cleared);</pre></td>
+</tr><tr class="source-neutral">
+  <td>55</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    };</pre></td>
+</tr><tr class="source-neutral">
+  <td>56</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    for (const auto Policy : {EHorizonTileViewRefreshBehavior::ScrollToTop,</pre></td>
+</tr><tr class="source-neutral">
+  <td>57</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>                              EHorizonTileViewRefreshBehavior::ScrollToBottom})</pre></td>
+</tr><tr class="source-neutral">
+  <td>58</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    {</pre></td>
+</tr><tr class="source-neutral">
+  <td>59</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        auto* Host = CreateWidget&lt;UHorizonButtonUserWidget&gt;(Player, UHorizonButtonUserWidget::StaticClass());</pre></td>
+</tr><tr class="source-neutral">
+  <td>60</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        auto* View = Host-&gt;WidgetTree-&gt;ConstructWidget&lt;UHorizonTileView&gt;();</pre></td>
+</tr><tr class="source-neutral">
+  <td>61</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        Host-&gt;WidgetTree-&gt;RootWidget = View;</pre></td>
+</tr><tr class="source-neutral">
+  <td>62</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        // Set the same entry class as WBP_TileViewTestHUD without changing its template.</pre></td>
+</tr><tr class="source-neutral">
+  <td>63</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        EntryClass-&gt;SetObjectPropertyValue_InContainer(View, RowClass);</pre></td>
+</tr><tr class="source-neutral">
+  <td>64</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        View-&gt;RefreshBehavior = Policy;</pre></td>
+</tr><tr class="source-neutral">
+  <td>65</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        for (int32 Index = 0; Index &lt; 80; ++Index)</pre></td>
+</tr><tr class="source-neutral">
+  <td>66</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        {</pre></td>
+</tr><tr class="source-neutral">
+  <td>67</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            View-&gt;AddItem(NewObject&lt;UHorizonListViewItemObject&gt;(View, ItemClass));</pre></td>
+</tr><tr class="source-neutral">
+  <td>68</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        }</pre></td>
+</tr><tr class="source-neutral">
+  <td>69</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        const auto Table = StaticCastSharedRef&lt;STableViewBase&gt;(View-&gt;TakeWidget());</pre></td>
+</tr><tr class="source-neutral">
+  <td>70</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        Window-&gt;SetContent(Table);</pre></td>
+</tr><tr class="source-neutral">
+  <td>71</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        const auto Geometry = FGeometry::MakeRoot(Size, FSlateLayoutTransform());</pre></td>
+</tr><tr class="source-neutral">
+  <td>72</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        auto Refresh = [&amp;]()</pre></td>
+</tr><tr class="source-neutral">
+  <td>73</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        {</pre></td>
+</tr><tr class="source-neutral">
+  <td>74</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            Table-&gt;SetIsScrollAnimationEnabled(false);</pre></td>
+</tr><tr class="source-neutral">
+  <td>75</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            for (int32 Frame = 0; Frame &lt; 6; ++Frame)</pre></td>
+</tr><tr class="source-neutral">
+  <td>76</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            {</pre></td>
+</tr><tr class="source-neutral">
+  <td>77</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>                Table-&gt;SlatePrepass(1.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>78</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>                Table-&gt;Tick(Geometry, FPlatformTime::Seconds(), 1.0f / 60.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>79</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>                if (View-&gt;IsTickable()) View-&gt;Tick(1.0f / 60.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>80</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            }</pre></td>
+</tr><tr class="source-neutral">
+  <td>81</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        };</pre></td>
+</tr><tr class="source-neutral">
+  <td>82</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        auto Trace = [&amp;](const TCHAR* Phase, int32 Requested)</pre></td>
+</tr><tr class="source-neutral">
+  <td>83</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        {</pre></td>
+</tr><tr class="source-neutral">
+  <td>84</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            auto* Selected = View-&gt;GetSelectedItem();</pre></td>
+</tr><tr class="source-neutral">
+  <td>85</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            auto* Entry = View-&gt;GetEntryWidgetFromItem(Selected);</pre></td>
+</tr><tr class="source-neutral">
+  <td>86</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            AddInfo(FString::Printf(TEXT(&quot;phase=%s policy=%d offset=%.3f requested=%d selected=%d focus=%d tick=%d visible=%d&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>87</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>                Phase, int32(Policy), View-&gt;GetScrollOffset(), Requested, View-&gt;GetIndexForItem(Selected),</pre></td>
+</tr><tr class="source-neutral">
+  <td>88</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>                int32(Entry &amp;&amp; (Entry-&gt;HasAnyUserFocus() || Entry-&gt;HasUserFocusedDescendants(Player))),</pre></td>
+</tr><tr class="source-neutral">
+  <td>89</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>                int32(View-&gt;IsTickable()), View-&gt;GetDisplayedEntryWidgets().Num()));</pre></td>
+</tr><tr class="source-neutral">
+  <td>90</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        };</pre></td>
+</tr><tr class="source-neutral">
+  <td>91</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        Refresh();</pre></td>
+</tr><tr class="source-neutral">
+  <td>92</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        Trace(TEXT(&quot;rebuild&quot;), INDEX_NONE);</pre></td>
+</tr><tr class="source-neutral">
+  <td>93</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        if (Policy == EHorizonTileViewRefreshBehavior::ScrollToTop)</pre></td>
+</tr><tr class="source-neutral">
+  <td>94</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        {</pre></td>
+</tr><tr class="source-neutral">
+  <td>95</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            TestTrue(TEXT(&quot;Top policy&quot;), FMath::IsNearlyZero(View-&gt;GetScrollOffset()));</pre></td>
+</tr><tr class="source-neutral">
+  <td>96</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        }</pre></td>
+</tr><tr class="source-neutral">
+  <td>97</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        else</pre></td>
+</tr><tr class="source-neutral">
+  <td>98</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        {</pre></td>
+</tr><tr class="source-neutral">
+  <td>99</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            TestTrue(TEXT(&quot;Bottom policy exposes last item&quot;), View-&gt;GetEntryWidgetFromItem(View-&gt;GetItemAt(79)) != nullptr);</pre></td>
+</tr><tr class="source-neutral">
+  <td>100</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        }</pre></td>
+</tr><tr class="source-neutral">
+  <td>101</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        View-&gt;SetScrollOffset(30.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>102</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        Refresh();</pre></td>
+</tr><tr class="source-neutral">
+  <td>103</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        const float Offset = View-&gt;GetScrollOffset();</pre></td>
+</tr><tr class="source-neutral">
+  <td>104</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        Trace(TEXT(&quot;middle&quot;), INDEX_NONE);</pre></td>
+</tr><tr class="source-neutral">
+  <td>105</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        TestTrue(TEXT(&quot;Scrolled to the middle&quot;), Offset &gt; 0.0f &amp;&amp; Offset &lt; 60.0f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>106</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        View-&gt;SynchronizeProperties();</pre></td>
+</tr><tr class="source-neutral">
+  <td>107</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        Refresh();</pre></td>
+</tr><tr class="source-neutral">
+  <td>108</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        Trace(TEXT(&quot;appearance&quot;), INDEX_NONE);</pre></td>
+</tr><tr class="source-neutral">
+  <td>109</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        TestEqual(TEXT(&quot;Appearance refresh preserves viewport&quot;), View-&gt;GetScrollOffset(), Offset, 0.01f);</pre></td>
+</tr><tr class="source-neutral">
+  <td>110</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        TestNull(TEXT(&quot;Last item initially virtualized&quot;), View-&gt;GetEntryWidgetFromItem(View-&gt;GetItemAt(79)));</pre></td>
+</tr><tr class="source-neutral">
+  <td>111</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        for (int32 Index : {79, 1, 79})</pre></td>
+</tr><tr class="source-neutral">
+  <td>112</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        {</pre></td>
+</tr><tr class="source-neutral">
+  <td>113</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            View-&gt;NavigateToAndSelectIndex(Index);</pre></td>
+</tr><tr class="source-neutral">
+  <td>114</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            Refresh();</pre></td>
+</tr><tr class="source-neutral">
+  <td>115</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            Trace(TEXT(&quot;navigate&quot;), Index);</pre></td>
+</tr><tr class="source-neutral">
+  <td>116</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            TestFalse(TEXT(&quot;Selection settled&quot;), View-&gt;IsTickable());</pre></td>
+</tr><tr class="source-neutral">
+  <td>117</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            TestTrue(TEXT(&quot;Correct offscreen item selected&quot;), View-&gt;GetSelectedItem() == View-&gt;GetItemAt(Index));</pre></td>
+</tr><tr class="source-neutral">
+  <td>118</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            auto* Entry = View-&gt;GetEntryWidgetFromItem(View-&gt;GetItemAt(Index));</pre></td>
+</tr><tr class="source-neutral">
+  <td>119</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            if (!TestNotNull(TEXT(&quot;Selected entry materialized&quot;), Entry)) return false;</pre></td>
+</tr><tr class="source-neutral">
+  <td>120</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>            TestTrue(TEXT(&quot;Focus follows recycled entries&quot;),</pre></td>
+</tr><tr class="source-neutral">
+  <td>121</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>                Entry-&gt;HasAnyUserFocus() || Entry-&gt;HasUserFocusedDescendants(Player));</pre></td>
+</tr><tr class="source-neutral">
+  <td>122</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        }</pre></td>
+</tr><tr class="source-neutral">
+  <td>123</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        View-&gt;NavigateToAndSelectIndex(1000);</pre></td>
+</tr><tr class="source-neutral">
+  <td>124</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        Trace(TEXT(&quot;invalid&quot;), 1000);</pre></td>
+</tr><tr class="source-neutral">
+  <td>125</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        TestFalse(TEXT(&quot;Invalid request stops&quot;), View-&gt;IsTickable());</pre></td>
+</tr><tr class="source-neutral">
+  <td>126</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        View-&gt;NavigateToAndSelectIndex(79);</pre></td>
+</tr><tr class="source-neutral">
+  <td>127</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        View-&gt;RemoveItemAndKeepSelectedIndex(View-&gt;GetItemAt(79));</pre></td>
+</tr><tr class="source-neutral">
+  <td>128</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        Refresh();</pre></td>
+</tr><tr class="source-neutral">
+  <td>129</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        Trace(TEXT(&quot;delete-last&quot;), 79);</pre></td>
+</tr><tr class="source-neutral">
+  <td>130</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        TestFalse(TEXT(&quot;Removed target stops&quot;), View-&gt;IsTickable());</pre></td>
+</tr><tr class="source-neutral">
+  <td>131</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        View-&gt;NavigateToAndSelectIndex(2);</pre></td>
+</tr><tr class="source-neutral">
+  <td>132</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        View-&gt;ClearListItems();</pre></td>
+</tr><tr class="source-neutral">
+  <td>133</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        Refresh();</pre></td>
+</tr><tr class="source-neutral">
+  <td>134</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        Trace(TEXT(&quot;clear&quot;), 2);</pre></td>
+</tr><tr class="source-neutral">
+  <td>135</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        TestFalse(TEXT(&quot;Cleared list stops&quot;), View-&gt;IsTickable());</pre></td>
+</tr><tr class="source-neutral">
+  <td>136</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>        Window-&gt;SetContent(SNullWidget::NullWidget);</pre></td>
+</tr><tr class="source-neutral">
+  <td>137</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    }</pre></td>
+</tr><tr class="source-neutral">
+  <td>138</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>    return true;</pre></td>
+</tr><tr class="source-neutral">
+  <td>139</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>}</pre></td>
+</tr><tr class="source-neutral">
+  <td>140</td>
+  <td class="blame-cell no-blame"></td>
+  <td class="blame-cell blame"><span><a href="http[redacted-path]" target="_blank" rel="noopener"></a></span><span>dorgon.chang</span><span>2026-12-27</span><span class="blame-summary">[HorizonUIPluginDemo][Test] Exercise pau</span></td>
+  <td><pre>#endif</pre></td>
+</tr></tbody>
+  </table>
+</section>
+
+<section class="section">
+  <h2>Source lookup</h2>
+  <p>Status: <strong>embedded</strong></p>
+  <p>Resolved path hint: <code>E:\jenkins_ws\HorizonPlugin\HorizonUIPluginDemo\Package\Source\HorizonUIPluginDemo\Private\TileViewNavigationTests.cpp</code></p>
+  <details><summary>Tried paths</summary><ul><li><code>E:\jenkins_ws\HorizonPlugin\HorizonUIPluginDemo\Package\Source\HorizonUIPluginDemo\Private\TileViewNavigationTests.cpp</code></li></ul></details>
+</section>
+<p class="footer"><a href="../index.html">Back to coverage index</a> · <a href="../modules/source-horizonuiplugindemo-private-2344703870aa.html">Back to module</a></p>
+
+  </main>
+  <script>const t=document.getElementById("source-table"),b=document.getElementById("blame-toggle");b&&b.addEventListener("change",()=>t.classList.toggle("blame-on",b.checked));</script>
+</body>
+</html>
