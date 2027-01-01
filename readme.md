@@ -42,14 +42,14 @@ The development branch `main` can move ahead of published binaries.
    Install UE 5.9 and make sure `nuget` and Git for Windows' `sh` are on PATH.
 2. In a normal PowerShell session at the project root, stage the exact version.
 
-   ```powershell
+   ```
    .\install_game_package_from_nuget_org.ps1 -PackageVersion 5.9.0.799
    ```
 
 3. Review the staged directory printed by the script. Check both Win64 payloads.
    Staging alone leaves the project binaries unchanged. To copy those binaries, run
 
-   ```powershell
+   ```
    .\install_game_package_from_nuget_org.ps1 -PackageVersion 5.9.0.799 -Apply
    ```
 
